@@ -1,0 +1,168 @@
+{
+  "buch": "Apostelgeschichte",
+  "kapitel": 15,
+  "titel": "Die Apostelversammlung in Jerusalem · Trennung von Paulus und Barnabas",
+  "abschnitte": [
+    { "id": "veranlassung", "vers_von": 1, "vers_bis": 5, "titel": "Die Veranlassung des Konvents; Sendung des Paulus und Barnabas nach Jerusalem" },
+    { "id": "verhandlungen", "vers_von": 6, "vers_bis": 21, "titel": "Die Verhandlungen; Reden des Petrus und Jakobus" },
+    { "id": "beschluss", "vers_von": 22, "vers_bis": 29, "titel": "Der Beschluß und seine Ausführung" },
+    { "id": "ausgang", "vers_von": 30, "vers_bis": 34, "titel": "Der Ausgang: Judas und Silas in Antiochia" },
+    { "id": "trennung", "vers_von": 35, "vers_bis": 41, "titel": "Der Streit des Paulus mit Barnabas; Aufbruch des Paulus und Silas aus Antiochia" }
+  ],
+  "markierungen": [
+    {
+      "vers_von": 1, "von": 108, "vers_bis": 1, "bis": 168, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "1. Mo 17,14", "url": "https://www.bibleserver.com/MENG/1.Mose17,14" },
+        { "label": "2. Mo 12,48", "url": "https://www.bibleserver.com/MENG/2.Mose12,48" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Die Beschneidung war das Zeichen des Abrahamsbundes; wer unbeschnitten blieb, hatte den Bund gebrochen. Ein Nichtjude durfte nur beschnitten am Passah teilnehmen und galt dann den Einheimischen gleich. Diesen Weg verlangt die Forderung auch von den Heidenchristen."
+    },
+    {
+      "vers_von": 5, "von": 115, "vers_bis": 5, "bis": -1, "typ": "at",
+      "referenz": "2. Mo 12,48", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/2.Mose12,48",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Dieselbe Forderung wie in V1, dort aktiv annotiert."
+    },
+    {
+      "vers_von": 8, "von": 4, "vers_bis": 8, "bis": 27, "typ": "at",
+      "referenz": "1. Kön 8,39", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Koenige8,39",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Gott als Herzenskenner bereits bei 1,24 annotiert."
+    },
+    {
+      "vers_von": 9, "von": 58, "vers_bis": 9, "bis": -1, "typ": "at",
+      "referenz": "Hes 36,25-26", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Hesekiel36,25-26",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Reinigung der Herzen klingt an Hes 36,25-26 an, aber ohne erkennbare Formulierungsvorlage; das Reinheitsthema ist in Kap. 10 (3. Mo 20,24-26) bereits annotiert."
+    },
+    {
+      "vers_von": 10, "von": 0, "vers_bis": 10, "bis": 34, "typ": "at",
+      "referenz": "5. Mo 6,16", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/5.Mose6,16",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: »Gott versuchen« bereits bei 5,9 annotiert."
+    },
+    {
+      "vers_von": 10, "von": 64, "vers_bis": 10, "bis": -1, "typ": "at",
+      "referenz": "5. Mo 28,48", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/5.Mose28,48",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "»Joch auf den Nacken legen« steht wörtlich in 5. Mo 28,48, dort aber als Strafe der Fremdherrschaft – sachlich kein Bezug. Das Gesetz als »Joch« ist spätere jüdische Redeweise, keine AT-Stelle."
+    },
+    {
+      "vers_von": 12, "von": 115, "vers_bis": 12, "bis": 133, "typ": "at",
+      "referenz": "5. Mo 4,34", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/5.Mose4,34",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Geläufige Doppelformel, im Buch bereits mehrfach als inaktiv geführt."
+    },
+    {
+      "vers_von": 14, "von": 73, "vers_bis": 14, "bis": -1, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "5. Mo 14,2", "url": "https://www.bibleserver.com/MENG/5.Mose14,2" },
+        { "label": "Sach 2,15", "url": "https://www.bibleserver.com/MENG/Sacharja2,15" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "»Volk« ist im AT der Ehrenname Israels, das Gott aus allen Völkern zu seinem Eigentum erwählt hat. Hier gewinnt Gott ein Volk für seinen Namen aus den Heiden selbst – wie Sacharja ankündigt: Viele Völker werden dem HERRN als Volk angehören."
+    },
+    {
+      "vers_von": 16, "von": 0, "vers_bis": 18, "bis": -1, "typ": "at",
+      "referenz": "Am 9,11-12", "vgl": false,
+      "url": "https://www.bibleserver.com/MENG/Amos9,11-12",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Das Zitat folgt der griechischen Übersetzung (LXX): Im hebräischen Text, den Menge übersetzt, nimmt Israel den Rest Edoms in Besitz; die LXX liest, die übrigen Menschen sollen den Herrn suchen. Die wiederaufgerichtete Hütte Davids schließt so die Heiden ein – als Heiden."
+    },
+    {
+      "vers_von": 16, "von": 0, "vers_bis": 16, "bis": 26, "typ": "at",
+      "referenz": "Jer 12,15", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jeremia12,15",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "»Hierauf will ich umkehren« entspricht der LXX zu Jer 12,15; im Menge-Wortlaut (»will ich mich ihrer wieder erbarmen«) nicht erkennbar."
+    },
+    {
+      "vers_von": 18, "von": 0, "vers_bis": 18, "bis": -1, "typ": "at",
+      "referenz": "Jes 45,21", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja45,21",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Der Schluss fehlt bei Amos und klingt an Jes 45,21 an; für das Verständnis nicht nötig, das Amos-Zitat trägt das Argument."
+    },
+    {
+      "vers_von": 20, "von": 48, "vers_bis": 20, "bis": -1, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "3. Mo 17,7-13", "url": "https://www.bibleserver.com/MENG/3.Mose17,7-13" },
+        { "label": "3. Mo 18,26", "url": "https://www.bibleserver.com/MENG/3.Mose18,26" },
+        { "label": "1. Mo 9,4", "url": "https://www.bibleserver.com/MENG/1.Mose9,4" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Die vier Verbote stammen aus 3. Mo 17–18: Opfer an fremde Götter, unerlaubte sexuelle Verbindungen, nicht ausgeblutetes Fleisch, Blutgenuss. Gerade diese Gebote galten dort ausdrücklich auch für Fremde, die mitten in Israel lebten. Das Blutverbot reicht bis zum Bund mit Noah zurück."
+    },
+    {
+      "vers_von": 21, "von": 0, "vers_bis": 21, "bis": 126, "typ": "at",
+      "referenz": "Neh 8,8", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Nehemia8,8",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Die Schriftlesung im Synagogengottesdienst ist bei 13,15 bereits annotiert."
+    },
+    {
+      "vers_von": 26, "von": 13, "vers_bis": 26, "bis": -1, "typ": "at",
+      "referenz": "Ri 12,3", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Richter12,3",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "»Das Leben aufs Spiel setzen« ist geläufige AT-Redeweise (Ri 12,3; 1. Sam 19,5), nicht load-bearing."
+    },
+    {
+      "vers_von": 29, "von": 0, "vers_bis": 29, "bis": 108, "typ": "at",
+      "referenz": "3. Mo 17,7-13", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/3.Mose17,7-13",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung der vier Verbote aus V20 im Wortlaut des Briefes."
+    },
+    {
+      "vers_von": 32, "von": 22, "vers_bis": 32, "bis": 44, "typ": "at",
+      "referenz": "Joel 3,1", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Joel3,1",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Gemeindepropheten bereits bei 11,27 inaktiv geführt; Wiederholung."
+    },
+    {
+      "vers_von": 33, "von": 53, "vers_bis": 33, "bis": -1, "typ": "at",
+      "referenz": "1. Mo 26,29", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Mose26,29",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Alltägliche Abschiedsformel »in Frieden ziehen lassen«, kein Bezug auf eine bestimmte Stelle."
+    },
+    {
+      "vers_von": 39, "von": 57, "vers_bis": 39, "bis": 100, "typ": "at",
+      "referenz": "1. Mo 13,11", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Mose13,11",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wortlaut nahe an 1. Mo 13,11 (Trennung von Abraham und Lot), aber nur Parallele, keine erkennbare Aufnahme."
+    }
+  ]
+}
