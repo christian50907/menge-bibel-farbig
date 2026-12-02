@@ -1,0 +1,219 @@
+{
+  "buch": "Apostelgeschichte",
+  "kapitel": 17,
+  "titel": "Thessalonike und Beröa · Paulus in Athen · Rede auf dem Areshügel",
+  "abschnitte": [
+    { "id": "thessalonike", "vers_von": 1, "vers_bis": 9, "titel": "Paulus in Thessalonike" },
+    { "id": "beroea", "vers_von": 10, "vers_bis": 15, "titel": "Erlebnisse des Paulus in Beröa und seine Reise nach Athen" },
+    { "id": "athen", "vers_von": 16, "vers_bis": 21, "titel": "Paulus in Athen: Beginn seiner Arbeit" },
+    { "id": "areshuegel", "vers_von": 22, "vers_bis": 31, "titel": "Rede des Paulus auf dem Areshügel" },
+    { "id": "schluss", "vers_von": 32, "vers_bis": 34, "titel": "Schluß und (geringer) Erfolg der Rede" }
+  ],
+  "markierungen": [
+    {
+      "vers_von": 3, "von": 47, "vers_bis": 3, "bis": 102, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "Jes 53,7-8", "url": "https://www.bibleserver.com/MENG/Jesaja53,7-8" },
+        { "label": "Ps 16,10", "url": "https://www.bibleserver.com/MENG/Psalm16,10" }
+      ],
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: leidender Messias (Jes 53) bei 8,32-33, Auferstehung aus Ps 16 bei 2,25-28 und 13,35 annotiert."
+    },
+    {
+      "vers_von": 4, "von": 99, "vers_bis": 4, "bis": 138, "typ": "at",
+      "referenz": "Ps 115,9-11", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm115,9-11",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: »Gottesfürchtige« Heiden bereits in 10,2 annotiert."
+    },
+    {
+      "vers_von": 5, "von": 0, "vers_bis": 5, "bis": 42, "typ": "at",
+      "referenz": "5. Mo 32,21", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/5.Mose32,21",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Eifersucht der Juden wie 13,45 (inaktiv); kein Formulierungsbezug."
+    },
+    {
+      "vers_von": 5, "von": 44, "vers_bis": 5, "bis": 107, "typ": "at",
+      "referenz": "Ri 9,4", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Richter9,4",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Nur evokatives Bild (Abimelechs angeheuerte Leute), kein Formulierungsbezug."
+    },
+    {
+      "vers_von": 6, "von": 144, "vers_bis": 6, "bis": 186, "typ": "at",
+      "referenz": "1. Kön 18,17", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Koenige18,17",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Motivparallele zu Ahabs Vorwurf gegen Elia ohne gemeinsamen Wortlaut; der Vorwurf ist politisch (V7) und ohne AT verständlich."
+    },
+    {
+      "vers_von": 7, "von": 103, "vers_bis": 7, "bis": -1, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "Ps 2,2", "url": "https://www.bibleserver.com/MENG/Psalm2,2" },
+        { "label": "Ps 2,6", "url": "https://www.bibleserver.com/MENG/Psalm2,6" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "»Christus« heißt »Gesalbter« – im AT der König, den Gott selbst auf dem Zion einsetzt. Wer Jesus als Christus verkündigt, nennt ihn also König. Die Gegner machen daraus eine politische Anklage: Aufruhr gegen den Kaiser."
+    },
+    {
+      "vers_von": 11, "von": 111, "vers_bis": 11, "bis": 160, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "Jes 34,16", "url": "https://www.bibleserver.com/MENG/Jesaja34,16" },
+        { "label": "Ps 1,2", "url": "https://www.bibleserver.com/MENG/Psalm1,2" }
+      ],
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Nur allgemeine Schriftfrömmigkeit, keine Vorlage."
+    },
+    {
+      "vers_von": 16, "von": 84, "vers_bis": 16, "bis": -1, "typ": "at",
+      "referenz": "2. Mo 20,4", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/2.Mose20,4",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Für einen Juden waren Athens berühmte Götterstatuen keine Kunstwerke, sondern Bruch des zweiten Gebots: Gott darf in keinem Bild dargestellt werden. Darum erregt der Anblick Paulus so tief."
+    },
+    {
+      "vers_von": 17, "von": 51, "vers_bis": 17, "bis": 91, "typ": "at",
+      "referenz": "2. Mo 12,48", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/2.Mose12,48",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Heiden, die sich zum Judentum halten, schon in 6,5, 13,43 und 13,50 (inaktiv)."
+    },
+    {
+      "vers_von": 21, "von": 123, "vers_bis": 21, "bis": 169, "typ": "at",
+      "referenz": "Pred 1,9-10", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Prediger1,9-10",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Kontrast zu »nichts Neues unter der Sonne« entsteht erst beim heutigen Leser; kein AT-Bezug."
+    },
+    {
+      "vers_von": 23, "von": 132, "vers_bis": 23, "bis": 181, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "Jes 45,15", "url": "https://www.bibleserver.com/MENG/Jesaja45,15" },
+        { "label": "Ps 79,6", "url": "https://www.bibleserver.com/MENG/Psalm79,6" }
+      ],
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Knüpft an eine griechische Altarinschrift an; AT-Bezug nur evokativ."
+    },
+    {
+      "vers_von": 24, "von": 0, "vers_bis": 24, "bis": -1, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "2. Mo 20,11", "url": "https://www.bibleserver.com/MENG/2.Mose20,11" },
+        { "label": "1. Kön 8,27", "url": "https://www.bibleserver.com/MENG/1.Koenige8,27" }
+      ],
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Schöpferformel bei 4,24 und 14,15, Gott wohnt nicht in Bauten von Menschenhand bei 7,48-50 aktiv."
+    },
+    {
+      "vers_von": 25, "von": 0, "vers_bis": 25, "bis": 74, "typ": "at",
+      "referenz": "Ps 50,12", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm50,12",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Griechische Tempel versorgten ihre Götter mit Speiseopfern. Schon im Psalm weist Gott diesen Gedanken zurück: Hätte er Hunger, er müsste es niemandem sagen, denn ihm gehört die ganze Welt. Gott braucht keine Opfer."
+    },
+    {
+      "vers_von": 25, "von": 76, "vers_bis": 25, "bis": -1, "typ": "at",
+      "referenz": "Jes 42,5", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja42,5",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Jesaja nennt Gott den, der Himmel und Erde geschaffen hat und allen Menschen darauf »den Odem« und »Lebensgeist« gibt. Paulus folgt diesem Gedankengang: Nicht der Mensch versorgt Gott, sondern Gott erhält jedes Leben."
+    },
+    {
+      "vers_von": 26, "von": 21, "vers_bis": 26, "bis": 229, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "1. Mo 10,32", "url": "https://www.bibleserver.com/MENG/1.Mose10,32" },
+        { "label": "5. Mo 32,8", "url": "https://www.bibleserver.com/MENG/5.Mose32,8" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Nach der Völkertafel stammen alle Völker von einer Familie ab; im Lied des Mose teilt der Höchste den Völkern ihre Gebiete zu. Gegen den Stolz der Athener, die sich für Ureinwohner ihres Bodens hielten: Alle Menschen sind verwandt und Gott unterstellt."
+    },
+    {
+      "vers_von": 27, "von": 0, "vers_bis": 27, "bis": -1, "typ": "at",
+      "referenz": "Jes 55,6", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja55,6",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Jesaja ruft Israel zu: »Suchet den HERRN, solange er sich finden läßt; ruft ihn an, solange er nahe ist!« Hier gilt dieser Ruf allen Völkern. »Wahrnehmen« heißt griechisch »ertasten« – wie ein Blinder im Dunkeln."
+    },
+    {
+      "vers_von": 28, "von": 0, "vers_bis": 28, "bis": 54, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "Hiob 12,10", "url": "https://www.bibleserver.com/MENG/Hiob12,10" },
+        { "label": "Dan 5,23", "url": "https://www.bibleserver.com/MENG/Daniel5,23" }
+      ],
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Formel aus griechischer Dichtung/Philosophie (oft Epimenides zugeschrieben); Lebensatem schon V25 aktiv (Jes 42,5)."
+    },
+    {
+      "vers_von": 28, "von": 108, "vers_bis": 28, "bis": -1, "typ": "at",
+      "referenz": "1. Mo 1,27", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Mose1,27",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Zitat des griechischen Dichters Aratos, kein AT-Wortlaut; die Gottebenbildlichkeit ist nur sachlich verwandt."
+    },
+    {
+      "vers_von": 29, "von": 68, "vers_bis": 29, "bis": -1, "typ": "at",
+      "referenz": "Jes 40,18-19", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja40,18-19",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Jesaja fragt: »Mit wem wollt ihr also Gott vergleichen?«, und verspottet das Götzenbild, das ein Goldschmied mit Gold überzieht. Wenn schon der Mensch Gottes Geschlecht ist, kann erst recht kein Menschenwerk Gott gleichen."
+    },
+    {
+      "vers_von": 30, "von": 0, "vers_bis": 30, "bis": 71, "typ": "at",
+      "referenz": "4. Mo 15,27-30", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/4.Mose15,27-30",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Unwissenheits-Motiv schon bei 3,17 aktiv; Wiederholung."
+    },
+    {
+      "vers_von": 30, "von": 114, "vers_bis": 30, "bis": -1, "typ": "at",
+      "referenz": "Hes 18,30", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Hesekiel18,30",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Bußruf wie 3,19 (inaktiv); allgemeine Sprache, kein Formulierungsbezug."
+    },
+    {
+      "vers_von": 31, "von": 35, "vers_bis": 31, "bis": 92, "typ": "at",
+      "referenz": "Ps 96,13", "vgl": false,
+      "url": "https://www.bibleserver.com/MENG/Psalm96,13",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Die Worte stammen aus den Psalmen, die Gott als König der Völker besingen: »Richten wird er den Erdkreis mit Gerechtigkeit«. Neu ist bei Paulus: Gott richtet durch einen bestimmten Menschen, den er von den Toten auferweckt hat."
+    },
+    {
+      "vers_von": 31, "von": 93, "vers_bis": 31, "bis": 133, "typ": "at",
+      "referenz": "Dan 7,13-14", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Daniel7,13-14",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Richter in Menschengestalt wie Dan 7; schon bei 10,42 inaktiv, Menschensohn bei 7,56 aktiv."
+    }
+  ]
+}
