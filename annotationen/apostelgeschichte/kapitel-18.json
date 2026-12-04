@@ -1,0 +1,145 @@
+{
+  "buch": "Apostelgeschichte",
+  "kapitel": 18,
+  "titel": "Paulus in Korinth · Gallio weist die Anklage ab · Rückkehr nach Antiochia · Apollos in Ephesus",
+  "abschnitte": [
+    { "id": "korinth", "vers_von": 1, "vers_bis": 11, "titel": "Paulus in Korinth: Seine Handwerks- und seine Lehrtätigkeit" },
+    { "id": "gallio", "vers_von": 12, "vers_bis": 17, "titel": "Die Anklage der Juden vom Statthalter Gallio zurückgewiesen" },
+    { "id": "rueckkehr", "vers_von": 18, "vers_bis": 22, "titel": "Rückkehr des Paulus über Ephesus und Judäa nach Antiochia in Syrien" },
+    { "id": "apollos", "vers_von": 23, "vers_bis": 28, "titel": "Antritt der dritten Reise; Apollos in Ephesus und Korinth" }
+  ],
+  "markierungen": [
+    {
+      "vers_von": 5, "von": 145, "vers_bis": 5, "bis": 175, "typ": "at",
+      "referenz": "Ps 2,2", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm2,2",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Messiastitel nach Ps 2,2 bereits 9,22; 11,26; 17,3 und hier V28."
+    },
+    {
+      "vers_von": 6, "von": 67, "vers_bis": 6, "bis": 113, "typ": "at",
+      "referenz": "Neh 5,13", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Nehemia5,13",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Ausschütteln als Zeichen der Lossage bereits bei 13,51 mit Neh 5,13 annotiert. Neh deutet die Geste zudem als Verwünschung, was hier nicht gemeint ist."
+    },
+    {
+      "vers_von": 6, "von": 135, "vers_bis": 6, "bis": 186, "typ": "at",
+      "referenz": "Hes 33,4-6", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Hesekiel33,4-6",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Hinter der Formel steht Hesekiels Bild vom Wächter: Hat er gewarnt, ist er frei; wer die Warnung ausschlägt, trägt seinen Tod selbst (hebräisch: »sein Blut auf seinem Haupt«). Paulus erklärt damit seinen Auftrag an die Juden Korinths für erfüllt – es ist keine Verwünschung."
+    },
+    {
+      "vers_von": 6, "von": 187, "vers_bis": 6, "bis": -1, "typ": "at",
+      "referenz": "Jes 49,6", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja49,6",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Die Wende zu den Heiden ist bei 13,47 mit Jes 49,6 annotiert."
+    },
+    {
+      "vers_von": 7, "von": 54, "vers_bis": 7, "bis": 71, "typ": "at",
+      "referenz": "Ps 115,9-11", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm115,9-11",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Gottesfürchtige Nichtjuden (Ps 115,9-11) bei 10,2 annotiert; Menges »Heidenjude« steht hier für einen Gottesverehrer, nicht für einen beschnittenen Proselyten."
+    },
+    {
+      "vers_von": 8, "von": 48, "vers_bis": 8, "bis": 71, "typ": "at",
+      "referenz": "Jos 24,15", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Josua24,15",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Hausgemeinschaft als Glaubenseinheit mehrfach geprüft und verworfen (10,2; 11,14; 16,15; 16,31; 16,33)."
+    },
+    {
+      "vers_von": 9, "von": 30, "vers_bis": 9, "bis": 61, "typ": "at",
+      "referenz": "1. Mo 46,2", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Mose46,2",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Nächtliches Traumgesicht schon bei 16,9 inaktiv; die Pointe der Szene deckt der aktive Eintrag zu »Fürchte dich nicht« ab."
+    },
+    { "vers_von": 9, "von": 63, "vers_bis": 10, "bis": -1, "typ": "jesus" },
+    {
+      "vers_von": 9, "von": 64, "vers_bis": 10, "bis": 84, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "Jer 1,7-8", "url": "https://www.bibleserver.com/MENG/Jeremia1,7-8" },
+        { "label": "Jes 41,10", "url": "https://www.bibleserver.com/MENG/Jesaja41,10" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "»Fürchte dich nicht … denn ich bin mit dir« ist die Zusage, mit der Gott Jeremia zum Propheten beruft und Israel in Bedrängnis aufrichtet; Jeremia wird dabei auch Schutz vor seinen Gegnern versprochen. Paulus erhält dieselbe Rückendeckung wie ein Prophet: reden statt verstummen, denn niemand kann ihm etwas anhaben."
+    },
+    {
+      "vers_von": 10, "von": 86, "vers_bis": 10, "bis": -1, "typ": "at",
+      "referenz": "Sach 2,15", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Sacharja2,15",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: »Volk« Gottes für Menschen aus den Heiden bereits bei 15,14 annotiert."
+    },
+    {
+      "vers_von": 13, "von": 38, "vers_bis": 13, "bis": 57, "typ": "at",
+      "referenz": "5. Mo 13,6-11", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/5.Mose13,6-11",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "»Verleiten« erinnert an den Verführer zum Abfall (5. Mo 13), doch die Anklage wird vor dem römischen Statthalter erhoben, und Gallio behandelt sie als innerjüdischen Lehrstreit (V15); Bezug nicht tragend."
+    },
+    {
+      "vers_von": 18, "von": 240, "vers_bis": 18, "bis": -1, "typ": "at",
+      "referenz": "4. Mo 6,5-18", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/4.Mose6,5-18",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Das Scheren des Haupts beendet ein Gelübde nach Art des Nasiräats: Wer sich Gott für eine Zeit weihte, ließ das Haar wachsen und schor es am Ende. Der Heidenapostel hält also selbst an jüdischer Frömmigkeitspraxis fest."
+    },
+    {
+      "vers_von": 21, "von": 50, "vers_bis": 21, "bis": 109, "typ": "at",
+      "referenz": "5. Mo 16,16", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/5.Mose16,16",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Dreimal im Jahr sollten alle Männer Israels zu den Wallfahrtsfesten an der von Gott erwählten Stätte – Jerusalem – erscheinen. Daher das »Ich muß«. Der Satz in eckigen Klammern fehlt in wichtigen Handschriften."
+    },
+    {
+      "vers_von": 22, "von": 20, "vers_bis": 22, "bis": 48, "typ": "at",
+      "referenz": "5. Mo 16,16", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/5.Mose16,16",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "»Hinaufgehen« nach Jerusalem ist der Ausdruck für die Festwallfahrt; inhaltlich durch den aktiven Eintrag in V21 abgedeckt."
+    },
+    {
+      "vers_von": 24, "von": 88, "vers_bis": 24, "bis": 149, "typ": "at",
+      "referenz": "Esra 7,6", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Esra7,6",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Der Schriftkundige erinnert an Esra, aber nur evokativ – keine Formulierungsvorlage, kein erkennbarer Bezug."
+    },
+    {
+      "vers_von": 25, "von": 27, "vers_bis": 25, "bis": 44, "typ": "at",
+      "referenz": "Jes 40,3", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja40,3",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: »Wege des Herrn« bei 13,10 (Hos 14,10) aktiv; Anklang an Jes 40,3 über die Johannestaufe nur evokativ."
+    },
+    {
+      "vers_von": 28, "von": 71, "vers_bis": 28, "bis": -1, "typ": "at",
+      "referenz": "Ps 2,2", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm2,2",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Schriftbeweis für Jesus als Messias wie bei 9,22 und 17,3; keine bestimmte Stelle genannt."
+    }
+  ]
+}

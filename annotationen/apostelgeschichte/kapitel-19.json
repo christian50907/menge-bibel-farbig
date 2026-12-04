@@ -1,0 +1,201 @@
+{
+  "buch": "Apostelgeschichte",
+  "kapitel": 19,
+  "titel": "Johannesjünger in Ephesus · Die Söhne des Skeuas · Verbrannte Zauberbücher · Der Aufruhr des Demetrius",
+  "abschnitte": [
+    { "id": "johannesjuenger", "vers_von": 1, "vers_bis": 7, "titel": "Bekehrung und Taufe der Johannesjünger" },
+    { "id": "lehrtaetigkeit", "vers_von": 8, "vers_bis": 12, "titel": "Die zweijährige Lehr- und Wundertätigkeit des Paulus in Ephesus" },
+    { "id": "aberglaube", "vers_von": 13, "vers_bis": 20, "titel": "Die Überwindung des Aberglaubens (der Beschwörer und Zauberbücher)" },
+    { "id": "reiseplaene", "vers_von": 21, "vers_bis": 22, "titel": "Reisepläne des Paulus" },
+    { "id": "demetrius", "vers_von": 23, "vers_bis": 41, "titel": "Der Aufruhr der Silberarbeiter des Demetrius" }
+  ],
+  "markierungen": [
+    {
+      "vers_von": 4, "von": 102, "vers_bis": 4, "bis": 143, "typ": "at",
+      "referenz": "Mal 3,1", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Maleachi3,1",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: der Kommende nach dem Täufer bereits 13,25 (inaktiv)."
+    },
+    {
+      "vers_von": 6, "von": 4, "vers_bis": 6, "bis": 44, "typ": "at",
+      "referenz": "4. Mo 27,18-23", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/4.Mose27,18-23",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Handauflegung bereits 6,6 aktiv erklärt."
+    },
+    {
+      "vers_von": 6, "von": 81, "vers_bis": 6, "bis": -1, "typ": "at",
+      "referenz": "Joel 3,1", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Joel3,1",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Geistempfang mit Zungenrede und Prophetie nach Joel 3,1 bereits 2,17 und 10,44-46."
+    },
+    {
+      "vers_von": 7, "von": 24, "vers_bis": 7, "bis": -1, "typ": "at",
+      "referenz": "1. Mo 49,28", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Mose49,28",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Ungefähre Zahlangabe (»etwa«) — kein erkennbarer Bezug auf die zwölf Stämme."
+    },
+    {
+      "vers_von": 8, "von": 116, "vers_bis": 8, "bis": 136, "typ": "at",
+      "referenz": "Dan 2,44", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Daniel2,44",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: »Reich Gottes« bereits 1,3 aktiv mit Dan 2,44."
+    },
+    {
+      "vers_von": 9, "von": 18, "vers_bis": 9, "bis": 52, "typ": "at",
+      "referenz": "2. Mo 7,13", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/2.Mose7,13",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "»Verstockt« ist verständliche Alltagssprache; Anklang an Pharao bzw. Ps 95,8 nicht ausgeführt, für das Verständnis nicht nötig."
+    },
+    {
+      "vers_von": 9, "von": 57, "vers_bis": 9, "bis": 73, "typ": "at",
+      "referenz": "Jes 40,3", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja40,3",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: »der Weg« als Name der Bewegung bereits 9,2 und 18,25 (inaktiv)."
+    },
+    {
+      "vers_von": 12, "von": 0, "vers_bis": 12, "bis": 124, "typ": "at",
+      "referenz": "2. Kön 13,21", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/2.Koenige13,21",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Heilkraft über Gegenstände erinnert an Elisa (vgl. 5,15, inaktiv); nur evokativ, kein erkennbarer Rückgriff."
+    },
+    {
+      "vers_von": 13, "von": 46, "vers_bis": 13, "bis": 82, "typ": "at",
+      "referenz": "5. Mo 18,10-11", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/5.Mose18,10-11",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Verbot von Beschwörung und Zauberei bereits 8,9 und 13,6 aktiv."
+    },
+    {
+      "vers_von": 13, "von": 138, "vers_bis": 13, "bis": 177, "typ": "at",
+      "referenz": "2. Mo 20,7", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/2.Mose20,7",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Name als Zauberformel erinnert ans dritte Gebot, aber ohne AT-Formulierungsvorlage; die Pointe ergibt sich aus V15–17."
+    },
+    {
+      "vers_von": 14, "von": 19, "vers_bis": 14, "bis": 100, "typ": "at",
+      "referenz": "3. Mo 10,1-2", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/3.Mose10,1-2",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Priestersöhne mit eigenmächtigem Kult (Nadab und Abihu) als Parallele denkbar, aber im Text nicht angelegt — nur evokativ."
+    },
+    {
+      "vers_von": 16, "von": 122, "vers_bis": 16, "bis": 155, "typ": "at",
+      "referenz": "Am 2,16", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Amos2,16",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Nackt Fliehende nur evokativ; keine Formulierungsvorlage."
+    },
+    {
+      "vers_von": 18, "von": 67, "vers_bis": 18, "bis": 119, "typ": "at",
+      "referenz": "4. Mo 5,6-7", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/4.Mose5,6-7",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Öffentliches Sündenbekenntnis ist allgemeine Frömmigkeitspraxis, kein Bezug auf eine bestimmte Stelle."
+    },
+    {
+      "vers_von": 19, "von": 27, "vers_bis": 19, "bis": 65, "typ": "at",
+      "referenz": "5. Mo 18,10-11", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/5.Mose18,10-11",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Zauberei-Verbot bereits 8,9 und 13,6 aktiv."
+    },
+    {
+      "vers_von": 19, "von": 76, "vers_bis": 19, "bis": 149, "typ": "at",
+      "referenz": "5. Mo 7,25", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/5.Mose7,25",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Die Tora gebietet, Götzenbilder zu verbrennen und ihr Silber und Gold nicht für sich zu behalten, denn es ist ein Greuel. So verfahren die Gläubigen mit den Zauberbüchern: Sie verbrennen sie, statt sie zu verkaufen – obwohl 50.000 Drachmen etwa 50.000 Tageslöhnen entsprachen."
+    },
+    {
+      "vers_von": 20, "von": 0, "vers_bis": 20, "bis": -1, "typ": "at",
+      "referenz": "2. Mo 1,7", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/2.Mose1,7",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Wachstumsnotiz bereits 6,7; 12,24; 13,49 (inaktiv)."
+    },
+    {
+      "vers_von": 23, "von": 57, "vers_bis": 23, "bis": -1, "typ": "at",
+      "referenz": "Jes 40,3", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja40,3",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: »der Weg« als Name der Bewegung bereits 9,2 und 18,25 (inaktiv)."
+    },
+    {
+      "vers_von": 24, "von": 48, "vers_bis": 24, "bis": 91, "typ": "at",
+      "referenz": "Jer 10,9; Jes 40,19", "vgl": true,
+      "urls": [
+        { "label": "Jer 10,9", "url": "https://www.bibleserver.com/MENG/Jeremia10,9" },
+        { "label": "Jes 40,19", "url": "https://www.bibleserver.com/MENG/Jesaja40,19" }
+      ],
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Götzenpolemik gegen Silberschmiede bereits durch V26 (aktiv) und 17,29 abgedeckt."
+    },
+    {
+      "vers_von": 26, "von": 183, "vers_bis": 26, "bis": -1, "typ": "at",
+      "referenz": "Ps 115,4", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm115,4",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Der Vorwurf gibt die jüdische Götzenkritik wieder: »Ihre Götzen sind Silber und Gold, Machwerk von Menschenhänden.« Ausgerechnet ein Silberschmied fasst sie zusammen — sein Gewerbe ist genau das, was der Psalm verspottet."
+    },
+    {
+      "vers_von": 28, "von": 63, "vers_bis": 28, "bis": -1, "typ": "at",
+      "referenz": "Ps 96,4", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm96,4",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Kontrast zu »Groß ist der HERR« nur evokativ; »Groß ist die Artemis« war eine gängige heidnische Akklamation."
+    },
+    {
+      "vers_von": 34, "von": 81, "vers_bis": 34, "bis": -1, "typ": "at",
+      "referenz": "1. Kön 18,26", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Koenige18,26",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Stundenlanges Rufen zur Gottheit erinnert an die Baalspriester am Karmel; nur evokativ, kein erkennbarer Rückgriff."
+    },
+    {
+      "vers_von": 35, "von": 221, "vers_bis": 35, "bis": 260, "typ": "at",
+      "referenz": "Jes 44,9-17", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja44,9-17",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Erzählironie gegenüber V26 (Bild angeblich nicht von Menschenhand); AT-Polemik dort bereits aktiv."
+    },
+    {
+      "vers_von": 37, "von": 48, "vers_bis": 37, "bis": -1, "typ": "at",
+      "referenz": "5. Mo 7,25", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/5.Mose7,25",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Verbot, Silber von Götzenbildern an sich zu nehmen, als Hintergrund zu »Tempelräuber« möglich, aber zu entlegen; bereits V19 aktiv."
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "buch": "Apostelgeschichte",
+  "kapitel": 20,
+  "titel": "Reise durch Mazedonien und Griechenland · Eutychus in Troas · Abschiedsrede an die Ältesten von Ephesus",
+  "abschnitte": [
+    { "id": "griechenland", "vers_von": 1, "vers_bis": 6, "titel": "Reise nach Griechenland und Rückkehr nach Troas" },
+    { "id": "eutychus", "vers_von": 7, "vers_bis": 12, "titel": "Abschiedsfeier des Paulus in Troas; Wiederbelebung des verunglückten Eutychus" },
+    { "id": "milet-reise", "vers_von": 13, "vers_bis": 16, "titel": "Reise des Paulus von Troas bis Milet" },
+    { "id": "abschiedsrede", "vers_von": 17, "vers_bis": 38, "titel": "Zusammenkunft des Paulus mit den Ältesten von Ephesus in Milet; seine Abschiedsrede und sein Scheiden" }
+  ],
+  "markierungen": [
+    {
+      "vers_von": 4, "von": 0, "vers_bis": 4, "bis": -1, "typ": "at",
+      "referenz": "Jes 66,20", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja66,20",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Die Deutung der Begleiter als Kollekten-Delegation der Heidenvölker stützt sich nur auf die Paulusbriefe; der Text der Apostelgeschichte nennt keine Kollekte."
+    },
+    {
+      "vers_von": 6, "von": 26, "vers_bis": 6, "bis": 63, "typ": "at",
+      "referenz": "3. Mo 23,5-6", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/3.Mose23,5-6",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Fest der ungesäuerten Brote bereits 12,3 annotiert."
+    },
+    {
+      "vers_von": 8, "von": 27, "vers_bis": 8, "bis": 44, "typ": "at",
+      "referenz": "1. Kön 17,19", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Koenige17,19",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Das Obergemach der Elia-Erzählung ist durch den Eintrag V10 abgedeckt; allein evokativ."
+    },
+    {
+      "vers_von": 10, "von": 27, "vers_bis": 10, "bis": -1, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "1. Kön 17,21-22", "url": "https://www.bibleserver.com/MENG/1.Koenige17,21-22" },
+        { "label": "2. Kön 4,34", "url": "https://www.bibleserver.com/MENG/2.Koenige4,34" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Elia und Elisa streckten sich über ein totes Kind, bis es wieder lebte. Elia betete, die Seele des Knaben möge in ihn zurückkehren – »Seine Seele ist (wieder) in ihm« meldet genau diese Erhörung."
+    },
+    {
+      "vers_von": 16, "von": 157, "vers_bis": 16, "bis": 182, "typ": "at",
+      "referenz": "3. Mo 23,15-16", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/3.Mose23,15-16",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Pfingsten (Wochenfest) bereits 2,1 annotiert."
+    },
+    {
+      "vers_von": 17, "von": 61, "vers_bis": 17, "bis": 86, "typ": "at",
+      "referenz": "4. Mo 11,16", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/4.Mose11,16",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Älteste als Gemeindeleitung bereits 11,30 und 14,23 (inaktiv)."
+    },
+    {
+      "vers_von": 18, "von": 81, "vers_bis": 18, "bis": -1, "typ": "at",
+      "referenz": "1. Sam 12,2", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Samuel12,2",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Anklang an Samuels Rechenschaft vor dem Volk; durch den Eintrag V33 (1. Sam 12,3) abgedeckt."
+    },
+    {
+      "vers_von": 20, "von": 0, "vers_bis": 20, "bis": 39, "typ": "at",
+      "referenz": "Jer 26,2", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jeremia26,2",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Nichts zurückhalten ist nur inhaltlich verwandt; das Motiv trägt der Eintrag V26–27 (Hes 33)."
+    },
+    {
+      "vers_von": 25, "von": 27, "vers_bis": 25, "bis": 74, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "5. Mo 31,2", "url": "https://www.bibleserver.com/MENG/5.Mose31,2" },
+        { "label": "1. Mo 48,21", "url": "https://www.bibleserver.com/MENG/1.Mose48,21" }
+      ],
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Allgemeines Abschiedsmotiv ohne eigene Vorlage; der Mose-Abschied ist mit V29 (5. Mo 31,29) abgedeckt, V38 wiederholt die Wendung."
+    },
+    {
+      "vers_von": 26, "von": 20, "vers_bis": 26, "bis": 59, "typ": "at",
+      "referenz": "1. Sam 12,5", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Samuel12,5",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Nur formelhafte Ähnlichkeit mit Samuels Zeugenanruf; Samuel-Bezug mit V33 abgedeckt."
+    },
+    {
+      "vers_von": 26, "von": 61, "vers_bis": 27, "bis": -1, "typ": "at",
+      "referenz": "Hes 33,8-9", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Hesekiel33,8-9",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Dahinter steht Hesekiels Wächter (griechisch wörtlich: »rein vom Blut aller«): Warnt er nicht, wird er für den Tod des Gottlosen verantwortlich gemacht; hat er gewarnt, ist er frei. Weil Paulus den ganzen Ratschluss Gottes verkündigt hat, trifft ihn keine Schuld."
+    },
+    {
+      "vers_von": 28, "von": 38, "vers_bis": 28, "bis": 161, "typ": "at",
+      "referenz": "Hes 34,2-10", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Hesekiel34,2-10",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Hirte und Herde sind im AT feste Bilder für die Führer und das Volk. Hes 34 klagt die Hirten Israels an, die sich selbst weiden statt der Herde. Die Ältesten sind als Hirten eingesetzt – die Herde aber gehört Gott."
+    },
+    {
+      "vers_von": 28, "von": 162, "vers_bis": 28, "bis": -1, "typ": "at",
+      "referenz": "Ps 74,2", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm74,2",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Ps 74 erinnert Gott an seine Gemeinde, die er vor alters erworben und zu seinem Eigentumsvolk erlöst hat: Israel. Diese Sprache geht hier auf die Gemeinde der Jünger über; erworben ist sie durch sein eigenes Blut."
+    },
+    {
+      "vers_von": 29, "von": 0, "vers_bis": 29, "bis": 33, "typ": "at",
+      "referenz": "5. Mo 31,29", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/5.Mose31,29",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Wie Mose vor seinem Tod (»Denn ich weiß, daß ihr nach meinem Tode … von dem Wege abweichen werdet«) sagt Paulus beim Abschied den Abfall nach seinem Weggang voraus. Die Rede erhält damit die Form eines Vermächtnisses."
+    },
+    {
+      "vers_von": 29, "von": 34, "vers_bis": 29, "bis": -1, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "Hes 34,5", "url": "https://www.bibleserver.com/MENG/Hesekiel34,5" },
+        { "label": "Hes 22,27", "url": "https://www.bibleserver.com/MENG/Hesekiel22,27" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Eine Herde ohne Hirten wird zur Beute wilder Tiere (Hes 34). Hesekiel nennt die raffgierigen Fürsten Jerusalems »beutegierige Wölfe« in der Mitte des Volkes. Beides kehrt hier wieder: Bedrohung von außen und, nach V30, aus der eigenen Mitte."
+    },
+    {
+      "vers_von": 30, "von": 3, "vers_bis": 30, "bis": -1, "typ": "at",
+      "referenz": "5. Mo 13,14", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/5.Mose13,14",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Anklang an die Verführer »aus deiner Mitte«, aber nicht tragend; 5. Mo 13 bereits 13,6 aktiv, die innere Bedrohung ist durch V29 (Hes 22,27) abgedeckt."
+    },
+    {
+      "vers_von": 32, "von": 12, "vers_bis": 32, "bis": 33, "typ": "at",
+      "referenz": "Ps 31,6", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm31,6",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung von 14,23 (inaktiv); allgemeine Frömmigkeitssprache."
+    },
+    {
+      "vers_von": 32, "von": 99, "vers_bis": 32, "bis": -1, "typ": "at",
+      "referenz": "Jos 14,1-2", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Josua14,1-2",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "»Erbe« wurzelt im Landanteil der Stämme, ist hier aber übertragen und auch ohne diesen Hintergrund verständlich; kein spezifischer Textverweis. Landverteilung bereits 13,19 (inaktiv)."
+    },
+    {
+      "vers_von": 33, "von": 0, "vers_bis": 33, "bis": -1, "typ": "at",
+      "referenz": "1. Sam 12,3", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Samuel12,3",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Auch Samuel legt in seiner Abschiedsrede vor dem Volk Rechenschaft ab: Er hat niemandem etwas weggenommen und kein Geschenk angenommen. Die Rede folgt diesem Muster – der scheidende Führer bezeugt öffentlich, dass er sich nicht bereichert hat."
+    },
+    {
+      "vers_von": 35, "von": 79, "vers_bis": 35, "bis": 106, "typ": "at",
+      "referenz": "Ps 41,2", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm41,2",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Im Griechischen andere Wörter; nur thematisch verwandt (Ps 41 bei 1,16 in anderem Sinn aktiv)."
+    },
+    { "vers_von": 35, "von": 190, "vers_bis": 35, "bis": 221, "typ": "jesus" },
+    {
+      "vers_von": 36, "von": 19, "vers_bis": 36, "bis": 62, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "1. Kön 8,54", "url": "https://www.bibleserver.com/MENG/1.Koenige8,54" },
+        { "label": "Dan 6,11", "url": "https://www.bibleserver.com/MENG/Daniel6,11" }
+      ],
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Übliche Gebetshaltung ohne erkennbare Vorlage."
+    },
+    {
+      "vers_von": 37, "von": 41, "vers_bis": 37, "bis": -1, "typ": "at",
+      "referenz": "1. Mo 45,14-15", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Mose45,14-15",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Umarmen und Küssen beim Abschied ist eine allgemeine Geste, kein Textbezug."
+    }
+  ]
+}

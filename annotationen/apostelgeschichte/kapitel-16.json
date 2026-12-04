@@ -1,0 +1,257 @@
+{
+  "buch": "Apostelgeschichte",
+  "kapitel": 16,
+  "titel": "Timotheus · Ruf nach Mazedonien · Paulus und Silas in Philippi",
+  "abschnitte": [
+    { "id": "landreise", "vers_von": 1, "vers_bis": 10, "titel": "Die Landreise durch Kleinasien bis nach Troas" },
+    { "id": "seereise", "vers_von": 11, "vers_bis": 12, "titel": "Die Seereise nach Mazedonien; Paulus in Philippi" },
+    { "id": "lydia", "vers_von": 13, "vers_bis": 15, "titel": "Bekehrung der Purpurhändlerin Lydia" },
+    { "id": "magd", "vers_von": 16, "vers_bis": 24, "titel": "Die wahrsagende Magd; Paulus und Silas vor Gericht und im Gefängnis" },
+    { "id": "aufseher", "vers_von": 25, "vers_bis": 34, "titel": "Die Bekehrung des Gefängnisaufsehers" },
+    { "id": "entlassung", "vers_von": 35, "vers_bis": 40, "titel": "Die Entlassung des Paulus und Silas aus dem Gefängnis" }
+  ],
+  "markierungen": [
+    {
+      "vers_von": 1, "von": 97, "vers_bis": 1, "bis": 168, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "5. Mo 7,3", "url": "https://www.bibleserver.com/MENG/5.Mose7,3" },
+        { "label": "Esra 9,2", "url": "https://www.bibleserver.com/MENG/Esra9,2" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Die Tora verbietet Israel, sich mit den Völkern des Landes zu verschwägern; seit Esra galt das für alle Nichtjuden. Timotheus stammt aus einer solchen Mischehe: Weil sein Vater Grieche war, blieb er unbeschnitten – für die Juden, die ihn als Sohn einer Jüdin kannten, ein Anstoß. Darum beschneidet Paulus ihn in V3."
+    },
+    {
+      "vers_von": 3, "von": 93, "vers_bis": 3, "bis": 124, "typ": "at",
+      "referenz": "1. Mo 17,12", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Mose17,12",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Beschneidung als Bundeszeichen bereits in 7,8 und 15,1 annotiert; der besondere Hintergrund (Mischehe) steht bei V1."
+    },
+    {
+      "vers_von": 4, "von": 81, "vers_bis": 4, "bis": 151, "typ": "at",
+      "referenz": "3. Mo 17,7-13", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/3.Mose17,7-13",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Die Satzungen des Apostelkonvents und ihr Hintergrund in 3. Mo 17–18 sind bei 15,20 annotiert."
+    },
+    {
+      "vers_von": 5, "von": 63, "vers_bis": 5, "bis": 88, "typ": "at",
+      "referenz": "2. Mo 1,7", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/2.Mose1,7",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wachstumsformel wie 2. Mo 1,7 – schon in 6,7, 12,24 und 13,49 inaktiv; Wiederholung."
+    },
+    {
+      "vers_von": 9, "von": 0, "vers_bis": 9, "bis": 48, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "1. Mo 46,2", "url": "https://www.bibleserver.com/MENG/1.Mose46,2" },
+        { "label": "Hiob 33,15", "url": "https://www.bibleserver.com/MENG/Hiob33,15" }
+      ],
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Nächtliches Gesicht als gängige Offenbarungsform; 1. Mo 46,2 nur ein Anklang, keine Vorlage."
+    },
+    {
+      "vers_von": 13, "von": 11, "vers_bis": 13, "bis": 44, "typ": "at",
+      "referenz": "2. Mo 16,29", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/2.Mose16,29",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Sabbatweg schon in 1,12 aktiv; hier wird keine Wegstrecke betont."
+    },
+    {
+      "vers_von": 13, "von": 45, "vers_bis": 13, "bis": 104, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "Ps 137,1", "url": "https://www.bibleserver.com/MENG/Psalm137,1" },
+        { "label": "Esra 8,21", "url": "https://www.bibleserver.com/MENG/Esra8,21" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Wo es keine Synagoge gab, trafen sich Juden in der Fremde am Wasser. Schon die Verbannten saßen »an Babels Strömen«, und Esra rief am Fluss Ahawa ein Fasten aus. Darum sucht Paulus die Gebetsstätte nicht in der Stadt, sondern draußen am Fluss."
+    },
+    {
+      "vers_von": 14, "von": 40, "vers_bis": 14, "bis": 65, "typ": "at",
+      "referenz": "Ps 115,9-11", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm115,9-11",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: »Gottesfürchtige« als Bezeichnung für Heiden, die sich zum Gott Israels halten, bereits in 10,2 annotiert."
+    },
+    {
+      "vers_von": 14, "von": 137, "vers_bis": 14, "bis": 166, "typ": "at",
+      "referenz": "5. Mo 29,3", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/5.Mose29,3",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Gott als der, der das verstehende Herz schenkt – allgemeine Frömmigkeitssprache ohne Formulierungsbezug."
+    },
+    {
+      "vers_von": 15, "von": 18, "vers_bis": 15, "bis": 41, "typ": "at",
+      "referenz": "Jos 24,15", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Josua24,15",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Das ganze Haus (Jos 24,15) – schon in 10,2, 11,14 und V31 inaktiv; Wiederholung."
+    },
+    {
+      "vers_von": 15, "von": 159, "vers_bis": 15, "bis": -1, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "1. Mo 18,3", "url": "https://www.bibleserver.com/MENG/1.Mose18,3" },
+        { "label": "1. Mo 19,2-3", "url": "https://www.bibleserver.com/MENG/1.Mose19,2-3" }
+      ],
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Drängende Gastfreundschaft wie bei Abraham und Lot – Anklang, für das Verständnis nicht nötig; vgl. 10,19 und 11,11 inaktiv."
+    },
+    {
+      "vers_von": 16, "von": 98, "vers_bis": 16, "bis": 138, "typ": "at",
+      "referenz": "3. Mo 20,27", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/3.Mose20,27",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Griechisch heißt er »Pythongeist«, nach der Orakelschlange von Delphi. Das Gesetz kennt solche Geister: Wer einen Wahrsagegeist in sich hatte, sollte in Israel mit dem Tod bestraft werden. Aus der Magd spricht also eine verbotene Macht – auch wenn ihre Worte in V17 wahr klingen."
+    },
+    {
+      "vers_von": 17, "von": 51, "vers_bis": 17, "bis": 95, "typ": "at",
+      "referenz": "Dan 3,26", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Daniel3,26",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Mit denselben Worten ruft im Buch Daniel der heidnische König Nebukadnezar die drei Männer aus dem Feuerofen: »ihr Diener des höchsten Gottes«. Wie dort bekennt hier eine heidnische Stimme, wem diese Männer dienen."
+    },
+    {
+      "vers_von": 17, "von": 97, "vers_bis": 17, "bis": 137, "typ": "at",
+      "referenz": "Ps 67,3", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm67,3",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "»Weg … Heil« klingt griechisch an Ps 67,3 (LXX) an; nicht tragend, V17 trägt schon der Span zu Dan 3,26."
+    },
+    {
+      "vers_von": 20, "von": 46, "vers_bis": 21, "bis": -1, "typ": "at",
+      "referenz": "Est 3,8", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Ester3,8",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Die Anklage folgt einem Muster, das jeder Jude aus dem Buch Ester kannte, das am Purimfest verlesen wurde: Haman verklagt die Juden beim König, weil ihre Gesetze von denen aller Völker abweichen. Auch hier genügt »sie sind Juden« als Vorwurf."
+    },
+    {
+      "vers_von": 22, "von": 117, "vers_bis": 22, "bis": 147, "typ": "at",
+      "referenz": "5. Mo 25,2-3", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/5.Mose25,2-3",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Römische Rutenstrafe durch die Stadtrichter, nicht die jüdische Geißelstrafe der Tora (vgl. 5,40) – kein AT-Hintergrund."
+    },
+    {
+      "vers_von": 24, "von": 35, "vers_bis": 24, "bis": 73, "typ": "at",
+      "referenz": "Jer 37,16", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jeremia37,16",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Jeremias unterirdisches Gewölbe nur ein Bild; der Bezug zur Gefangenschaft steht beim Block (Jer 20,2)."
+    },
+    {
+      "vers_von": 24, "von": 78, "vers_bis": 24, "bis": 116, "typ": "at",
+      "referenz": "Jer 20,2", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jeremia20,2",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Der Block war ein Holzgestell, das die Füße einklemmte – eine Qual, nicht bloß eine Fessel. Auch den Propheten Jeremia ließ man für seine Botschaft schlagen und »in den Block legen«. Paulus und Silas teilen das Los der verfolgten Propheten."
+    },
+    {
+      "vers_von": 25, "von": 0, "vers_bis": 25, "bis": 75, "typ": "at",
+      "referenz": "Ps 119,62", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm119,62",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Nächtliches Gotteslob wie in Ps 119,62 – Anklang an »Mitternacht«, aber für das Verständnis nicht nötig."
+    },
+    {
+      "vers_von": 26, "von": 0, "vers_bis": 26, "bis": 92, "typ": "at",
+      "referenz": "Ps 18,8", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm18,8",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Das Beben als Antwort Gottes auf das Gebet ist bei 4,31 annotiert."
+    },
+    {
+      "vers_von": 26, "von": 94, "vers_bis": 26, "bis": 129, "typ": "at",
+      "referenz": "Ps 107,16", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm107,16",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Gott zerbricht eherne Türen (Ps 107,16) – nur ein Bild; wie 12,10 inaktiv."
+    },
+    {
+      "vers_von": 26, "von": 135, "vers_bis": 26, "bis": 173, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "Ps 107,14", "url": "https://www.bibleserver.com/MENG/Psalm107,14" },
+        { "label": "Ps 146,7", "url": "https://www.bibleserver.com/MENG/Psalm146,7" }
+      ],
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Fesselbruch nur thematisch; konsistent mit 12,7 und 12,10 (inaktiv)."
+    },
+    {
+      "vers_von": 27, "von": 105, "vers_bis": 27, "bis": 157, "typ": "at",
+      "referenz": "1. Kön 20,39", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Koenige20,39",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Haftung des Wächters mit dem Leben; Hintergrund ist römisches Recht, konsistent mit 12,19 (inaktiv)."
+    },
+    {
+      "vers_von": 31, "von": 45, "vers_bis": 31, "bis": 89, "typ": "at",
+      "referenz": "Jos 24,15", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Josua24,15",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung von 10,2 und 11,14 (das ganze Haus) — nur Anklang."
+    },
+    {
+      "vers_von": 33, "von": 100, "vers_bis": 33, "bis": 144, "typ": "at",
+      "referenz": "Jos 24,15", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Josua24,15",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Das ganze Haus (Jos 24,15) – schon in 10,2, 11,14 und V31 inaktiv; Wiederholung."
+    },
+    {
+      "vers_von": 34, "von": 46, "vers_bis": 34, "bis": 73, "typ": "at",
+      "referenz": "Ps 23,5", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm23,5",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Der gedeckte Tisch vor den Verfolgten klingt an Ps 23,5 an, wird aber nicht aufgegriffen – nur evokativ."
+    },
+    {
+      "vers_von": 34, "von": 78, "vers_bis": 34, "bis": 112, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "5. Mo 12,7", "url": "https://www.bibleserver.com/MENG/5.Mose12,7" },
+        { "label": "5. Mo 14,26", "url": "https://www.bibleserver.com/MENG/5.Mose14,26" }
+      ],
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Freude mit dem ganzen Haus wie bei den Opfermahlzeiten (5. Mo 12,7) – nur ein Anklang."
+    },
+    {
+      "vers_von": 36, "von": 160, "vers_bis": 36, "bis": 183, "typ": "at",
+      "referenz": "1. Sam 1,17", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Samuel1,17",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "»In Frieden« als gängige Abschiedsformel eines heidnischen Aufsehers; vgl. 15,33 inaktiv."
+    }
+  ]
+}
