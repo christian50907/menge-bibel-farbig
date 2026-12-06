@@ -1,0 +1,13 @@
+#!/bin/sh
+# Erzeugt sitemap.xml neu, wenn der Commit etwas unter annotationen/ ändert,
+# und nimmt sie in denselben Commit auf.
+# Aktivieren (einmalig pro Klon): git config core.hooksPath tools/hooks
+
+if git diff --cached --name-only | grep -q '^annotationen/'; then
+  python tools/make_sitemap.py || {
+    echo "pre-commit: make_sitemap.py fehlgeschlagen, Commit abgebrochen" >&2
+    exit 1
+  }
+  git add sitemap.xml
+fi
+exit 0
