@@ -3,7 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Menge-Bibel — Annotationsprojekt</title>
+  <title>Menge-Bibel farbig</title>
+  <meta name="description" id="meta-description" content="">
+  <link rel="canonical" id="link-canonical" href="https://christian50907.github.io/menge-bibel-farbig/kapitel.html">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -433,7 +435,13 @@ async function ladeSeite() {
     const hatVerse = elemente.some(e => e.typ === 'absatz' && e.verse.length > 0);
     if (!hatVerse) throw new Error(`Keine Verse gefunden für Kapitel ${kapitel}`);
 
-    document.title = `${info.name} ${kapitel} — Menge-Bibel Annotationsprojekt`;
+    document.title = `${info.name} ${kapitel} – Menge-Bibel farbig mit AT-Bezügen`;
+    const titelText = (anno.titel || "").trim().replace(/[.\s]+$/, "");
+    document.getElementById("meta-description").content =
+      `${info.name} ${kapitel}: ${titelText ? titelText + ". " : ""}` +
+      `Menge-Übersetzung mit KI-gestützt markierten Bezügen zum Alten Testament.`;
+    document.getElementById("link-canonical").href =
+      `https://christian50907.github.io/menge-bibel-farbig/kapitel.html?buch=${buch}&kapitel=${kapitel}`;
 
     const liste  = info.kapitel;
     const posIdx = liste.indexOf(kapitel);
