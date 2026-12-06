@@ -1,0 +1,241 @@
+{
+  "buch": "Apostelgeschichte",
+  "kapitel": 22,
+  "titel": "Rede des Paulus an das Volk · Berufung auf das römische Bürgerrecht",
+  "abschnitte": [
+    { "id": "rede", "vers_von": 1, "vers_bis": 21, "titel": "Rede des Paulus an das Volk (Bericht über seine Bekehrung und über den von Jesus empfangenen Auftrag)" },
+    { "id": "gewahrsam", "vers_von": 22, "vers_bis": 29, "titel": "Die Wirkung der Rede; Paulus in Gewahrsam bei dem römischen Obersten" },
+    { "id": "hoher-rat", "vers_von": 30, "vers_bis": 30, "titel": "Paulus vor dem Hohen Rat der Juden" }
+  ],
+  "markierungen": [
+    {
+      "vers_von": 3, "von": 200, "vers_bis": 3, "bis": 232, "typ": "at",
+      "referenz": "4. Mo 25,11-13", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/4.Mose25,11-13",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Das Eifern nach dem Vorbild des Pinehas ist in 21,20 aktiv annotiert; hier greift Paulus nur denselben Begriff auf."
+    },
+    {
+      "vers_von": 4, "von": 26, "vers_bis": 4, "bis": 48, "typ": "at",
+      "referenz": "Jes 40,3", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja40,3",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Griechisch »der Weg«; bereits in 9,2, 18,25 und 19,23 geprüft und inaktiv gelassen."
+    },
+    {
+      "vers_von": 6, "von": 108, "vers_bis": 6, "bis": -1, "typ": "at",
+      "referenz": "Hes 1,28", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Hesekiel1,28",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Das Licht vom Himmel als Gotteserscheinung ist in 9,3-4 aktiv annotiert."
+    },
+    { "vers_von": 7, "von": 60, "vers_bis": 7, "bis": -1, "typ": "jesus" },
+    {
+      "vers_von": 7, "von": 60, "vers_bis": 7, "bis": 72, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "2. Mo 3,4", "url": "https://www.bibleserver.com/MENG/2.Mose3,4" },
+        { "label": "1. Sam 3,10", "url": "https://www.bibleserver.com/MENG/1.Samuel3,10" }
+      ],
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Der doppelte Namensruf als Berufungsform ist in 9,4 aktiv annotiert."
+    },
+    {
+      "vers_von": 7, "von": 73, "vers_bis": 7, "bis": -1, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "1. Sam 24,15", "url": "https://www.bibleserver.com/MENG/1.Samuel24,15" },
+        { "label": "1. Sam 26,18", "url": "https://www.bibleserver.com/MENG/1.Samuel26,18" }
+      ],
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Die Saul-David-Anspielung (»Wen verfolgst du?«) ist in 9,4 aktiv annotiert."
+    },
+    {
+      "vers_von": 8, "von": 16, "vers_bis": 8, "bis": 36, "typ": "at",
+      "referenz": "2. Mo 3,13", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/2.Mose3,13",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Die Frage nach dem Namen wie Moses Frage am Dornbusch wurde in 9,5 geprüft und inaktiv gelassen."
+    },
+    { "vers_von": 8, "von": 54, "vers_bis": 8, "bis": -1, "typ": "jesus" },
+    {
+      "vers_von": 9, "von": 0, "vers_bis": 9, "bis": -1, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "5. Mo 4,12", "url": "https://www.bibleserver.com/MENG/5.Mose4,12" },
+        { "label": "Dan 10,7", "url": "https://www.bibleserver.com/MENG/Daniel10,7" }
+      ],
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Die Begleiter, die nur einen Teil der Offenbarung wahrnehmen, sind in 9,7 aktiv annotiert; hier mit umgekehrter Verteilung (Licht ja, Stimme nein), die Pointe bleibt dieselbe."
+    },
+    { "vers_von": 10, "von": 71, "vers_bis": 10, "bis": -1, "typ": "jesus" },
+    {
+      "vers_von": 10, "von": 71, "vers_bis": 10, "bis": -1, "typ": "at",
+      "referenz": "Hes 3,22", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Hesekiel3,22",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Der Auftrag »Steh auf und geh« wurde schon in 9,6 geprüft und als allgemeine Wendung inaktiv gelassen."
+    },
+    {
+      "vers_von": 11, "von": 14, "vers_bis": 11, "bis": 124, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "2. Kön 6,18-20", "url": "https://www.bibleserver.com/MENG/2.Koenige6,18-20" },
+        { "label": "5. Mo 28,28-29", "url": "https://www.bibleserver.com/MENG/5.Mose28,28-29" }
+      ],
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "2. Kön 6 wiederholt 9,8 (inaktiv). Der Anklang von »Mittag« (V6) an 5. Mo 28,29 trägt nicht: Die Blindheit kommt vom Lichtglanz, nicht aus dem Bundesfluch (dieser in 13,11)."
+    },
+    {
+      "vers_von": 13, "von": 44, "vers_bis": 13, "bis": 79, "typ": "at",
+      "referenz": "Jes 42,7", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja42,7",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Das Gottesknecht-Motiv »blinde Augen öffnen« ist nur thematisch verwandt, keine gemeinsame Formulierung; 9,17-18 ebenfalls ohne Annotation."
+    },
+    {
+      "vers_von": 14, "von": 19, "vers_bis": 14, "bis": 42, "typ": "at",
+      "referenz": "2. Mo 3,15", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/2.Mose3,15",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: »Der Gott unserer Väter« ist in 3,13 aktiv annotiert (5,30 inaktiv)."
+    },
+    {
+      "vers_von": 14, "von": 43, "vers_bis": 14, "bis": 65, "typ": "at",
+      "referenz": "Jer 1,5", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jeremia1,5",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Die prophetische Bestimmung ist in 9,15 aktiv annotiert."
+    },
+    {
+      "vers_von": 14, "von": 97, "vers_bis": 14, "bis": 110, "typ": "at",
+      "referenz": "Jes 53,11", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja53,11",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: »Der Gerechte« als Titel für Jesus ist in 3,14 aktiv annotiert (7,52 inaktiv)."
+    },
+    {
+      "vers_von": 14, "von": 124, "vers_bis": 14, "bis": -1, "typ": "at",
+      "referenz": "4. Mo 12,8", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/4.Mose12,8",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Der Anklang an Mose (»von Mund zu Mund«) ist nur evokativ; gemeint ist die Qualifikation als Augen- und Ohrenzeuge (V15)."
+    },
+    {
+      "vers_von": 15, "von": 0, "vers_bis": 15, "bis": 57, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "Jes 43,10", "url": "https://www.bibleserver.com/MENG/Jesaja43,10" },
+        { "label": "Jer 1,5", "url": "https://www.bibleserver.com/MENG/Jeremia1,5" }
+      ],
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Zeugenauftrag (1,8) und prophetische Berufung für die Völker (9,15) sind bereits aktiv annotiert."
+    },
+    {
+      "vers_von": 16, "von": 62, "vers_bis": 16, "bis": 84, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "Ps 51,4", "url": "https://www.bibleserver.com/MENG/Psalm51,4" },
+        { "label": "Hes 36,25", "url": "https://www.bibleserver.com/MENG/Hesekiel36,25" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Sünden abwaschen ist ein AT-Bild: David betet nach seinem Ehebruch »Wasche völlig mir ab meine Schuld«, und Hesekiel kündigt an, Gott werde reines Wasser über sein Volk sprengen. In der Taufe geschieht diese erbetene und verheißene Reinigung von Schuld."
+    },
+    {
+      "vers_von": 16, "von": 86, "vers_bis": 16, "bis": -1, "typ": "at",
+      "referenz": "Joel 3,5", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Joel3,5",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Das Anrufen des Namens ist mit dem Joel-Zitat in 2,21 aktiv annotiert (9,14 inaktiv)."
+    },
+    {
+      "vers_von": 17, "von": 50, "vers_bis": 17, "bis": -1, "typ": "at",
+      "referenz": "Jes 6,1-9", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja6,1-9",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Jesaja sah im Tempel Gott thronen, hielt sich für unwürdig und wurde doch gesandt. Paulus erlebt im Tempel dasselbe: eine Schau, seinen eigenen Einwand (V19–20) und die Sendung zu den Heiden (V21)."
+    },
+    { "vers_von": 18, "von": 28, "vers_bis": 18, "bis": -1, "typ": "jesus" },
+    {
+      "vers_von": 18, "von": 75, "vers_bis": 18, "bis": 132, "typ": "at",
+      "referenz": "Hes 3,7", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Hesekiel3,7",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Auch Hesekiel hört bei seiner Berufung, dass Israel nicht auf ihn hören wird, weil es auch auf Gott nicht hört. Die Ablehnung entwertet die Sendung also nicht, sondern gehört von Anfang an zum Prophetenauftrag."
+    },
+    {
+      "vers_von": 19, "von": 19, "vers_bis": 19, "bis": 48, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "2. Mo 4,1", "url": "https://www.bibleserver.com/MENG/2.Mose4,1" },
+        { "label": "Jer 1,6", "url": "https://www.bibleserver.com/MENG/Jeremia1,6" }
+      ],
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Der Einwand des Berufenen ähnelt Mose und Jeremia nur strukturell, ohne Formulierungsvorlage; die Parallele Schau–Einwand–Sendung trägt die Jes-6-Annotation in V17."
+    },
+    {
+      "vers_von": 19, "von": 125, "vers_bis": 19, "bis": 159, "typ": "at",
+      "referenz": "5. Mo 25,2-3", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/5.Mose25,2-3",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Die synagogale Prügelstrafe nach 5. Mo 25 ist in 5,40 aktiv annotiert."
+    },
+    {
+      "vers_von": 20, "von": 118, "vers_bis": 20, "bis": 154, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "3. Mo 24,14", "url": "https://www.bibleserver.com/MENG/3.Mose24,14" },
+        { "label": "5. Mo 17,7", "url": "https://www.bibleserver.com/MENG/5.Mose17,7" }
+      ],
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Die abgelegten Gewänder der Steinigungszeugen sind in 7,58 aktiv annotiert."
+    },
+    { "vers_von": 21, "von": 24, "vers_bis": 21, "bis": 103, "typ": "jesus" },
+    {
+      "vers_von": 21, "von": 54, "vers_bis": 21, "bis": 102, "typ": "at",
+      "referenz": "Jes 49,6", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja49,6",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Die Sendung zu den Heiden als Auftrag des Gottesknechts ist in 13,47 (Zitat) und 9,15 aktiv annotiert."
+    },
+    {
+      "vers_von": 22, "von": 85, "vers_bis": 22, "bis": 133, "typ": "at",
+      "referenz": "Jes 53,8", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja53,8",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Anklang nur über die griechische Übersetzung (»von der Erde weggenommen«); der Menge-Wortlaut ist anders, und näher liegt der Ruf gegen Jesus (Lk 23,18). Wie 21,36 inaktiv."
+    },
+    {
+      "vers_von": 23, "von": 38, "vers_bis": 23, "bis": 93, "typ": "at",
+      "referenz": "2. Sam 16,13", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/2.Samuel16,13",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Staub aufwirbeln gehört im AT zur Verfluchung: So begleitete Simei den fliehenden David mit Flüchen, Steinwürfen und Staub. Das Abwerfen der Mäntel erinnert an die Steinigung des Stephanus, von der Paulus eben erzählt hat — die Menge zeigt offen Verwerfung und Mordwillen."
+    }
+  ]
+}
