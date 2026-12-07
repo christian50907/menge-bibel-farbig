@@ -1,0 +1,95 @@
+{
+  "buch": "Apostelgeschichte",
+  "kapitel": 25,
+  "titel": "Paulus beruft sich auf den Kaiser · Festus und Agrippa · Vorführung vor Agrippa",
+  "abschnitte": [
+    { "id": "berufung", "vers_von": 1, "vers_bis": 12, "titel": "Wiederaufnahme des Prozesses; Festus in Jerusalem und in Cäsarea; Paulus beruft sich auf den Kaiser" },
+    { "id": "agrippa", "vers_von": 13, "vers_bis": 22, "titel": "Herodes Agrippa II. und Bernice als Besuchsgäste bei Festus in Cäsarea; Festus teilt dem Agrippa die Sache des Paulus mit" },
+    { "id": "vorfuehrung", "vers_von": 23, "vers_bis": 27, "titel": "Vorführung des Paulus vor Agrippa und Festus" }
+  ],
+  "markierungen": [
+    {
+      "vers_von": 3, "von": 115, "vers_bis": 3, "bis": -1, "typ": "at",
+      "referenz": "Hos 6,9", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Hosea6,9",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Der Mordplan unterwegs ist bei 23,15 schon mit Hos 6,9 inaktiv geprüft. Dort morden Priester »auf der Straße« — ähnliche Lage, aber kein erkennbares Zitat."
+    },
+    {
+      "vers_von": 7, "von": 90, "vers_bis": 7, "bis": 185, "typ": "at",
+      "referenz": "5. Mo 19,15-18", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/5.Mose19,15-18",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Unbewiesene Anklagen erinnern an die Zeugenregel, aber es ist ein römisches Verfahren; falsche Zeugen sind bei 6,13 aktiv, die Zeugenregel bei 24,19 inaktiv. Wiederholung."
+    },
+    {
+      "vers_von": 8, "von": 61, "vers_bis": 8, "bis": 114, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "Jer 26,11", "url": "https://www.bibleserver.com/MENG/Jeremia26,11" },
+        { "label": "Hes 44,7", "url": "https://www.bibleserver.com/MENG/Hesekiel44,7" }
+      ],
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Die Anklage wegen Gesetz und Tempel ist bei 6,13, 21,28 und 24,6 schon behandelt. Hier wird sie nur verneint, ohne neue AT-Dimension."
+    },
+    {
+      "vers_von": 10, "von": 117, "vers_bis": 10, "bis": 156, "typ": "at",
+      "referenz": "1. Sam 12,3-4", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Samuel12,3-4",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Samuels Unschuldsbeteuerung (1. Sam 12,3-4) ist bei 20,33 aktiv. Hier nur knappe Verteidigung vor dem römischen Richter, ohne gemeinsame Formulierung. Wiederholung."
+    },
+    {
+      "vers_von": 11, "von": 76, "vers_bis": 11, "bis": 113, "typ": "at",
+      "referenz": "Jer 26,14-15", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jeremia26,14-15",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Parallele zum Prozess Jeremias, der sich den Richtern ausliefert und zugleich seine Unschuld beteuert — nur Ähnlichkeit der Lage, keine gemeinsame Formulierung. Das Jeremia-Prozessmotiv ist bei 5,28 schon aktiv."
+    },
+    {
+      "vers_von": 15, "von": 50, "vers_bis": 15, "bis": 94, "typ": "at",
+      "referenz": "4. Mo 11,16", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/4.Mose11,16",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Die Ältesten nach 4. Mo 11,16 sind im Buch schon vielfach inaktiv (4,5; 6,12; 11,30; 14,23; 20,17; 21,18). Hier nur die Ratsführung, ohne neuen Bezug."
+    },
+    {
+      "vers_von": 16, "von": 118, "vers_bis": 16, "bis": -1, "typ": "at",
+      "referenz": "5. Mo 19,17", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/5.Mose19,17",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Festus beruft sich ausdrücklich auf römischen Brauch; wie bei 24,19 kein AT-Bezug nötig."
+    },
+    {
+      "vers_von": 19, "von": 112, "vers_bis": 19, "bis": -1, "typ": "at",
+      "referenz": "Dan 12,2", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Daniel12,2",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Auferstehung ist bei 24,15 (Dan 12,2) aktiv; hier nur Festus' heidnische Wiedergabe des Streitpunkts. Wiederholung."
+    },
+    {
+      "vers_von": 24, "von": 214, "vers_bis": 24, "bis": 252, "typ": "at",
+      "referenz": "Jes 53,8", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja53,8",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung des Volksrufs von 21,36 und 22,22 (dort inaktiv); Anklang an Jes 53,8 nur über die griechische Übersetzung."
+    },
+    {
+      "vers_von": 25, "von": 42, "vers_bis": 25, "bis": 91, "typ": "at",
+      "referenz": "5. Mo 21,22", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/5.Mose21,22",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wortanklang »todeswürdig« wie bei 13,28 (inaktiv); hier das Urteil eines römischen Richters. Wiederholung."
+    }
+  ]
+}
