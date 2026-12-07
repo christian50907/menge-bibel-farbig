@@ -1,0 +1,94 @@
+{
+  "buch": "Apostelgeschichte",
+  "kapitel": 28,
+  "titel": "Paulus auf Malta · Weiterreise nach Rom · Paulus und die Juden Roms · Zwei Jahre ungehindert",
+  "abschnitte": [
+    { "id": "malta", "vers_von": 1, "vers_bis": 6, "titel": "Überwinterung auf Malta; Rettung des Paulus aus Lebensgefahr" },
+    { "id": "publius", "vers_von": 7, "vers_bis": 10, "titel": "Paulus heilt den Vater des Publius und andere Kranke" },
+    { "id": "weiterreise", "vers_von": 11, "vers_bis": 15, "titel": "Weiterreise über Syrakus und Puteoli nach Rom" },
+    { "id": "juden-roms", "vers_von": 16, "vers_bis": 29, "titel": "Verhandlungen des Paulus mit den Häuptern der römischen Juden" },
+    { "id": "zwei-jahre", "vers_von": 30, "vers_bis": 31, "titel": "Des Paulus zweijähriges Wirken in der Gefangenschaft zu Rom" }
+  ],
+  "markierungen": [
+    {
+      "vers_von": 4, "von": 86, "vers_bis": 4, "bis": -1, "typ": "at",
+      "referenz": "Am 5,19", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Amos5,19",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Amos' Bild (einer Gefahr entronnen, dann beim Anlehnen an die Wand von der Schlange gebissen) passt zur Logik der Inselbewohner, wird aber nicht aufgegriffen; ihre Deutung ist heidnisch (Göttin Dike). Nur evokativ."
+    },
+    {
+      "vers_von": 5, "von": 0, "vers_bis": 5, "bis": -1, "typ": "at",
+      "referenz": "Ps 91,10-13", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm91,10-13",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Ps 91 verheißt dem, der sich in Gottes Schutz birgt: »Kein Übel wird dir begegnen« und »über Löwen und Ottern wirst du schreiten«. Die Inselbewohner lesen den Biss als Strafe einer Rachegöttin; die Erzählung zeigt dagegen Gottes Schutz über seinem Boten, der Rom erreichen soll."
+    },
+    {
+      "vers_von": 6, "von": 212, "vers_bis": 6, "bis": 234, "typ": "at",
+      "referenz": "Hes 28,2", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Hesekiel28,2",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Gegenstück zu 12,22 (Hes 28,2 dort aktiv) und 14,11-15: Heiden halten Paulus für einen Gott. Keine eigene AT-Vorlage; Wiederholung des Motivs."
+    },
+    {
+      "vers_von": 8, "von": 124, "vers_bis": 8, "bis": 159, "typ": "at",
+      "referenz": "4. Mo 27,18-23", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/4.Mose27,18-23",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Handauflegung ist bei 6,6 aktiv annotiert (dort Amtseinsetzung). Als Heilungsgeste klingt sie nur in 2. Kön 5,11 an (Naaman); kein erkennbarer Bezug. Wie 9,12 nicht annotiert."
+    },
+    {
+      "vers_von": 20, "von": 108, "vers_bis": 20, "bis": 138, "typ": "at",
+      "referenz": "Jer 17,13", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jeremia17,13",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Im AT ist »Hoffnung Israels« ein Gottestitel (Jer 14,8; 17,13). Hier meint der Ausdruck die verheißene Auferstehung, die bei 24,15 (Dan 12,2) und 26,6-7 bereits erklärt ist. Wiederholung."
+    },
+    {
+      "vers_von": 23, "von": 248, "vers_bis": 23, "bis": 311, "typ": "at",
+      "referenz": "Neh 8,8", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Nehemia8,8",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Gesetz und Propheten als Schriftgrundlage — Wiederholung von 13,15; wie 24,14 und 26,22 nicht annotiert."
+    },
+    {
+      "vers_von": 26, "von": 0, "vers_bis": 27, "bis": -1, "typ": "at",
+      "referenz": "Jes 6,9-10", "vgl": false,
+      "url": "https://www.bibleserver.com/MENG/Jesaja6,9-10",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Jesaja wurde bei seiner Berufung zu einem Volk gesandt, das nicht hören wird. Der Wortlaut folgt der griechischen Übersetzung (LXX): Dort verschließt das Volk selbst die Augen, im hebräischen Text soll der Prophet es verstocken. Die Ablehnung in Rom erscheint so als alte Erfahrung Israels, nicht als Scheitern der Botschaft."
+    },
+    {
+      "vers_von": 28, "von": 0, "vers_bis": 28, "bis": -1, "typ": "at",
+      "referenz": "Ps 98,2-3", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm98,2-3",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Ps 98 besingt, dass Gott seine Rettung vor den Augen der Völker kundgetan hat und alle Enden der Erde sie schauen. In der griechischen Übersetzung (LXX) stehen dieselben Wörter wie hier: kundtun, »Rettung Gottes« und »Völker« (dasselbe Wort wie »Heiden«). Das Heil für die Heiden kündigt Israels Lobgesang selbst an."
+    },
+    {
+      "vers_von": 28, "von": 32, "vers_bis": 28, "bis": 52, "typ": "at",
+      "referenz": "Jes 40,5", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja40,5",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "»Rettung Gottes« steht nur in der LXX von Jes 40,5 (Menge: »Herrlichkeit des HERRN«); die Brücke wäre zu lang. Ps 98,2-3 trägt Wortlaut und Pointe bereits."
+    },
+    {
+      "vers_von": 31, "von": 21, "vers_bis": 31, "bis": 37, "typ": "at",
+      "referenz": "Dan 2,44", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Daniel2,44",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Reich Gottes ist bei 1,3 mit Dan 2,44 aktiv annotiert; die Rahmung des Buches (1,3 / 28,31) braucht keinen zweiten Eintrag. Wiederholung."
+    }
+  ]
+}
