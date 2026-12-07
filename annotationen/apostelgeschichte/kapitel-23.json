@@ -1,0 +1,163 @@
+{
+  "buch": "Apostelgeschichte",
+  "kapitel": 23,
+  "titel": "Paulus vor dem Hohen Rat · Mordanschlag der Juden · Überführung nach Cäsarea",
+  "abschnitte": [
+    { "id": "hoher-rat", "vers_von": 1, "vers_bis": 11, "titel": "Paulus vor dem Hohen Rat der Juden" },
+    { "id": "mordanschlag", "vers_von": 12, "vers_bis": 22, "titel": "Mordanschlag der Juden gegen Paulus" },
+    { "id": "caesarea", "vers_von": 23, "vers_bis": 35, "titel": "Brief des Obersten Lysias an den Statthalter Felix; Überführung des Paulus von Jerusalem nach Cäsarea" }
+  ],
+  "markierungen": [
+    {
+      "vers_von": 1, "von": 67, "vers_bis": 1, "bis": -1, "typ": "at",
+      "referenz": "Hiob 27,6", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Hiob27,6",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Gängige Unschuldsbeteuerung, keine Formulierung mit erkennbarer Vorlage."
+    },
+    {
+      "vers_von": 2, "von": 78, "vers_bis": 2, "bis": -1, "typ": "at",
+      "referenz": "1. Kön 22,24", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Koenige22,24",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Der Schlag gegen den Propheten Micha ist nur ein evokatives Bild; der Text greift die Szene nicht auf. Der rechtliche Kern steht in V3."
+    },
+    {
+      "vers_von": 3, "von": 25, "vers_bis": 3, "bis": 69, "typ": "at",
+      "referenz": "Hes 13,10-15", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Hesekiel13,10-15",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Bei Hesekiel übertünchen falsche Propheten eine brüchige Mauer mit Kalk: Sie reden von Heil, wo keines ist. Gott kündigt an, die Mauer niederzureißen. »Getünchte Wand« ist also kein bloßes Schimpfwort, sondern ein prophetisches Gerichtswort — außen sauber, innen brüchig."
+    },
+    {
+      "vers_von": 3, "von": 70, "vers_bis": 3, "bis": -1, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "3. Mo 19,15", "url": "https://www.bibleserver.com/MENG/3.Mose19,15" },
+        { "label": "5. Mo 25,1-2", "url": "https://www.bibleserver.com/MENG/5.Mose25,1-2" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Das Gesetz verbietet Unrecht beim Rechtsprechen und sieht Schläge erst vor, wenn ein Urteil gesprochen ist. Ananias lässt einen Angeklagten vor jedem Urteil schlagen — der Richter bricht das Gesetz, nach dem er richten soll."
+    },
+    {
+      "vers_von": 5, "von": 23, "vers_bis": 5, "bis": 44, "typ": "at",
+      "referenz": "4. Mo 15,27-30", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/4.Mose15,27-30",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Unterscheidung von Sünden aus Unwissenheit ist in 3,17 aktiv annotiert; hier nur eine persönliche Entschuldigung ohne Textbezug."
+    },
+    {
+      "vers_von": 5, "von": 109, "vers_bis": 5, "bis": -1, "typ": "at",
+      "referenz": "2. Mo 22,27", "vgl": false,
+      "url": "https://www.bibleserver.com/MENG/2.Mose22,27",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Das Gesetz verbietet, einen Vorsteher des eigenen Volkes zu verfluchen. Paulus wendet es gegen sich selbst und nimmt seinen Ausruf zurück — obwohl der Schlag rechtswidrig war. Der Wortlaut folgt der griechischen Übersetzung (LXX); Menge übersetzt »einem Fürsten in deinem Volk nicht fluchen«."
+    },
+    {
+      "vers_von": 6, "von": 250, "vers_bis": 6, "bis": 282, "typ": "at",
+      "referenz": "Dan 12,2", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Daniel12,2",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Auferstehung bereits in 2,25-28 (Ps 16) aktiv und in 4,2 mit Dan 12,2 inaktiv behandelt."
+    },
+    {
+      "vers_von": 8, "von": 33, "vers_bis": 8, "bis": 95, "typ": "at",
+      "referenz": "Dan 12,2", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Daniel12,2",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Der Erzähler erklärt den Lehrstreit selbst; die Leugnung durch die Sadduzäer ist Parteigeschichte, kein AT-Textbezug."
+    },
+    {
+      "vers_von": 9, "von": 148, "vers_bis": 9, "bis": -1, "typ": "at",
+      "referenz": "Jer 26,16", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jeremia26,16",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Freispruch-Muster aus Jer 26,16 nur thematisch; »nichts Unrechtes finden« ist Unschuldsformel (vgl. V29), »Geist oder Engel« verweist auf Paulus' Bericht in Kap. 22. Jer 26 schon bei 5,28 und 6,14 aktiv."
+    },
+    {
+      "vers_von": 11, "von": 28, "vers_bis": 11, "bis": 51, "typ": "at",
+      "referenz": "1. Sam 3,10", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Samuel3,10",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Motiv »Gott tritt nachts zum Propheten« schon bei 16,9 und 18,9-10; 1. Sam 3,10 schon bei 9,4. Wiederholung."
+    },
+    { "vers_von": 11, "von": 63, "vers_bis": 11, "bis": -1, "typ": "jesus" },
+    {
+      "vers_von": 11, "von": 63, "vers_bis": 11, "bis": 76, "typ": "at",
+      "referenz": "Jer 1,7-8", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jeremia1,7-8",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Die prophetische Ermutigungsformel ist in 18,9-10 aktiv annotiert."
+    },
+    {
+      "vers_von": 11, "von": 134, "vers_bis": 11, "bis": -1, "typ": "at",
+      "referenz": "Jes 43,10", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja43,10",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Zeugenauftrag bis an das Ende der Erde in 1,8 aktiv annotiert; Rom erfüllt nur die dort genannte Linie."
+    },
+    {
+      "vers_von": 12, "von": 67, "vers_bis": 12, "bis": 162, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "1. Sam 14,24", "url": "https://www.bibleserver.com/MENG/1.Samuel14,24" },
+        { "label": "4. Mo 30,3", "url": "https://www.bibleserver.com/MENG/4.Mose30,3" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Ein Schwur unter Selbstverfluchung ruft Gottes Fluch auf den eigenen Kopf herab, falls man ihn bricht. Saul band sein Heer mit einem ähnlichen Fluch: keine Nahrung, bis er Rache an seinen Feinden genommen habe. Ein Eid zur Enthaltung durfte nach dem Gesetz nicht gebrochen werden."
+    },
+    {
+      "vers_von": 13, "von": 20, "vers_bis": 13, "bis": 36, "typ": "at",
+      "referenz": "4. Mo 14,33", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/4.Mose14,33",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Bloße Mengenangabe ohne symbolische Bedeutung; vgl. 1,3 und 4,22."
+    },
+    {
+      "vers_von": 14, "von": 71, "vers_bis": 14, "bis": 132, "typ": "at",
+      "referenz": "1. Sam 14,24", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Samuel14,24",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung desselben Schwurs aus V12 im Munde der Verschwörer."
+    },
+    {
+      "vers_von": 15, "von": 176, "vers_bis": 15, "bis": 219, "typ": "at",
+      "referenz": "Hos 6,9", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Hosea6,9",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Bild der mordenden Priesterschaft im Hinterhalt (Hos 6,9) ähnlich, aber keine Wortlaut-Vorlage; nicht nötig zum Verständnis."
+    },
+    {
+      "vers_von": 21, "von": 96, "vers_bis": 21, "bis": 132, "typ": "at",
+      "referenz": "1. Sam 14,24", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Samuel14,24",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung desselben Schwurs aus V12 im Bericht des Neffen."
+    },
+    {
+      "vers_von": 31, "von": 108, "vers_bis": 31, "bis": 118, "typ": "at",
+      "referenz": "1. Sam 4,1", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Samuel4,1",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Gleichsetzung Antipatris = Aphek ist moderne Ortsforschung; kein Textbezug."
+    }
+  ]
+}

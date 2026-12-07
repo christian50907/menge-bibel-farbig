@@ -1,0 +1,179 @@
+{
+  "buch": "Apostelgeschichte",
+  "kapitel": 24,
+  "titel": "Anklage vor Felix · Verteidigungsrede des Paulus · Paulus vor Felix und Drusilla",
+  "abschnitte": [
+    { "id": "felix-verhandlung", "vers_von": 1, "vers_bis": 23, "titel": "Gerichtsverhandlung vor dem Statthalter Felix" },
+    { "id": "felix-drusilla", "vers_von": 24, "vers_bis": 27, "titel": "Paulus vor Felix und Drusilla; Verschleppung des Prozesses durch Felix" }
+  ],
+  "markierungen": [
+    {
+      "vers_von": 5, "von": 39, "vers_bis": 5, "bis": 43, "typ": "at",
+      "referenz": "Ps 1,1", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm1,1",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Das griechische Wort für »Pest« steht in der LXX von Ps 1,1 für die Spötter. Die Verbindung ist nur philologisch erschließbar; im Mund des Tertullus ist es ein gängiges Schimpfwort."
+    },
+    {
+      "vers_von": 5, "von": 52, "vers_bis": 5, "bis": 115, "typ": "at",
+      "referenz": "1. Kön 18,17", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Koenige18,17",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Der Vorwurf des Aufwieglers (Ahab gegen Elia) ist bei 17,6 schon inaktiv geprüft; die Anklage vor heidnischer Obrigkeit deckt 16,20–21 (Est 3,8) ab."
+    },
+    {
+      "vers_von": 5, "von": 140, "vers_bis": 5, "bis": 162, "typ": "at",
+      "referenz": "Jes 11,1", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja11,1",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Die Ableitung »Nazaräer« von hebr. nezer (Spross, Jes 11,1) ist gelehrte Konstruktion. Hier ist es schlicht die Gruppenbezeichnung nach Jesu Herkunftsort Nazareth."
+    },
+    {
+      "vers_von": 6, "von": 34, "vers_bis": 6, "bis": 57, "typ": "at",
+      "referenz": "Hes 44,7", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Hesekiel44,7",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Der Vorwurf der Tempelentweihung durch Nichtjuden ist bei 21,28 annotiert."
+    },
+    {
+      "vers_von": 9, "von": 0, "vers_bis": 9, "bis": -1, "typ": "at",
+      "referenz": "5. Mo 19,18-19", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/5.Mose19,18-19",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Die Ankläger schließen sich nur an; der Text nennt sie nicht Zeugen. Die Regel über falsche Zeugen ist bei 6,13 aktiv annotiert."
+    },
+    {
+      "vers_von": 11, "von": 77, "vers_bis": 11, "bis": 128, "typ": "at",
+      "referenz": "5. Mo 16,16", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/5.Mose16,16",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Die Festwallfahrt nach Jerusalem ist bei 18,21 annotiert."
+    },
+    {
+      "vers_von": 14, "von": 53, "vers_bis": 14, "bis": 99, "typ": "at",
+      "referenz": "Jes 40,3", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja40,3",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: »Glaubensrichtung« (griech. »Weg«) ist im Buch mehrfach als inaktiv geprüft (9,2; 22,4)."
+    },
+    {
+      "vers_von": 14, "von": 101, "vers_bis": 14, "bis": 123, "typ": "at",
+      "referenz": "2. Mo 3,15", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/2.Mose3,15",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: »Gott unserer Väter« ist bei 3,13 annotiert."
+    },
+    {
+      "vers_von": 14, "von": 152, "vers_bis": 14, "bis": 215, "typ": "at",
+      "referenz": "Neh 8,8", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Nehemia8,8",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "»Gesetz und Propheten« als Bezeichnung der Schrift ist bei 13,15 erklärt; keine bestimmte Stelle gemeint."
+    },
+    {
+      "vers_von": 15, "von": 80, "vers_bis": 15, "bis": 131, "typ": "at",
+      "referenz": "Dan 12,2", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Daniel12,2",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Eine Auferstehung von Gerechten und Ungerechten kennt das Alte Testament nur in Dan 12,2: Viele, die im Staub der Erde schlafen, erwachen – die einen zu ewigem Leben, die anderen zu Schmach. Diese Hoffnung teilten die Pharisäer; die Sadduzäer lehnten sie ab."
+    },
+    {
+      "vers_von": 16, "von": 37, "vers_bis": 16, "bis": 103, "typ": "at",
+      "referenz": "Spr 3,4", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Sprueche3,4",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Geläufige Formel »vor Gott und Menschen« ohne erkennbare Vorlage; das gute Gewissen ist bei 23,1 schon inaktiv geprüft."
+    },
+    {
+      "vers_von": 17, "von": 69, "vers_bis": 17, "bis": 131, "typ": "at",
+      "referenz": "4. Mo 6,13-18", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/4.Mose6,13-18",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Die Opfer zum Abschluss des Gelübdes sind bei 21,24 annotiert; »Almosen« ist allgemeine Frömmigkeitssprache."
+    },
+    {
+      "vers_von": 18, "von": 19, "vers_bis": 18, "bis": 41, "typ": "at",
+      "referenz": "4. Mo 19,11-12", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/4.Mose19,11-12",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Reinigung und Weihe im Tempel sind bei 21,24 annotiert."
+    },
+    {
+      "vers_von": 19, "von": 58, "vers_bis": 19, "bis": 121, "typ": "at",
+      "referenz": "5. Mo 19,15-17", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/5.Mose19,15-17",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Dass Ankläger persönlich erscheinen müssen, ist hier römisches Prozessrecht vor einem römischen Statthalter; kein AT-Bezug nötig."
+    },
+    {
+      "vers_von": 21, "von": 83, "vers_bis": 21, "bis": 115, "typ": "at",
+      "referenz": "Dan 12,2", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Daniel12,2",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Zitiert den Ruf aus 23,6; der Bezug auf Dan 12,2 ist in V15 annotiert."
+    },
+    {
+      "vers_von": 24, "von": 43, "vers_bis": 24, "bis": 78, "typ": "at",
+      "referenz": "5. Mo 7,3", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/5.Mose7,3",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Das Mischehe-Verbot ist bei 16,1 aktiv annotiert; die Umstände dieser Ehe kennt man nur aus Josephus."
+    },
+    {
+      "vers_von": 25, "von": 22, "vers_bis": 25, "bis": 56, "typ": "at",
+      "referenz": "Dan 4,24", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Daniel4,24",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Daniel mahnt Nebukadnezar zur Gerechtigkeit – nur eine Szenenparallele (Prophet vor heidnischem Herrscher), kein aufgegriffener Wortlaut."
+    },
+    {
+      "vers_von": 25, "von": 66, "vers_bis": 25, "bis": 86, "typ": "at",
+      "referenz": "Pred 12,14", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Prediger12,14",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Das kommende Gericht Gottes ist allgemeine jüdische Erwartung; keine bestimmte Stelle aufgegriffen."
+    },
+    {
+      "vers_von": 25, "von": 95, "vers_bis": 25, "bis": 117, "typ": "at",
+      "referenz": "Dan 5,6", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Daniel5,6",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Belsazars Erschrecken ist nur eine Motivparallele; die Formulierung hat keine Vorlage."
+    },
+    {
+      "vers_von": 26, "von": 36, "vers_bis": 26, "bis": 69, "typ": "at",
+      "referenz": "2. Mo 23,8", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/2.Mose23,8",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Die Bestechlichkeit des Richters ist auch heute ohne AT-Hintergrund verständlich; kein Bezug auf eine bestimmte Stelle."
+    },
+    {
+      "vers_von": 26, "von": 77, "vers_bis": 26, "bis": 134, "typ": "at",
+      "referenz": "Jer 37,17", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jeremia37,17",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Zedekia lässt den gefangenen Jeremia heimlich holen und befragen – eine evokative Parallele, die der Text weder im Wortlaut noch erkennbar aufgreift."
+    }
+  ]
+}

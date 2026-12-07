@@ -1,0 +1,109 @@
+{
+  "buch": "Apostelgeschichte",
+  "kapitel": 27,
+  "titel": "Fahrt bis Kreta · Seesturm · Paulus als Tröster in Seenot · Schiffbruch vor Malta",
+  "abschnitte": [
+    { "id": "fahrt-kreta", "vers_von": 1, "vers_bis": 12, "titel": "Abreise; Fahrt über Sidon und Myra bis zur Insel Kreta" },
+    { "id": "seesturm", "vers_von": 13, "vers_bis": 20, "titel": "Seesturm" },
+    { "id": "troester", "vers_von": 21, "vers_bis": 38, "titel": "Paulus als Berater, Tröster und Retter in Seenot" },
+    { "id": "schiffbruch", "vers_von": 39, "vers_bis": 44, "titel": "Schiffbruch angesichts der Insel Malta" }
+  ],
+  "markierungen": [
+    {
+      "vers_von": 9, "von": 99, "vers_bis": 9, "bis": 164, "typ": "at",
+      "referenz": "3. Mo 23,27", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/3.Mose23,27",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Gemeint ist der Versöhnungstag am 10. Tag des siebten Monats, der einzige vom Gesetz gebotene Fasttag, im Herbst (September/Oktober). Danach galt die Seefahrt im Mittelmeer als gefährlich, ab etwa Mitte November ruhte sie ganz. Die Kalenderangabe begründet so die Warnung des Paulus."
+    },
+    {
+      "vers_von": 18, "von": 49, "vers_bis": 19, "bis": -1, "typ": "at",
+      "referenz": "Jona 1,4-5", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jona1,4-5",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Sturm, drohender Schiffbruch, Schiffsgerät über Bord, um das Schiff zu erleichtern: So beginnt die Jona-Erzählung, für jüdische Hörer die Seesturm-Geschichte schlechthin. Der Unterschied trägt die Pointe: Dort bringt der ungehorsame Prophet das Schiff in Gefahr, hier wird der gehorsame Bote Gottes zum Grund, dass alle gerettet werden."
+    },
+    {
+      "vers_von": 20, "von": 119, "vers_bis": 20, "bis": -1, "typ": "at",
+      "referenz": "Ps 107,26-27", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm107,26-27",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Seenot-Psalm (Verzagen der Seeleute) nur thematisch verwandt; keine Formulierungsvorlage. Ps 107 bereits bei V44 inaktiv."
+    },
+    {
+      "vers_von": 23, "von": 62, "vers_bis": 23, "bis": 101, "typ": "at",
+      "referenz": "Jona 1,9", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jona1,9",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Bekenntnis zu Gott vor heidnischen Seeleuten erinnert an Jona 1,9, aber ohne Formulierungsbezug (Jona: »verehre«); der Jona-Kontrast ist bei V18-19 aktiv annotiert. Wiederholung."
+    },
+    {
+      "vers_von": 24, "von": 23, "vers_bis": 24, "bis": 51, "typ": "at",
+      "referenz": "Jes 41,10", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja41,10",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Göttliches »Fürchte dich nicht« an Paulus ist bei 18,9-10 mit Jer 1,7-8 und Jes 41,10 aktiv annotiert. Wiederholung."
+    },
+    {
+      "vers_von": 24, "von": 99, "vers_bis": 24, "bis": 159, "typ": "at",
+      "referenz": "1. Mo 18,26", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Mose18,26",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Das Motiv, dass um eines Gerechten willen viele verschont werden, erinnert an Abrahams Fürbitte für Sodom, hat aber keine Formulierungsvorlage. Nur evokativ."
+    },
+    {
+      "vers_von": 29, "von": 115, "vers_bis": 29, "bis": -1, "typ": "at",
+      "referenz": "Ps 130,6", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm130,6",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Ps 130,6 (Wächter warten auf den Morgen) nur evokativ; hier warten Seeleute ganz natürlich auf das Tageslicht."
+    },
+    {
+      "vers_von": 34, "von": 85, "vers_bis": 34, "bis": 138, "typ": "at",
+      "referenz": "1. Sam 14,45", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Samuel14,45",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "»Kein Haar soll von seinem Haupt auf die Erde fallen« ist eine feste alttestamentliche Schutzformel: Sie sichert feierlich zu, dass jemandem nicht das Geringste geschieht – so wird Jonathan vor Sauls Todesurteil bewahrt. Paulus gibt diese Zusage allen an Bord."
+    },
+    {
+      "vers_von": 35, "von": 19, "vers_bis": 35, "bis": 84, "typ": "at",
+      "referenz": "1. Sam 9,13", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Samuel9,13",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Brot nehmen, Dank sprechen, brechen: der übliche jüdische Tischsegen vor dem Essen. Die AT-Grundlage ist nur indirekt (Segen über der Mahlzeit), der Vorgang auch heute ohne Hintergrundwissen verständlich."
+    },
+    {
+      "vers_von": 37, "von": 31, "vers_bis": 37, "bis": 64, "typ": "at",
+      "referenz": "1. Mo 46,27", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Mose46,27",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "»Seelen« als Zähleinheit ist gewöhnliche biblische Redeweise (vgl. 2,41 inaktiv); die Zahl hat keine AT-Vorlage. Kein tragender Bezug."
+    },
+    {
+      "vers_von": 38, "von": 43, "vers_bis": 38, "bis": 71, "typ": "at",
+      "referenz": "Jona 1,5", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jona1,5",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Erleichtern des Schiffes durch Überbordwerfen – der Jona-Bezug ist bei V18-19 aktiv annotiert. Wiederholung."
+    },
+    {
+      "vers_von": 44, "von": 119, "vers_bis": 44, "bis": -1, "typ": "at",
+      "referenz": "Ps 107,23-30", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm107,23-30",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Ps 107 besingt Gottes Rettung von Seeleuten aus dem Sturm bis in den Hafen. Inhaltlich verwandt, aber ohne Formulierungsbezug; nur evokativ."
+    }
+  ]
+}
