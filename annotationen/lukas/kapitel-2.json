@@ -1,0 +1,351 @@
+{
+  "buch": "Lukas",
+  "kapitel": 2,
+  "titel": "Geburt Jesu in Bethlehem · Darstellung im Tempel · Der zwölfjährige Jesus im Tempel",
+  "abschnitte": [
+    { "id": "geburt", "vers_von": 1, "vers_bis": 7, "titel": "Der Erlaß des Kaisers Augustus und die Geburt Jesu" },
+    { "id": "hirten-feld", "vers_von": 8, "vers_bis": 14, "titel": "Die Hirten auf dem Felde und die Engelerscheinung" },
+    { "id": "hirten-krippe", "vers_von": 15, "vers_bis": 20, "titel": "Die Hirten bei dem Jesuskind in Bethlehem" },
+    { "id": "darstellung", "vers_von": 21, "vers_bis": 24, "titel": "Jesu Beschneidung und Darstellung im Tempel" },
+    { "id": "simeon", "vers_von": 25, "vers_bis": 35, "titel": "Simeons Begrüßung, Lobgesang und Prophezeiung" },
+    { "id": "hanna", "vers_von": 36, "vers_bis": 40, "titel": "Die greise Hanna; Rückkehr nach Nazareth" },
+    { "id": "zwoelfjaehriger", "vers_von": 41, "vers_bis": 52, "titel": "Der zwölfjährige Jesusknabe im Tempel" }
+  ],
+  "markierungen": [
+    {
+      "vers_von": 1, "von": 84, "vers_bis": 1, "bis": 155, "typ": "at",
+      "vgl": true,
+      "autor": "KI",
+      "status": "inaktiv",
+      "urls": [
+        { "label": "2. Sam 24,1-2", "url": "https://www.bibleserver.com/MENG/2.Samuel24,1-2" },
+        { "label": "2. Mo 30,12", "url": "https://www.bibleserver.com/MENG/2.Mose30,12" }
+      ],
+      "begruendung": "Römische Verwaltungsmaßnahme; der Text ruft die AT-Volkszählungen nicht auf."
+    },
+    {
+      "vers_von": 4, "von": 77, "vers_bis": 4, "bis": 119, "typ": "at",
+      "vgl": true,
+      "autor": "KI",
+      "status": "aktiv",
+      "urls": [
+        { "label": "Mi 5,1", "url": "https://www.bibleserver.com/MENG/Micha5,1" },
+        { "label": "1. Sam 16,1", "url": "https://www.bibleserver.com/MENG/1.Samuel16,1" }
+      ],
+      "begruendung": "Bethlehem war Davids Heimatstadt. Micha hatte angekündigt, dass aus dem kleinen Bethlehem der künftige Herrscher Israels hervorgehen werde – darum galt es als Geburtsort des erwarteten Messias aus Davids Geschlecht."
+    },
+    {
+      "vers_von": 7, "von": 65, "vers_bis": 7, "bis": 85, "typ": "at",
+      "referenz": "Jes 1,3", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja1,3",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Krippe – Jes 1,3 ist ein Motiv der Kirchenväter; nur evokativ."
+    },
+    {
+      "vers_von": 8, "von": 0, "vers_bis": 8, "bis": 53, "typ": "at",
+      "vgl": true,
+      "autor": "KI",
+      "status": "inaktiv",
+      "urls": [
+        { "label": "1. Sam 16,11", "url": "https://www.bibleserver.com/MENG/1.Samuel16,11" },
+        { "label": "1. Sam 17,15", "url": "https://www.bibleserver.com/MENG/1.Samuel17,15" }
+      ],
+      "begruendung": "David als Hirte bei Bethlehem nur evokativ; die Verbindung Bethlehem–David ist bei V4 annotiert."
+    },
+    {
+      "vers_von": 9, "von": 42, "vers_bis": 9, "bis": 84, "typ": "at",
+      "vgl": true,
+      "autor": "KI",
+      "status": "aktiv",
+      "urls": [
+        { "label": "2. Mo 40,34", "url": "https://www.bibleserver.com/MENG/2.Mose40,34" },
+        { "label": "1. Kön 8,11", "url": "https://www.bibleserver.com/MENG/1.Koenige8,11" }
+      ],
+      "begruendung": "Die »Herrlichkeit des Herrn« ist im AT der sichtbare Lichtglanz der Gegenwart Gottes, der einst Stiftshütte und Tempel erfüllte. Hier umstrahlt er nicht das Heiligtum, sondern Hirten auf freiem Feld."
+    },
+    {
+      "vers_von": 10, "von": 71, "vers_bis": 10, "bis": 103, "typ": "at",
+      "referenz": "Jes 52,7", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja52,7",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Das griechische Wort für »Freude verkündigen« ist dasselbe, mit dem die griechische Übersetzung (LXX) Jesajas Freudenboten beschreibt, der Zion meldet, dass Gott seine Herrschaft antritt. Davon kommt das Wort »Evangelium«."
+    },
+    {
+      "vers_von": 11, "von": 0, "vers_bis": 11, "bis": 38, "typ": "at",
+      "referenz": "Jes 9,5", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja9,5",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Jes 9 ist bei 1,32–33 annotiert; »Retter« hat in Jes 9,5 keine Vorlage, nur Anklang an »uns ist ein Kind geboren«."
+    },
+    {
+      "vers_von": 11, "von": 52, "vers_bis": 11, "bis": 70, "typ": "at",
+      "referenz": "Ps 2,2", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm2,2",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "»Christus« ist griechisch für hebräisch »Messias«: »Gesalbter«. Gesalbt wurden Israels Könige; der »Gesalbte des Herrn« war der von Gott eingesetzte König, erwartet als Nachkomme Davids – darum »in der Stadt Davids«."
+    },
+    {
+      "vers_von": 12, "von": 0, "vers_bis": 12, "bis": 43, "typ": "at",
+      "referenz": "Jes 7,14", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja7,14",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Das Erkennungszeichen ist ein praktisches Merkmal zum Auffinden des Kindes; Anklang an das Zeichen von Jes 7,14 nur evokativ. Jes 7,14 ist bereits bei 1,31 annotiert."
+    },
+    {
+      "vers_von": 13, "von": 32, "vers_bis": 13, "bis": 69, "typ": "at",
+      "vgl": true,
+      "autor": "KI",
+      "status": "aktiv",
+      "urls": [
+        { "label": "1. Kön 22,19", "url": "https://www.bibleserver.com/MENG/1.Koenige22,19" },
+        { "label": "Ps 148,2", "url": "https://www.bibleserver.com/MENG/Psalm148,2" }
+      ],
+      "begruendung": "Die »Heerscharen« sind Gottes himmlisches Heer, die Engel – daher der Gottesname »Herr der Heerscharen« (Zebaoth). Im AT umgeben sie Gottes Thron und sind zu seinem Lob aufgerufen; hier erscheint dieser Hofstaat auf Erden."
+    },
+    {
+      "vers_von": 14, "von": 1, "vers_bis": 14, "bis": 30, "typ": "at",
+      "referenz": "Ps 148,1", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm148,1",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Allgemeine Lobsprache ohne bestimmte AT-Vorlage; Ps 148 ist bei V13 verlinkt."
+    },
+    {
+      "vers_von": 14, "von": 35, "vers_bis": 14, "bis": 51, "typ": "at",
+      "referenz": "Jes 9,5", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja9,5",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Allgemeines Lob- und Friedensvokabular; Anklang an den »Friedefürsten« (Jes 9,5) oder Jes 52,7 ist nicht erkennbar zitiert."
+    },
+    {
+      "vers_von": 19, "von": 0, "vers_bis": 19, "bis": -1, "typ": "at",
+      "vgl": true,
+      "autor": "KI",
+      "status": "inaktiv",
+      "urls": [
+        { "label": "1. Mo 37,11", "url": "https://www.bibleserver.com/MENG/1.Mose37,11" },
+        { "label": "Dan 7,28", "url": "https://www.bibleserver.com/MENG/Daniel7,28" }
+      ],
+      "begruendung": "Wie V51: Anklang an Jakob bzw. Daniel, die Gehörtes im Herzen bewahren – evokativ, kein erkennbares Zitat."
+    },
+    {
+      "vers_von": 21, "von": 0, "vers_bis": 21, "bis": 73, "typ": "at",
+      "referenz": "3. Mo 12,3", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/3.Mose12,3",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Das Gesetz schrieb die Beschneidung jedes Knaben am achten Tag vor; sie war das Zeichen der Zugehörigkeit zum Bund Gottes mit Abraham. Bei der Beschneidung erhielt das Kind seinen Namen."
+    },
+    {
+      "vers_von": 22, "von": 9, "vers_bis": 22, "bis": 90, "typ": "at",
+      "referenz": "3. Mo 12,2-8", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/3.Mose12,2-8",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Nach der Geburt eines Sohnes galt die Mutter 40 Tage (7 + 33) als kultisch unrein; danach brachte sie im Tempel ein Reinigungsopfer dar. Gemeint ist kultische, keine moralische Unreinheit."
+    },
+    {
+      "vers_von": 22, "von": 106, "vers_bis": 22, "bis": 179, "typ": "at",
+      "referenz": "1. Sam 1,22-28", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Samuel1,22-28",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Ein erstgeborener Sohn wurde nach dem Gesetz ausgelöst; davon ist hier keine Rede. Stattdessen wird das Kind dem Herrn »dargestellt« – wie Hanna den kleinen Samuel ins Heiligtum brachte, damit er vor dem HERRN erscheint, und ihn dem HERRN weihte."
+    },
+    {
+      "vers_von": 23, "von": 43, "vers_bis": 23, "bis": 135, "typ": "at",
+      "vgl": false,
+      "autor": "KI",
+      "status": "aktiv",
+      "urls": [
+        { "label": "2. Mo 13,2.12", "url": "https://www.bibleserver.com/MENG/2.Mose13,2-12" },
+        { "label": "4. Mo 18,15-16", "url": "https://www.bibleserver.com/MENG/4.Mose18,15-16", "vgl": true }
+      ],
+      "begruendung": "Seit Gott beim Auszug aus Ägypten die Erstgeborenen Israels verschonte, gehörte jeder erstgeborene Sohn ihm. Das Gesetz sah vor, ihn beim Priester mit fünf Silberschekeln auszulösen."
+    },
+    {
+      "vers_von": 24, "von": 91, "vers_bis": 24, "bis": 135, "typ": "at",
+      "referenz": "3. Mo 12,8", "vgl": false,
+      "url": "https://www.bibleserver.com/MENG/3.Mose12,8",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Das Reinigungsopfer war eigentlich ein einjähriges Lamm; wer sich das nicht leisten konnte, durfte stattdessen zwei Tauben bringen. Die Tauben zeigen: Joseph und Maria waren arm."
+    },
+    {
+      "vers_von": 25, "von": 101, "vers_bis": 25, "bis": 136, "typ": "at",
+      "referenz": "Jes 40,1", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja40,1",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "»Tröstung Israels« war eine Bezeichnung für die erwartete Heilszeit. Sie geht auf Jesajas Trostbotschaft zurück – »Tröstet, tröstet mein Volk!« –, die ankündigt, dass Gott sein Volk nach dem Exil wieder aufrichtet."
+    },
+    {
+      "vers_von": 26, "von": 96, "vers_bis": 26, "bis": 119, "typ": "at",
+      "referenz": "Ps 2,2", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm2,2",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: »Christus« = Gesalbter ist bei V11 annotiert."
+    },
+    {
+      "vers_von": 29, "von": 7, "vers_bis": 29, "bis": 35, "typ": "at",
+      "referenz": "1. Mo 46,30", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Mose46,30",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Anklang an Jakob, der nach dem Wiedersehen mit Joseph gern sterben will – evokativ, kein erkennbares Zitat."
+    },
+    {
+      "vers_von": 30, "von": 0, "vers_bis": 30, "bis": -1, "typ": "at",
+      "referenz": "Jes 40,5", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja40,5",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Jesaja kündigt an, dass alle Menschen die Herrlichkeit Gottes sehen werden; die griechische Übersetzung (LXX) spricht dort vom »Heil Gottes«. Simeon sieht dieses Heil im Kind in seinen Armen."
+    },
+    {
+      "vers_von": 31, "von": 0, "vers_bis": 31, "bis": -1, "typ": "at",
+      "referenz": "Jes 52,10", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja52,10",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Bei Jesaja zeigt Gott seine Macht »vor den Augen aller Völker«, und alle Enden der Erde sehen sein Heil. Simeon nimmt diese Wendung auf: Das Heil im Kind gilt nicht nur Israel."
+    },
+    {
+      "vers_von": 32, "von": 0, "vers_bis": 32, "bis": -1, "typ": "at",
+      "vgl": true,
+      "autor": "KI",
+      "status": "aktiv",
+      "urls": [
+        { "label": "Jes 42,6", "url": "https://www.bibleserver.com/MENG/Jesaja42,6" },
+        { "label": "Jes 49,6", "url": "https://www.bibleserver.com/MENG/Jesaja49,6" }
+      ],
+      "begruendung": "Bei Jesaja beruft Gott seinen Knecht zum »Licht für die Völker«, damit sein Heil bis ans Ende der Erde reicht. Simeon wendet diesen Auftrag auf das Kind an – Heil für die Heiden und zugleich Ehre für Israel."
+    },
+    {
+      "vers_von": 34, "von": 72, "vers_bis": 34, "bis": 146, "typ": "at",
+      "referenz": "Jes 8,14-15", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja8,14-15",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Bei Jesaja wird Gott selbst für Israel zum »Stein des Anstoßes«, an dem viele straucheln und zu Fall kommen. Simeon sagt dasselbe vom Kind: An ihm entscheidet sich, wer fällt und wer aufsteht."
+    },
+    {
+      "vers_von": 34, "von": 151, "vers_bis": 34, "bis": 192, "typ": "at",
+      "referenz": "Jes 8,18", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja8,18",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Jes 8,18 (Jesaja und seine Kinder als Zeichen) nur Kontextnähe zu 8,14; »Widerspruch« ohne Vorlage. Span von V34 deshalb nicht erweitert."
+    },
+    {
+      "vers_von": 35, "von": 0, "vers_bis": 35, "bis": 60, "typ": "at",
+      "referenz": "Hes 14,17", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Hesekiel14,17",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wortanklang an Hes 14,17 (LXX: Schwert, gleiches Verb), dort aber Gericht über ein Land; nicht intuitiv erkennbar."
+    },
+    {
+      "vers_von": 36, "von": 15, "vers_bis": 36, "bis": 35, "typ": "at",
+      "referenz": "1. Sam 1,2", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Samuel1,2",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Der Name allein trägt nichts; der Samuel-Bezug steht bei V22 und V52."
+    },
+    {
+      "vers_von": 36, "von": 59, "vers_bis": 36, "bis": 79, "typ": "at",
+      "referenz": "Jos 19,24", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Josua19,24",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Herkunftsangabe aus einem Nordstamm; ohne tragende AT-Pointe für das Textverständnis."
+    },
+    {
+      "vers_von": 37, "von": 72, "vers_bis": 37, "bis": 100, "typ": "at",
+      "vgl": true,
+      "autor": "KI",
+      "status": "inaktiv",
+      "urls": [
+        { "label": "2. Mo 38,8", "url": "https://www.bibleserver.com/MENG/2.Mose38,8" },
+        { "label": "1. Sam 2,22", "url": "https://www.bibleserver.com/MENG/1.Samuel2,22" }
+      ],
+      "begruendung": "Frauen im Dienst am Heiligtum; Hintergrund, für das Verständnis nicht nötig."
+    },
+    {
+      "vers_von": 38, "von": 85, "vers_bis": 38, "bis": 125, "typ": "at",
+      "referenz": "Jes 52,9", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja52,9",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "»Erlösung Jerusalems« war eine Bezeichnung für die erwartete Befreiung durch Gott. Sie geht auf Jesaja zurück, der die Trümmer Jerusalems zum Jubel ruft, weil der Herr sein Volk tröstet und Jerusalem erlöst."
+    },
+    {
+      "vers_von": 40, "von": 0, "vers_bis": 40, "bis": 44, "typ": "at",
+      "referenz": "1. Sam 2,21", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Samuel2,21",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wachstumsnotiz wie 1,80 (Ri 13,24); der Samuel-Bezug wird bei V52 aktiv annotiert."
+    },
+    {
+      "vers_von": 41, "von": 0, "vers_bis": 41, "bis": -1, "typ": "at",
+      "referenz": "2. Mo 23,14-17", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/2.Mose23,14-17",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Das Gesetz verlangte, dass alle Männer Israels dreimal im Jahr zu den Wallfahrtsfesten vor Gott erscheinen: Passah, Wochenfest, Laubhüttenfest. Gemeint war der Tempel in Jerusalem; wer weit entfernt wohnte, kam oft nur zum Passah."
+    },
+    {
+      "vers_von": 46, "von": 0, "vers_bis": 46, "bis": 15, "typ": "at",
+      "referenz": "Hos 6,2", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Hosea6,2",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Die drei Tage ergeben sich aus der Erzählung (Heimweg, Rückweg, Suche); Hosea nur evokativ."
+    },
+    {
+      "vers_von": 47, "von": 26, "vers_bis": 47, "bis": 76, "typ": "at",
+      "referenz": "Ps 119,99-100", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm119,99-100",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Nur thematische Nähe, kein Anklang im Wortlaut."
+    },
+    { "vers_von": 49, "von": 24, "vers_bis": 49, "bis": -1, "typ": "jesus" },
+    {
+      "vers_von": 49, "von": 88, "vers_bis": 49, "bis": 110, "typ": "at",
+      "vgl": true,
+      "autor": "KI",
+      "status": "aktiv",
+      "urls": [
+        { "label": "Ps 89,27", "url": "https://www.bibleserver.com/MENG/Psalm89,27" },
+        { "label": "Jes 63,16", "url": "https://www.bibleserver.com/MENG/Jesaja63,16" }
+      ],
+      "begruendung": "Jesu erste Worte im Lukasevangelium nennen Gott »meinen Vater« – gegen Marias »dein Vater« über Joseph. Im AT ist Gott Vater seines Volkes, und der König aus Davids Haus darf ihn so anrufen; eine so persönliche Anrede ist dort aber selten."
+    },
+    {
+      "vers_von": 51, "von": 74, "vers_bis": 51, "bis": 128, "typ": "at",
+      "referenz": "1. Mo 37,11", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Mose37,11",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Anklang an Jakob, der Josephs Träume im Gedächtnis behielt – evokativ, kein erkennbares Zitat."
+    },
+    {
+      "vers_von": 52, "von": 0, "vers_bis": 52, "bis": -1, "typ": "at",
+      "referenz": "1. Sam 2,26", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Samuel2,26",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Ganz ähnlich heißt es vom jungen Samuel, er wuchs heran und gewann an Liebe beim HERRN und bei den Menschen. Samuel war von seiner Mutter Hanna dem HERRN geweiht worden, wuchs am Heiligtum auf und salbte später David zum König."
+    }
+  ]
+}
