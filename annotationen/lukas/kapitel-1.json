@@ -408,6 +408,8 @@
     },
     {
       "vers_von": 66, "von": 111, "vers_bis": 66, "bis": 151, "typ": "at",
+      "referenz": "Esra 7,6", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Esra7,6",
       "autor": "KI",
       "status": "inaktiv",
       "begruendung": "»Die Hand des Herrn war mit ihm« ist geläufige AT-Wendung ohne bestimmte Vorlage."
