@@ -1,0 +1,215 @@
+{
+  "buch": "Lukas",
+  "kapitel": 5,
+  "titel": "Fischzug und Berufung · Aussätziger und Gelähmter · Levi und die Fastenfrage",
+  "abschnitte": [
+    { "id": "fischzug", "vers_von": 1, "vers_bis": 11, "titel": "Schiffspredigt Jesu; wunderbarer Fischzug des Petrus; Berufung der ersten vier Jünger" },
+    { "id": "aussaetziger", "vers_von": 12, "vers_bis": 16, "titel": "Jesus heilt einen Aussätzigen und entweicht in die Einsamkeit" },
+    { "id": "gelaehmter", "vers_von": 17, "vers_bis": 26, "titel": "Heilung eines Gelähmten; Jesus vergibt Sünden" },
+    { "id": "levi", "vers_von": 27, "vers_bis": 32, "titel": "Berufung des Zöllners Levi (= Matthäus); Jesus als Tischgenosse der Zöllner und Sünder" },
+    { "id": "fastenfrage", "vers_von": 33, "vers_bis": 39, "titel": "Die Fastenfrage der Johannesjünger und Pharisäer; Jesus rechtfertigt das Neue in seinem Verhalten" }
+  ],
+  "markierungen": [
+    { "vers_von": 4, "von": 62, "vers_bis": 4, "bis": -1, "typ": "jesus" },
+    {
+      "vers_von": 7, "von": 118, "vers_bis": 7, "bis": 163, "typ": "at",
+      "referenz": "2. Kön 4,1-7", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/2.Koenige4,1-7",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Nur strukturelle Parallele zum Fülle-Wunder Elisas, ohne gemeinsame Formulierung."
+    },
+    {
+      "vers_von": 8, "von": 84, "vers_bis": 8, "bis": 141, "typ": "at",
+      "referenz": "Jes 6,5", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja6,5",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Als Jesaja Gott im Tempel schaute, rief er: »Wehe mir, ich bin verloren!« Wer Gottes Heiligkeit begegnet, erkennt die eigene Sündigkeit. Petrus reagiert auf das Wunder ebenso — und wie Jesaja wird er danach in Gottes Dienst gerufen."
+    },
+    { "vers_von": 10, "von": 119, "vers_bis": 10, "bis": -1, "typ": "jesus" },
+    {
+      "vers_von": 10, "von": 140, "vers_bis": 10, "bis": 185, "typ": "at",
+      "referenz": "Jer 16,16", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jeremia16,16",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Das Fischerbild in Jer 16,16 steht für Gottes Gericht über Israel; die Verbindung zum Menschenfischer ist assoziativ. Wie in Mt 4,19 inaktiv."
+    },
+    {
+      "vers_von": 11, "von": 36, "vers_bis": 11, "bis": -1, "typ": "at",
+      "referenz": "1. Kön 19,20-21", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Koenige19,20-21",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Elisa »verließ die Rinder« und folgte Elia (1. Kön 19,20-21) — Anklang im Wortfeld, aber ohne Erkennungsmerkmal. Ausdrücklich greift Lukas die Szene erst in 9,61–62 auf."
+    },
+    {
+      "vers_von": 12, "von": 89, "vers_bis": 12, "bis": 123, "typ": "at",
+      "referenz": "3. Mo 13,45-46", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/3.Mose13,45-46",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "»Aussatz« meint in der Bibel schwere Hautkrankheiten allgemein. Wer daran litt, galt als unrein: Er musste zerrissene Kleider tragen, »unrein! unrein!« rufen und außerhalb der Siedlung wohnen. Dass er sich Jesus nähert und niederwirft, durchbricht diese Absonderung."
+    },
+    {
+      "vers_von": 12, "von": 222, "vers_bis": 12, "bis": -1, "typ": "at",
+      "referenz": "2. Kön 5,7", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/2.Koenige5,7",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Als Naaman zur Heilung vom Aussatz geschickt wurde, rief der König Israels: »Bin ich etwa ein Gott, daß ich töten und lebendig machen kann?!« Aussatz zu heilen galt als Sache Gottes allein. An Naaman hatte Jesus eben erinnert (4,27); der Kranke traut ihm genau das zu."
+    },
+    {
+      "vers_von": 13, "von": 29, "vers_bis": 13, "bis": 41, "typ": "at",
+      "referenz": "3. Mo 5,3", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/3.Mose5,3",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Nach dem Gesetz wird unrein, wer mit der Unreinheit eines Menschen in Berührung kommt. Jesus berührt den Aussätzigen — doch statt dass die Unreinheit auf ihn übergeht, wird der Kranke rein."
+    },
+    { "vers_von": 13, "von": 53, "vers_bis": 13, "bis": 78, "typ": "jesus" },
+    { "vers_von": 14, "von": 77, "vers_bis": 14, "bis": -1, "typ": "jesus" },
+    {
+      "vers_von": 14, "von": 88, "vers_bis": 14, "bis": 181, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "3. Mo 14,2", "url": "https://www.bibleserver.com/MENG/3.Mose14,2" },
+        { "label": "3. Mo 14,10", "url": "https://www.bibleserver.com/MENG/3.Mose14,10" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Nur ein Priester konnte einen geheilten Aussätzigen für rein erklären; danach folgten Opfer, am achten Tag drei Lämmer mit Mehl und Öl. Erst dann durfte er wieder in die Gemeinschaft zurück. Der amtliche Befund wird so zum öffentlichen »Zeugnis« der Heilung."
+    },
+    {
+      "vers_von": 16, "von": 10, "vers_bis": 16, "bis": -1, "typ": "at",
+      "referenz": "5. Mo 8,2", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/5.Mose8,2",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Rückzug ohne AT-Formulierung; das Wüstenmotiv ist in Lk 4,1–2 schon annotiert."
+    },
+    {
+      "vers_von": 17, "von": 185, "vers_bis": 17, "bis": 226, "typ": "at",
+      "referenz": "Jes 61,1", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja61,1",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Allgemeine Frömmigkeitssprache; die Geistkraft (Jes 61,1) ist in Lk 4,18 schon annotiert."
+    },
+    { "vers_von": 20, "von": 40, "vers_bis": 20, "bis": -1, "typ": "jesus" },
+    {
+      "vers_von": 21, "von": 108, "vers_bis": 21, "bis": 144, "typ": "at",
+      "referenz": "3. Mo 24,16", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/3.Mose24,16",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Gotteslästerung war nach dem Gesetz ein todeswürdiges Vergehen, auf das Steinigung stand. Der Vorwurf ist also kein bloßer Tadel, sondern die schwerste denkbare Anklage."
+    },
+    {
+      "vers_von": 21, "von": 145, "vers_bis": 21, "bis": 188, "typ": "at",
+      "referenz": "Jes 43,25", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja43,25",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Im AT vergibt Gott selbst: »Ich, ich bin es, der deine Übertretungen tilgt um meinetwillen.« Priester brachten Sühnopfer dar, aber niemand sprach Vergebung aus eigener Vollmacht zu. Darum hören die Schriftgelehrten und Pharisäer in Jesu Wort eine Anmaßung göttlicher Rechte."
+    },
+    {
+      "vers_von": 22, "von": 15, "vers_bis": 22, "bis": 41, "typ": "at",
+      "referenz": "1. Kön 8,39", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Koenige8,39",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Dass Gott allein die Herzen kennt (1. Kön 8,39), ist allgemeine AT-Frömmigkeit ohne Formulierungsvorlage. Der Gott-allein-Gedanke ist mit V21 (Jes 43,25) schon abgedeckt."
+    },
+    { "vers_von": 22, "von": 76, "vers_bis": 24, "bis": 89, "typ": "jesus" },
+    {
+      "vers_von": 24, "von": 25, "vers_bis": 24, "bis": 88, "typ": "at",
+      "referenz": "Dan 7,13-14", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Daniel7,13-14",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "»Menschensohn« greift Dan 7,13-14 auf: Dort kommt mit den Wolken einer, »der wie eines Menschen Sohn aussah«, und empfängt von Gott ewige Macht und Herrschaft. Diese im Himmel verliehene Vollmacht übt Jesus hier »auf der Erde« aus."
+    },
+    { "vers_von": 24, "von": 127, "vers_bis": 24, "bis": -1, "typ": "jesus" },
+    { "vers_von": 27, "von": 116, "vers_bis": 27, "bis": -1, "typ": "jesus" },
+    {
+      "vers_von": 28, "von": 3, "vers_bis": 28, "bis": -1, "typ": "at",
+      "referenz": "1. Kön 19,20-21", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Koenige19,20-21",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wie V11: Elisa-Anklang (1. Kön 19,20-21) nur im Wortfeld; ausdrücklich erst Lk 9,61–62."
+    },
+    {
+      "vers_von": 30, "von": 98, "vers_bis": 30, "bis": 152, "typ": "at",
+      "referenz": "Ps 1,1", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm1,1",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Der Anstoß beruht auf pharisäischer Reinheitspraxis, nicht auf einem AT-Gebot; Ps 1,1 ist nur thematisch verwandt."
+    },
+    { "vers_von": 31, "von": 39, "vers_bis": 32, "bis": -1, "typ": "jesus" },
+    {
+      "vers_von": 31, "von": 40, "vers_bis": 31, "bis": -1, "typ": "at",
+      "referenz": "2. Mo 15,26", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/2.Mose15,26",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "»Ich, der HERR, bin dein Arzt« ist nur evokativ; das Arztwort ist ein geläufiges Sprichwort ohne erkennbare AT-Vorlage."
+    },
+    {
+      "vers_von": 32, "von": 24, "vers_bis": 32, "bis": 69, "typ": "at",
+      "referenz": "Hes 33,11", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Hesekiel33,11",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Gottes Wille zur Umkehr des Gottlosen ist inhaltlich verwandt, die Formulierung »nicht gekommen … sondern« hat aber keine AT-Vorlage. Vgl. Mk 2,17 (dort Jes 61,1, inaktiv)."
+    },
+    {
+      "vers_von": 33, "von": 25, "vers_bis": 33, "bis": 62, "typ": "at",
+      "referenz": "3. Mo 16,29-31", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/3.Mose16,29-31",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Das Gesetz schreibt nur ein einziges Fasten vor: am Versöhnungstag, an dem Israel seine »Seelen beugen« soll. Häufiges Fasten war freiwillige Frömmigkeit — Pharisäer fasteten zweimal in der Woche. Jesu Jünger übertreten also kein Gebot."
+    },
+    { "vers_von": 34, "von": 24, "vers_bis": 35, "bis": -1, "typ": "jesus" },
+    {
+      "vers_von": 34, "von": 91, "vers_bis": 34, "bis": 133, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "Jes 62,5", "url": "https://www.bibleserver.com/MENG/Jesaja62,5" },
+        { "label": "Sach 8,19", "url": "https://www.bibleserver.com/MENG/Sacharja8,19" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Die Propheten schildern die Heilszeit als Hochzeit: Gott freut sich über sein Volk, »wie der Bräutigam seine Freude an der Braut hat«. Sacharja kündigt an, dass die Fasttage dann zu Freudenfesten werden. Ist der Bräutigam da, passt Fasten nicht."
+    },
+    {
+      "vers_von": 35, "von": 31, "vers_bis": 35, "bis": 63, "typ": "at",
+      "referenz": "Jes 53,8", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja53,8",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "»Genommen« klingt an den Gottesknecht an, der »hinweggenommen« wird (Jes 53,8), ist aber nur ein Stichwortanklang ohne erkennbare Zitatabsicht."
+    },
+    { "vers_von": 36, "von": 49, "vers_bis": 39, "bis": -1, "typ": "jesus" },
+    {
+      "vers_von": 36, "von": 50, "vers_bis": 36, "bis": 141, "typ": "at",
+      "referenz": "Ps 102,27", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm102,27",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Das Bild vom alternden Kleid (Ps 102,27) ist nur evokativ; das Gleichnis greift es nicht auf."
+    },
+    {
+      "vers_von": 37, "von": 0, "vers_bis": 37, "bis": 91, "typ": "at",
+      "referenz": "Hiob 32,19", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Hiob32,19",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Berstende neue Schläuche als Bild gibt es in Hiob 32,19, dort aber für Elihus Redezwang — Alltagsbild ohne Bezug."
+    }
+  ]
+}
