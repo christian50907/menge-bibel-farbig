@@ -1,0 +1,276 @@
+{
+  "buch": "Lukas",
+  "kapitel": 3,
+  "titel": "Einleitung zur öffentlichen Wirksamkeit Jesu",
+  "abschnitte": [
+    { "id": "taeufer", "vers_von": 1, "vers_bis": 20, "titel": "Auftreten, Bußpredigt, Wirksamkeit und Gefangennahme Johannes des Täufers" },
+    { "id": "taufe", "vers_von": 21, "vers_bis": 22, "titel": "Taufe und Messiasweihe Jesu" },
+    { "id": "stammbaum", "vers_von": 23, "vers_bis": 38, "titel": "Ahnentafel (oder Stammbaum) Jesu" }
+  ],
+  "markierungen": [
+    {
+      "vers_von": 2, "von": 0, "vers_bis": 2, "bis": 46, "typ": "at",
+      "referenz": "4. Mo 35,25", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/4.Mose35,25",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Zwei Hohepriester sind historisch zu erklären (Hannas abgesetzt, Kaiphas im Amt); keine AT-Stelle trägt."
+    },
+    {
+      "vers_von": 2, "von": 48, "vers_bis": 2, "bis": -1, "typ": "at",
+      "referenz": "Jer 1,1-3", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jeremia1,1-3",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Erst die Datierung nach Herrschern, dann »erging das Wort Gottes an …«: So beginnt das Buch Jeremia, in der griechischen Übersetzung (LXX) fast wortgleich und auch dort an den Sohn eines Priesters. Johannes tritt damit in die Reihe der alttestamentlichen Propheten."
+    },
+    {
+      "vers_von": 3, "von": 17, "vers_bis": 3, "bis": 43, "typ": "at",
+      "referenz": "2. Kön 2,6-14", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/2.Koenige2,6-14",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Bloße Ortsangabe; Elia-Bezug am Jordan nur evokativ, das Elia-Motiv ist in 1,17 annotiert."
+    },
+    {
+      "vers_von": 3, "von": 60, "vers_bis": 3, "bis": 104, "typ": "at",
+      "referenz": "Jer 31,34", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jeremia31,34",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Vergebung der Sünden bereits zu 1,77 (Jer 31,34) annotiert — Wiederholung."
+    },
+    {
+      "vers_von": 4, "von": 68, "vers_bis": 6, "bis": -1, "typ": "at",
+      "referenz": "Jes 40,3-5", "vgl": false,
+      "url": "https://www.bibleserver.com/MENG/Jesaja40,3-5",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Jes 40 eröffnet die Trostbotschaft an das verbannte Israel: Gott selbst kehrt zu seinem Volk zurück, ihm wird ein Weg gebahnt. Der Text folgt der griechischen Übersetzung (LXX): Dort ruft die Stimme »in der Wüste«, und alle Menschen sehen »das Heil Gottes«."
+    },
+    {
+      "vers_von": 7, "von": 104, "vers_bis": 7, "bis": 122, "typ": "at",
+      "referenz": "1. Mo 3,15", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Mose3,15",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Griechisch »Otterngezücht« (Vipern, die vor dem Steppenbrand fliehen); keine wörtliche Vorlage, der Bezug auf den »Samen« der Schlange hinge nur am Wort »Brut«."
+    },
+    {
+      "vers_von": 7, "von": 153, "vers_bis": 7, "bis": 178, "typ": "at",
+      "referenz": "Zef 1,15", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Zefanja1,15",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Kommender Zorn ist allgemeiner Gerichtsbegriff ohne bestimmte Textvorlage; das Gerichtsbild selbst ist in V. 9 annotiert."
+    },
+    {
+      "vers_von": 8, "von": 110, "vers_bis": 8, "bis": 148, "typ": "at",
+      "referenz": "Jes 51,1-2", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja51,1-2",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Abraham-Vaterschaft ist durch die Steine-Annotation (Jes 51,1-2) im selben Vers abgedeckt."
+    },
+    {
+      "vers_von": 8, "von": 170, "vers_bis": 8, "bis": -1, "typ": "at",
+      "referenz": "Jes 51,1-2", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja51,1-2",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Jes 51,1–2 nennt Abraham den Felsen, aus dem Israel »gehauen« ist. Johannes kehrt das Bild um: Abstammung von Abraham schützt nicht vor dem Gericht — Gott kann sich aus Steinen neue Abrahamskinder schaffen. Hebräisch klingen »Steine« (abanim) und »Söhne« (banim) ähnlich."
+    },
+    {
+      "vers_von": 9, "von": 0, "vers_bis": 9, "bis": -1, "typ": "at",
+      "referenz": "Mal 3,19", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Maleachi3,19",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Maleachi, dessen Schlussverse den wiederkommenden Elia ankündigen, beschreibt den Gerichtstag als Feuer, das die Gottlosen wie Stoppeln verbrennt, sodass »weder Wurzel noch Zweig« bleibt. Die Gerichtspredigt des Johannes greift dieses Bild von Wurzel und Feuer auf."
+    },
+    {
+      "vers_von": 11, "von": 26, "vers_bis": 11, "bis": -1, "typ": "at",
+      "referenz": "Jes 58,7", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja58,7",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Mahnung zum Teilen von Kleidung und Nahrung ist allgemeine Ethik; kein erkennbarer Bezug auf eine bestimmte Stelle."
+    },
+    {
+      "vers_von": 13, "von": 21, "vers_bis": 13, "bis": -1, "typ": "at",
+      "referenz": "3. Mo 19,13", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/3.Mose19,13",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Allgemeine Tora-Ethik ohne Formulierungsbezug."
+    },
+    {
+      "vers_von": 14, "von": 100, "vers_bis": 14, "bis": 125, "typ": "at",
+      "referenz": "3. Mo 19,13", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/3.Mose19,13",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Allgemeine Tora-Ethik ohne Formulierungsbezug."
+    },
+    {
+      "vers_von": 15, "von": 107, "vers_bis": 15, "bis": 153, "typ": "at",
+      "referenz": "Ps 2,2", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm2,2",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Christus-Titel bereits in 2,11 aktiv annotiert."
+    },
+    {
+      "vers_von": 16, "von": 76, "vers_bis": 16, "bis": 122, "typ": "at",
+      "referenz": "Jes 40,10", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja40,10",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "»Kommt als ein Starker« ist nur ein Wortanklang; der Komparativ vergleicht mit Johannes, der Kommende ist in V. 16 über Mal 3,2-3 annotiert."
+    },
+    {
+      "vers_von": 16, "von": 202, "vers_bis": 16, "bis": -1, "typ": "at",
+      "vgl": true,
+      "autor": "KI",
+      "status": "aktiv",
+      "urls": [
+        { "label": "Hes 36,25-27", "url": "https://www.bibleserver.com/MENG/Hesekiel36,25-27" },
+        { "label": "Mal 3,2-3", "url": "https://www.bibleserver.com/MENG/Maleachi3,2-3" }
+      ],
+      "begruendung": "Hesekiel verheißt, Gott werde Israel mit reinem Wasser reinigen und seinen Geist in ihr Inneres geben. Maleachi vergleicht den Kommenden mit dem Feuer eines Schmelzers, das läutert. Die Wassertaufe des Johannes weist so auf eine Reinigung durch Gott selbst voraus."
+    },
+    {
+      "vers_von": 17, "von": 0, "vers_bis": 17, "bis": -1, "typ": "at",
+      "vgl": true,
+      "autor": "KI",
+      "status": "aktiv",
+      "urls": [
+        { "label": "Ps 1,4", "url": "https://www.bibleserver.com/MENG/Psalm1,4" },
+        { "label": "Jes 66,24", "url": "https://www.bibleserver.com/MENG/Jesaja66,24" }
+      ],
+      "begruendung": "Beim Worfeln wird gedroschenes Getreide in den Wind geworfen: Die leichte Spreu fliegt fort, der Weizen fällt zurück. Ps 1,4 vergleicht die Gottlosen mit dieser Spreu; das nie erlöschende Feuer stammt aus dem Schlussvers des Jesajabuchs, einem Bild endgültigen Gerichts."
+    },
+    {
+      "vers_von": 18, "von": 63, "vers_bis": 18, "bis": 97, "typ": "at",
+      "referenz": "Jes 52,7", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja52,7",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung: Freudenboten-Sprache bereits in 2,10 aktiv annotiert."
+    },
+    {
+      "vers_von": 19, "von": 35, "vers_bis": 19, "bis": 74, "typ": "at",
+      "vgl": true,
+      "autor": "KI",
+      "status": "aktiv",
+      "urls": [
+        { "label": "3. Mo 18,16", "url": "https://www.bibleserver.com/MENG/3.Mose18,16" },
+        { "label": "3. Mo 20,21", "url": "https://www.bibleserver.com/MENG/3.Mose20,21" }
+      ],
+      "begruendung": "Herodes Antipas hatte Herodias geheiratet, die Frau seines noch lebenden Halbbruders. Das mosaische Gesetz verbietet solche Ehen als Blutschande; nur wenn der Bruder kinderlos starb, galt die Schwagerehe (5. Mo 25,5). Der Vorwurf des Johannes beruft sich auf das Gesetz."
+    },
+    {
+      "vers_von": 19, "von": 125, "vers_bis": 19, "bis": 151, "typ": "at",
+      "referenz": "1. Kön 21,17-24", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Koenige21,17-24",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Prophet gegen König nur strukturelle Parallele zu Elia und Ahab; das Elia-Motiv ist in 1,17 annotiert."
+    },
+    {
+      "vers_von": 20, "von": 46, "vers_bis": 20, "bis": 87, "typ": "at",
+      "referenz": "1. Kön 21,17-24", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Koenige21,17-24",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Prophet gegen König nur strukturelle Parallele zu Elia und Ahab; das Elia-Motiv ist in 1,17 annotiert."
+    },
+    {
+      "vers_von": 21, "von": 104, "vers_bis": 21, "bis": -1, "typ": "at",
+      "referenz": "Hes 1,1", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Hesekiel1,1",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Geöffneter Himmel als Offenbarungsmotiv nur evokativ; der Inhalt der Offenbarung (V. 22) ist annotiert."
+    },
+    {
+      "vers_von": 22, "von": 44, "vers_bis": 22, "bis": 58, "typ": "at",
+      "vgl": true,
+      "autor": "KI",
+      "status": "inaktiv",
+      "urls": [
+        { "label": "1. Mo 1,2", "url": "https://www.bibleserver.com/MENG/1.Mose1,2" },
+        { "label": "1. Mo 8,8-12", "url": "https://www.bibleserver.com/MENG/1.Mose8,8-12" }
+      ],
+      "begruendung": "Taube als Bild für den Geist ohne erkennbare AT-Vorlage; Schöpfungs- und Sintflutbezug nur evokativ, 1. Mo 1,2 bereits zu 1,35."
+    },
+    {
+      "vers_von": 22, "von": 122, "vers_bis": 22, "bis": -1, "typ": "at",
+      "vgl": true,
+      "autor": "KI",
+      "status": "aktiv",
+      "urls": [
+        { "label": "Ps 2,7", "url": "https://www.bibleserver.com/MENG/Psalm2,7" },
+        { "label": "Jes 42,1", "url": "https://www.bibleserver.com/MENG/Jesaja42,1" }
+      ],
+      "begruendung": "Die Himmelsstimme verbindet zwei AT-Worte: Ps 2,7, mit dem Gott den König Israels als seinen »Sohn« einsetzt, und Jes 42,1 über den Knecht, an dem Gott »Wohlgefallen« hat und auf den er seinen Geist legt — passend zur herabschwebenden Taube."
+    },
+    {
+      "vers_von": 23, "von": 40, "vers_bis": 23, "bis": 62, "typ": "at",
+      "vgl": true,
+      "autor": "KI",
+      "status": "aktiv",
+      "urls": [
+        { "label": "4. Mo 4,3", "url": "https://www.bibleserver.com/MENG/4.Mose4,3" },
+        { "label": "2. Sam 5,4", "url": "https://www.bibleserver.com/MENG/2.Samuel5,4" }
+      ],
+      "begruendung": "Mit dreißig Jahren begannen die Leviten ihren Dienst am Heiligtum, und mit dreißig wurde David König. Die Altersangabe markiert damit das Alter, in dem man ein öffentliches Amt antrat — unmittelbar vor einem Stammbaum, der über David führt."
+    },
+    {
+      "vers_von": 27, "von": 23, "vers_bis": 27, "bis": 53, "typ": "at",
+      "referenz": "Hag 2,23", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Haggai2,23",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Serubbabel und Salathiel stehen nur als Namen in der Liste; der Text hebt sie nicht hervor."
+    },
+    {
+      "vers_von": 31, "von": 37, "vers_bis": 33, "bis": -1, "typ": "at",
+      "vgl": true,
+      "autor": "KI",
+      "status": "aktiv",
+      "urls": [
+        { "label": "Rut 4,18-22", "url": "https://www.bibleserver.com/MENG/Ruth4,18-22" },
+        { "label": "2. Sam 5,14", "url": "https://www.bibleserver.com/MENG/2.Samuel5,14" }
+      ],
+      "begruendung": "Von Perez bis David folgt die Liste dem Stammbaum am Ende des Buches Rut (an der Stelle Rams stehen hier Admin und Arni). Unterhalb Davids führt sie nicht über den Thronfolger Salomo, sondern über Nathan, einen anderen Sohn Davids."
+    },
+    {
+      "vers_von": 34, "von": 0, "vers_bis": 34, "bis": 21, "typ": "at",
+      "vgl": true,
+      "autor": "KI",
+      "status": "inaktiv",
+      "urls": [
+        { "label": "1. Mo 25,26", "url": "https://www.bibleserver.com/MENG/1.Mose25,26" },
+        { "label": "1. Chr 1,34", "url": "https://www.bibleserver.com/MENG/1.Chronik1,34" }
+      ],
+      "begruendung": "Die Patriarchen Jakob und Isaak sind allgemein bekannt; die Verbindung Juda–Abraham braucht keine Einzelstelle."
+    },
+    {
+      "vers_von": 34, "von": 22, "vers_bis": 36, "bis": 36, "typ": "at",
+      "referenz": "1. Mo 11,10-26", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Mose11,10-26",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Von Abraham zurück bis Sem folgt die Liste der Geschlechtstafel in 1. Mo 11. Kainan zwischen Arphachsad und Selah fehlt im hebräischen Text und steht nur in der griechischen Übersetzung (LXX) — im verlinkten Text sucht man ihn daher vergeblich."
+    },
+    {
+      "vers_von": 36, "von": 37, "vers_bis": 38, "bis": -1, "typ": "at",
+      "referenz": "1. Mo 5,1-32", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Mose5,1-32",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Von Noah bis Adam folgt die Liste der Geschlechtstafel in 1. Mo 5. Sie endet nicht bei Abraham, dem Stammvater Israels, sondern bei Adam, den Gott selbst schuf. Jesus gehört so zur ganzen Menschheit. Das Schlusswort »Gottes« greift die Sohnesanrede aus V. 22 auf."
+    }
+  ]
+}

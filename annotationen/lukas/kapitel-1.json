@@ -1,0 +1,518 @@
+{
+  "buch": "Lukas",
+  "kapitel": 1,
+  "titel": "Die Heilsbotschaft nach Lukas",
+  "abschnitte": [
+    { "id": "vorwort", "vers_von": 1, "vers_bis": 4, "titel": "Vorwort" },
+    { "id": "ankuendigung-johannes", "vers_von": 5, "vers_bis": 25, "titel": "Ankündigung der Geburt Johannes des Täufers" },
+    { "id": "ankuendigung-jesus", "vers_von": 26, "vers_bis": 38, "titel": "Ankündigung der Geburt Jesu" },
+    { "id": "besuch", "vers_von": 39, "vers_bis": 56, "titel": "Besuch der Maria bei Elisabeth; Lobgesang der Maria" },
+    { "id": "geburt-johannes", "vers_von": 57, "vers_bis": 80, "titel": "Geburt, Beschneidung und Jugend des Johannes; Lobgesang des Zacharias" }
+  ],
+  "markierungen": [
+    {
+      "vers_von": 5, "von": 85, "vers_bis": 5, "bis": 107, "typ": "at",
+      "referenz": "1. Chr 24,10", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Chronik24,10",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Die Priester waren seit David in 24 Abteilungen gegliedert; Abia war die achte. Jede Abteilung tat zweimal im Jahr eine Woche Dienst im Tempel – daher die »Ordnung seiner Abteilung« (V8) und die sieben Diensttage (V23)."
+    },
+    {
+      "vers_von": 5, "von": 146, "vers_bis": 5, "bis": 180, "typ": "at",
+      "referenz": "2. Mo 6,23", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/2.Mose6,23",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Namensanklang an Aarons Frau Eliseba – nur gelehrt erschließbar, für das Verständnis nicht tragend."
+    },
+    {
+      "vers_von": 6, "von": 37, "vers_bis": 6, "bis": 98, "typ": "at",
+      "referenz": "1. Mo 17,1", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Mose17,1",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Geläufige Frömmigkeitssprache ohne bestimmte Vorlage; die Abraham-Parallele tragen V7 und V18."
+    },
+    {
+      "vers_von": 7, "von": 0, "vers_bis": 7, "bis": -1, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "1. Mo 11,30", "url": "https://www.bibleserver.com/MENG/1.Mose11,30" },
+        { "label": "1. Sam 1,5", "url": "https://www.bibleserver.com/MENG/1.Samuel1,5" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Ein kinderloses Paar ruft Abraham und Sara, die Eltern Simsons und Hanna in Erinnerung: An Wendepunkten Israels schenkt Gott einer Unfruchtbaren einen Sohn mit besonderer Aufgabe – Isaak, Simson, Samuel. Wer das kennt, erwartet hier Gottes Eingreifen."
+    },
+    {
+      "vers_von": 9, "von": 42, "vers_bis": 9, "bis": -1, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "2. Mo 30,7-8", "url": "https://www.bibleserver.com/MENG/2.Mose30,7-8" },
+        { "label": "1. Chr 24,19", "url": "https://www.bibleserver.com/MENG/1.Chronik24,19" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Morgens und abends wurde im Heiligtum Räucherwerk vor Gott verbrannt. Wer es darbringen durfte, entschied unter den vielen Priestern das Los – für die meisten ein einmaliges Ereignis im Leben. Das Volk betete währenddessen draußen (V10)."
+    },
+    {
+      "vers_von": 10, "von": 37, "vers_bis": 10, "bis": -1, "typ": "at",
+      "referenz": "Ps 141,2", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm141,2",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Gebet zur Stunde des Rauchopfers – Hintergrund bereits in der Begründung zu V9 erklärt; eigene Markierung wäre doppelt."
+    },
+    {
+      "vers_von": 11, "von": 0, "vers_bis": 11, "bis": 35, "typ": "at",
+      "referenz": "Ri 13,3", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Richter13,3",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "»Engel des Herrn« ist geläufig; die Simson-Parallele ist an V15 aktiv annotiert."
+    },
+    {
+      "vers_von": 13, "von": 30, "vers_bis": 13, "bis": 99, "typ": "at",
+      "referenz": "Dan 10,12", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Daniel10,12",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Der Daniel-Rahmen ist durch V19 abgedeckt; »Fürchte dich nicht« ist die übliche Engelsformel."
+    },
+    {
+      "vers_von": 13, "von": 162, "vers_bis": 13, "bis": -1, "typ": "at",
+      "referenz": "1. Mo 17,19", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Mose17,19",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Namensgebung durch Gott wie bei Isaak – das Ankündigungsschema ist allgemein; der Abraham-Bezug wird an V7, V18 und V37 sichtbar gemacht."
+    },
+    {
+      "vers_von": 15, "von": 38, "vers_bis": 15, "bis": -1, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "Ri 13,4-5", "url": "https://www.bibleserver.com/MENG/Richter13,4-5" },
+        { "label": "1. Sam 1,11", "url": "https://www.bibleserver.com/MENG/1.Samuel1,11" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Der Verzicht auf Wein kennzeichnet den Gottgeweihten (Nasiräer, 4. Mo 6,3). Wie Simson, »ein Gottgeweihter von Geburt an«, und Samuel ist Johannes von Anfang an ganz für Gottes Auftrag bestimmt. Gottes Geist galt in Israel vor allem als Geist der Prophetie."
+    },
+    {
+      "vers_von": 17, "von": 15, "vers_bis": 17, "bis": 133, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "Mal 3,1", "url": "https://www.bibleserver.com/MENG/Maleachi3,1" },
+        { "label": "Mal 3,23-24", "url": "https://www.bibleserver.com/MENG/Maleachi3,23-24" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Maleachi verheißt, Gott werde vor seinem Tag den Propheten Elia senden, der das Herz der Väter den Söhnen wieder zuwendet. Johannes wird als dieser erwartete Elia angekündigt – er geht »vor ihm«, also vor Gott selbst her."
+    },
+    {
+      "vers_von": 18, "von": 33, "vers_bis": 18, "bis": -1, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "1. Mo 15,8", "url": "https://www.bibleserver.com/MENG/1.Mose15,8" },
+        { "label": "1. Mo 18,11", "url": "https://www.bibleserver.com/MENG/1.Mose18,11" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Zacharias fragt wie Abraham »Woran soll ich erkennen…?« – in der griechischen Bibel (LXX) fast wortgleich – und verweist wie bei Abraham und Sara auf das hohe Alter. Anders als Abraham wird er für seinen Zweifel mit Stummheit belegt (V20)."
+    },
+    {
+      "vers_von": 19, "von": 30, "vers_bis": 19, "bis": 91, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "Dan 9,21", "url": "https://www.bibleserver.com/MENG/Daniel9,21" },
+        { "label": "Dan 8,16", "url": "https://www.bibleserver.com/MENG/Daniel8,16" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Gabriel kommt im AT nur bei Daniel vor: Er deutet dort die Gesichte über die Endzeit und kommt zu Daniel »um die Zeit des Abendopfers« – wie hier zur Stunde des Rauchopfers. Sein Auftreten zeigt an: Die bei Daniel angekündigte Heilszeit bricht an."
+    },
+    {
+      "vers_von": 20, "von": 18, "vers_bis": 20, "bis": 37, "typ": "at",
+      "referenz": "Dan 10,15", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Daniel10,15",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Der Daniel-Rahmen ist durch V19 abgedeckt; die Stummheit ist im Text selbst begründet (Unglaube, V20)."
+    },
+    {
+      "vers_von": 22, "von": 0, "vers_bis": 22, "bis": 57, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "3. Mo 9,22-23", "url": "https://www.bibleserver.com/MENG/3.Mose9,22-23" },
+        { "label": "4. Mo 6,24-26", "url": "https://www.bibleserver.com/MENG/4.Mose6,24-26" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Nach dem Opfer trat der Priester heraus und segnete das Volk – so schon Aaron (3. Mo 9,22-23), mit dem Priestersegen »Der HERR segne dich und behüte dich!« (4. Mo 6,24). Darauf wartet die Menge; doch Zacharias kann den Segen nicht sprechen."
+    },
+    {
+      "vers_von": 25, "von": 68, "vers_bis": 25, "bis": 122, "typ": "at",
+      "referenz": "1. Mo 30,23", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Mose30,23",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Elisabeth spricht wie Rahel bei der Geburt Josefs: »Gott hat meine Schmach hinweggenommen!« Kinderlosigkeit galt als öffentliche Schande, oft als Zeichen göttlicher Ungnade – das Kind hebt sie vor allen auf."
+    },
+    {
+      "vers_von": 27, "von": 0, "vers_bis": 27, "bis": 17, "typ": "at",
+      "referenz": "Jes 7,14", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja7,14",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Jes 7,14 ist an V31 aktiv annotiert; die Begründung dort nennt die Jungfrau aus V27."
+    },
+    {
+      "vers_von": 28, "von": 73, "vers_bis": 28, "bis": 94, "typ": "at",
+      "referenz": "Ri 6,12", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Richter6,12",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "»Der Herr ist mit dir« ist geläufige Gruß- und Zusageformel (vgl. Rut 2,4); kein Jude dachte dabei zwingend an Gideon."
+    },
+    {
+      "vers_von": 30, "von": 60, "vers_bis": 30, "bis": 91, "typ": "at",
+      "referenz": "1. Mo 6,8", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Mose6,8",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "»Gnade finden« ist feste, im AT häufige Wendung ohne Bezug auf eine bestimmte Stelle."
+    },
+    {
+      "vers_von": 31, "von": 12, "vers_bis": 31, "bis": -1, "typ": "at",
+      "referenz": "Jes 7,14", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja7,14",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Die Ankündigung folgt dem Ablauf von Jes 7,14: Eine Jungfrau (V27) wird schwanger, gebiert einen Sohn, und die Mutter gibt ihm den Namen. Jesaja richtet dieses Zeichen an das »Haus Davids« – aus dem Josef stammt (V27)."
+    },
+    {
+      "vers_von": 32, "von": 0, "vers_bis": 33, "bis": -1, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "2. Sam 7,12-14", "url": "https://www.bibleserver.com/MENG/2.Samuel7,12-14" },
+        { "label": "Ps 2,7", "url": "https://www.bibleserver.com/MENG/Psalm2,7" },
+        { "label": "Jes 9,6", "url": "https://www.bibleserver.com/MENG/Jesaja9,6" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "»Sohn des Höchsten« ist im AT ein Titel des Davidskönigs: Gott will ihm Vater sein (2. Sam 7,14) und sagt zu ihm »Mein Sohn bist du« (Ps 2,7). Mit Davids Thron und endlosem Königtum (Jes 9,6) erklärt Gabriel Jesus zum erwarteten Messias."
+    },
+    {
+      "vers_von": 34, "von": 57, "vers_bis": 34, "bis": 87, "typ": "at",
+      "referenz": "1. Mo 19,8", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Mose19,8",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Hebräisch geprägte Wendung »einen Mann erkennen«, in Menges Wiedergabe ohne AT-Hintergrund verständlich."
+    },
+    {
+      "vers_von": 35, "von": 35, "vers_bis": 35, "bis": 116, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "1. Mo 1,2", "url": "https://www.bibleserver.com/MENG/1.Mose1,2" },
+        { "label": "2. Mo 40,35", "url": "https://www.bibleserver.com/MENG/2.Mose40,35" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Wie der Geist Gottes bei der Schöpfung über den Wassern schwebte (1. Mo 1,2), wirkt er hier neu schaffend. »Überschatten« ist in der griechischen Bibel (LXX) das Wort für die Wolke, die sich auf das Offenbarungszelt legte (2. Mo 40,35): Gottes Gegenwart ruht auf Maria wie auf dem Heiligtum."
+    },
+    {
+      "vers_von": 35, "von": 182, "vers_bis": 35, "bis": -1, "typ": "at",
+      "referenz": "Ps 2,7", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm2,7",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Der Sohnestitel ist an V32 erklärt; das »daher« (Herkunft aus Gottes Geist) macht der Text selbst deutlich."
+    },
+    {
+      "vers_von": 37, "von": 0, "vers_bis": 37, "bis": 38, "typ": "at",
+      "referenz": "1. Mo 18,14", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Mose18,14",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Der Satz nimmt Gottes Antwort auf Saras ungläubiges Lachen auf: »Ist etwa für den HERRN irgend etwas unmöglich?« Wie Sara wird Elisabeth im Alter Mutter – und Maria soll sogar ohne Mann empfangen."
+    },
+    {
+      "vers_von": 38, "von": 24, "vers_bis": 38, "bis": 46, "typ": "at",
+      "referenz": "1. Sam 1,18", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Samuel1,18",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Die Hanna-Parallele mit »Magd« ist an V48 (1. Sam 1,11) aktiv annotiert."
+    },
+    {
+      "vers_von": 41, "von": 60, "vers_bis": 41, "bis": 107, "typ": "at",
+      "referenz": "1. Mo 25,22", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Mose25,22",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Bezug zu Rebekka läuft nur über das griechische Verb; bei Menge »stießen«, für Leser nicht erkennbar, nur evokativ."
+    },
+    {
+      "vers_von": 42, "von": 47, "vers_bis": 42, "bis": -1, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "Ri 5,24", "url": "https://www.bibleserver.com/MENG/Richter5,24" },
+        { "label": "5. Mo 28,4", "url": "https://www.bibleserver.com/MENG/5.Mose28,4" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Als »gepriesen vor allen Weibern« (griechisch dasselbe Wort wie »gesegnet«) feiert das AT Jael, durch deren Tat Gott Israel rettete. »Gesegnet wird die Frucht deines Mutterleibes sein« verheißt Gott dem treuen Israel (5. Mo 28,4) – hier gebündelt auf ein einziges Kind."
+    },
+    {
+      "vers_von": 43, "von": 37, "vers_bis": 43, "bis": -1, "typ": "at",
+      "referenz": "2. Sam 6,9", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/2.Samuel6,9",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Parallele zu Davids Ausruf vor der Bundeslade ist eine Konstruktion der Auslegungsgeschichte, für damalige Leser nicht erkennbar."
+    },
+    {
+      "vers_von": 46, "von": 22, "vers_bis": 46, "bis": -1, "typ": "at",
+      "referenz": "1. Sam 2,1-10", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Samuel2,1-10",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Marias Lobgesang ist dem Gebet Hannas nachgebildet, die nach langer Kinderlosigkeit Samuel gebar. Beide preisen Gott, der Mächtige stürzt, Niedrige erhöht und Hungrige sättigt (V51–53)."
+    },
+    {
+      "vers_von": 47, "von": 0, "vers_bis": 47, "bis": -1, "typ": "at",
+      "referenz": "Hab 3,18", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Habakuk3,18",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Habakuk will »jubeln im Gott meines Heils« – in der griechischen Bibel (LXX) wortgleich »über Gott, meinen Retter«. »Retter« und »Heil« haben im Hebräischen dieselbe Wurzel wie der Name Jesus (»der HERR rettet«)."
+    },
+    {
+      "vers_von": 48, "von": 0, "vers_bis": 48, "bis": 50, "typ": "at",
+      "referenz": "1. Sam 1,11", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Samuel1,11",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Hanna betete: »Wenn du das Elend deiner Magd ansehen … willst«. Maria nennt sich mit Hannas Worten »Magd« und dankt dafür, worum Hanna gebeten hatte: dass Gott ihre geringe Lage angesehen hat."
+    },
+    {
+      "vers_von": 49, "von": 0, "vers_bis": 49, "bis": -1, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "5. Mo 10,21", "url": "https://www.bibleserver.com/MENG/5.Mose10,21" },
+        { "label": "Ps 111,9", "url": "https://www.bibleserver.com/MENG/Psalm111,9" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Mit »großen und wunderbaren Taten« pries Israel seine Befreiung aus Ägypten (5. Mo 10,21); »heilig … ist sein Name« rühmt Ps 111,9. Maria reiht ihre persönliche Erfahrung in diese Rettungsgeschichte des Volkes ein."
+    },
+    {
+      "vers_von": 50, "von": 0, "vers_bis": 50, "bis": -1, "typ": "at",
+      "referenz": "Ps 103,17", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm103,17",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Der Vers gibt Ps 103,17 wieder: Gottes Gnade gilt über die Generationen allen, die ihn fürchten. »Fürchten« meint Ehrfurcht und Treue gegenüber Gott, nicht Angst."
+    },
+    {
+      "vers_von": 51, "von": 0, "vers_bis": 51, "bis": -1, "typ": "at",
+      "referenz": "Ps 89,11", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm89,11",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Gottes »starker Arm«, der die Feinde zerstreut, ist im AT das Bild für seine Rettungstat an Ägypten (in Ps 89,11 dichterisch »Rahab« genannt). Hier trifft das Zerstreuen nicht fremde Völker, sondern die Hochmütigen."
+    },
+    {
+      "vers_von": 52, "von": 0, "vers_bis": 52, "bis": -1, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "Ps 147,6", "url": "https://www.bibleserver.com/MENG/Psalm147,6" },
+        { "label": "Hiob 5,11", "url": "https://www.bibleserver.com/MENG/Hiob5,11" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Dass Gott die Gebeugten aufrichtet und die Gottlosen zu Boden stürzt, bekennen Psalmen und Weisheitsliteratur (Ps 147,6; Hiob 5,11). Maria sieht diese Umkehrung mit ihrer Erwählung bereits geschehen."
+    },
+    {
+      "vers_von": 53, "von": 0, "vers_bis": 53, "bis": -1, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "1. Sam 2,5.7-8", "url": "https://www.bibleserver.com/MENG/1.Samuel2,5-8" },
+        { "label": "Ps 107,9", "url": "https://www.bibleserver.com/MENG/Psalm107,9" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Hanna besingt dieselbe Umkehrung: Die Satten müssen sich um Brot verdingen, die Hungernden hungern nicht mehr; der HERR macht arm und macht reich. Ps 107,9 preist Gott, der die hungernde Seele füllt."
+    },
+    {
+      "vers_von": 54, "von": 0, "vers_bis": 54, "bis": -1, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "Jes 41,8", "url": "https://www.bibleserver.com/MENG/Jesaja41,8" },
+        { "label": "Ps 98,3", "url": "https://www.bibleserver.com/MENG/Psalm98,3" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "»Israel, mein Knecht« redet Gott bei Jesaja das verbannte Volk an, dem er Rettung zusagt; Ps 98,3 rühmt, er habe »gedacht seiner Gnade und Treue gegenüber dem Hause Israel«. Maria sieht diese Zusage jetzt eingelöst."
+    },
+    {
+      "vers_von": 55, "von": 0, "vers_bis": 55, "bis": -1, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "1. Mo 17,7", "url": "https://www.bibleserver.com/MENG/1.Mose17,7" },
+        { "label": "Mi 7,20", "url": "https://www.bibleserver.com/MENG/Micha7,20" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Gott hatte Abraham einen ewigen Bund für ihn und seine Nachkommen zugesagt; Micha schließt sein Buch mit der Gewissheit, dass Gott diese den Vätern geschworene Gnade erweisen wird. Das Kind in Marias Leib gilt als Einlösung dieses Schwurs."
+    },
+    {
+      "vers_von": 56, "von": 17, "vers_bis": 56, "bis": 33, "typ": "at",
+      "referenz": "2. Sam 6,11", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/2.Samuel6,11",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Gehört zur Typologie »Maria als Bundeslade«, die an V43 als gelehrte Konstruktion verworfen wurde."
+    },
+    {
+      "vers_von": 58, "von": 102, "vers_bis": 58, "bis": 126, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "1. Mo 21,6", "url": "https://www.bibleserver.com/MENG/1.Mose21,6" },
+        { "label": "Rut 4,17", "url": "https://www.bibleserver.com/MENG/Ruth4,17" }
+      ],
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Mitfreude der Nachbarn ist ohne AT-Bezug verständlich; die Parallelen sind nur evokativ."
+    },
+    {
+      "vers_von": 59, "von": 0, "vers_bis": 59, "bis": 55, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "1. Mo 17,12", "url": "https://www.bibleserver.com/MENG/1.Mose17,12" },
+        { "label": "3. Mo 12,3", "url": "https://www.bibleserver.com/MENG/3.Mose12,3" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Die Beschneidung am achten Tag ist das Zeichen des Bundes, den Gott mit Abraham schloss, und im Gesetz für jeden Knaben vorgeschrieben. Nach jüdischem Brauch erhielt das Kind dabei seinen Namen – daher die Auseinandersetzung um »Johannes«."
+    },
+    {
+      "vers_von": 64, "von": 29, "vers_bis": 64, "bis": 120, "typ": "at",
+      "referenz": "Hes 24,27", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Hesekiel24,27",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "»Der Mund wurde aufgetan« ist geläufige Wendung; Hesekiels Stummheit hat einen anderen Sinn, und V20 erklärt die Stummheit selbst."
+    },
+    {
+      "vers_von": 66, "von": 111, "vers_bis": 66, "bis": 151, "typ": "at",
+      "referenz": "Esra 7,6", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Esra7,6",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "»Die Hand des Herrn war mit ihm« ist geläufige AT-Wendung ohne bestimmte Vorlage."
+    },
+    {
+      "vers_von": 68, "von": 0, "vers_bis": 68, "bis": -1, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "Ps 41,14", "url": "https://www.bibleserver.com/MENG/Psalm41,14", "vgl": false },
+        { "label": "Ps 72,18", "url": "https://www.bibleserver.com/MENG/Psalm72,18" },
+        { "label": "Ps 111,9", "url": "https://www.bibleserver.com/MENG/Psalm111,9" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "»Gepriesen sei der HERR, der Gott Israels« ist die feierliche Lobformel, mit der Teilbücher des Psalters schließen (Ps 41,14; 72,18). Ps 111,9 rühmt ebenso: »Erlösung hat er seinem Volk gesandt« – gemeint ist die Befreiung des ganzen Volkes aus Knechtschaft."
+    },
+    {
+      "vers_von": 69, "von": 12, "vers_bis": 69, "bis": -1, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "1. Sam 2,10", "url": "https://www.bibleserver.com/MENG/1.Samuel2,10" },
+        { "label": "Ps 132,17", "url": "https://www.bibleserver.com/MENG/Psalm132,17" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Das Horn (wie beim Stier) ist im AT Bild der Kraft. Hanna schließt mit dem Lob, Gott erhöhe »das Horn seines Gesalbten«; Ps 132,17 verheißt David dasselbe (Menge übersetzt dort »Macht«). Gemeint ist ein starker Retter-König aus Davids Haus."
+    },
+    {
+      "vers_von": 71, "von": 0, "vers_bis": 71, "bis": -1, "typ": "at",
+      "referenz": "Ps 106,10", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm106,10",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Ps 106,10 besingt die Rettung am Schilfmeer – in der griechischen Bibel (LXX) wie hier »aus der Hand der Hassenden«. Die erhoffte Rettung erscheint als neuer Auszug aus der Knechtschaft."
+    },
+    {
+      "vers_von": 72, "von": 0, "vers_bis": 73, "bis": -1, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "1. Mo 22,16-17", "url": "https://www.bibleserver.com/MENG/1.Mose22,16-17" },
+        { "label": "Ps 105,8-9", "url": "https://www.bibleserver.com/MENG/Psalm105,8-9" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Nach der Opferung Isaaks schwor Gott Abraham bei sich selbst, seine Nachkommen würden die Tore ihrer Feinde besitzen. Ps 105,8-9 preist Gott, der dieses Bundes und Eides gedenkt. »Gedenken« heißt biblisch: eine Zusage jetzt wirksam werden lassen."
+    },
+    {
+      "vers_von": 74, "von": 19, "vers_bis": 74, "bis": -1, "typ": "at",
+      "referenz": "2. Mo 7,16", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/2.Mose7,16",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Allgemeines Motiv; Exodus- und Bundesbezug sind durch V71–73 abgedeckt."
+    },
+    {
+      "vers_von": 76, "von": 71, "vers_bis": 76, "bis": -1, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "Mal 3,1", "url": "https://www.bibleserver.com/MENG/Maleachi3,1" },
+        { "label": "Jes 40,3", "url": "https://www.bibleserver.com/MENG/Jesaja40,3" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Vor einem kommenden König wurden Straßen gebahnt. Jesaja ruft, in der Wüste dem HERRN einen Weg zu bahnen; Maleachi kündigt den Boten an (Menge: »Engel«, hebräisch dasselbe Wort), der den Weg vor Gott her bahnt. In beiden Texten kommt Gott selbst."
+    },
+    {
+      "vers_von": 77, "von": 16, "vers_bis": 77, "bis": -1, "typ": "at",
+      "referenz": "Jer 31,34", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jeremia31,34",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Jeremia verheißt einen neuen Bund, in dem alle Gott erkennen werden, weil er ihre Schuld vergibt. Genau diese Verbindung – Erkenntnis Gottes durch Vergebung – nimmt der Vers auf."
+    },
+    {
+      "vers_von": 78, "von": 61, "vers_bis": 78, "bis": -1, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "Mal 3,20", "url": "https://www.bibleserver.com/MENG/Maleachi3,20" },
+        { "label": "Jes 60,1-2", "url": "https://www.bibleserver.com/MENG/Jesaja60,1-2" },
+        { "label": "Jer 23,5", "url": "https://www.bibleserver.com/MENG/Jeremia23,5" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Das griechische Wort für »Aufgang« meint den Sonnenaufgang, in der LXX aber auch den »Spross« Davids, den Messias (Jer 23,5). Maleachi verheißt die »Sonne der Gerechtigkeit«, Jesaja das Licht, das über dem Volk aufstrahlt."
+    },
+    {
+      "vers_von": 79, "von": 0, "vers_bis": 79, "bis": 69, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "Jes 9,1", "url": "https://www.bibleserver.com/MENG/Jesaja9,1" },
+        { "label": "Ps 107,10", "url": "https://www.bibleserver.com/MENG/Psalm107,10" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Jesaja verheißt dem Volk in Finsternis ein großes Licht – im selben Zusammenhang wie das Kind auf Davids Thron (Jes 9,5-6). Ps 107,10 nennt Gefangene, die »in Finsternis und Todesnacht« saßen: Bild für tiefste Not."
+    },
+    {
+      "vers_von": 80, "von": 18, "vers_bis": 80, "bis": 54, "typ": "at",
+      "referenz": "Ri 13,24-25", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Richter13,24-25",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wachstumsformel (vgl. 1. Mo 21,8; 1. Sam 2,26); der Simson-Bezug ist an V15 aktiv annotiert."
+    }
+  ]
+}

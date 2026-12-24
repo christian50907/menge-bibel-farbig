@@ -1,0 +1,244 @@
+{
+  "buch": "Lukas",
+  "kapitel": 4,
+  "titel": "Versuchung in der Wüste · Verwerfung in Nazareth · Wirken in Kapernaum",
+  "abschnitte": [
+    { "id": "versuchung", "vers_von": 1, "vers_bis": 13, "titel": "Die Versuchung Jesu als seine Messiasprobe" },
+    { "id": "nazareth", "vers_von": 14, "vers_bis": 30, "titel": "Erstes Auftreten Jesu in Galiläa; seine Predigt und Verwerfung in seiner Vaterstadt Nazareth" },
+    { "id": "kapernaum", "vers_von": 31, "vers_bis": 44, "titel": "Jesu Wirken in Kapernaum und in der Umgegend" }
+  ],
+  "markierungen": [
+    {
+      "vers_von": 1, "von": 70, "vers_bis": 2, "bis": 59, "typ": "at",
+      "referenz": "5. Mo 8,2; 2. Mo 34,28", "vgl": true,
+      "urls": [
+        { "label": "5. Mo 8,2", "url": "https://www.bibleserver.com/MENG/5.Mose8,2" },
+        { "label": "2. Mo 34,28", "url": "https://www.bibleserver.com/MENG/2.Mose34,28" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Vierzig Tage in der Wüste, geführt und erprobt: Das spiegelt Israels vierzig Jahre in der Wüste, in denen Gott sein Volk erprobte. Wie Mose, als er die Tafeln des Bundes beschrieb, fastet Jesus vierzig Tage. Alle drei Antworten Jesu stammen aus Moses Rückblick auf diese Wüstenzeit."
+    },
+    {
+      "vers_von": 3, "von": 28, "vers_bis": 3, "bis": 48, "typ": "at",
+      "referenz": "Ps 2,7", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm2,7",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Greift die Sohnesanrede der Taufe auf (3,22, dort mit Ps 2,7 annotiert) — Wiederholung."
+    },
+    { "vers_von": 4, "von": 27, "vers_bis": 4, "bis": -1, "typ": "jesus" },
+    {
+      "vers_von": 4, "von": 50, "vers_bis": 4, "bis": 96, "typ": "at",
+      "referenz": "5. Mo 8,3", "vgl": false,
+      "url": "https://www.bibleserver.com/MENG/5.Mose8,3",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Mose deutet hier das Manna: Gott ließ Israel in der Wüste hungern, um es zu lehren, dass der Mensch von dem lebt, was Gott spricht. Israel, von Gott »mein erstgeborener Sohn« genannt (2. Mo 4,22), murrte im Hunger — der Sohn Gottes besteht dieselbe Probe."
+    },
+    {
+      "vers_von": 5, "von": 74, "vers_bis": 5, "bis": -1, "typ": "at",
+      "referenz": "5. Mo 34,1-4", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/5.Mose34,1-4",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Mose sieht vom Berg das ganze verheißene Land — nur evokativ, im Text nicht aufgegriffen (wie Mt 4,8)."
+    },
+    {
+      "vers_von": 6, "von": 19, "vers_bis": 6, "bis": 77, "typ": "at",
+      "referenz": "Ps 2,8", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm2,8",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Gott verheißt dem Gesalbten die Völker zum Erbe; der Teufel bietet eine Abkürzung an. Theologisch reizvoll, aber kein Wortbezug — nur durch Auslegung erschließbar."
+    },
+    { "vers_von": 8, "von": 30, "vers_bis": 8, "bis": -1, "typ": "jesus" },
+    {
+      "vers_von": 8, "von": 53, "vers_bis": 8, "bis": 119, "typ": "at",
+      "referenz": "5. Mo 6,13", "vgl": false,
+      "url": "https://www.bibleserver.com/MENG/5.Mose6,13",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Mose warnt Israel vor dem Einzug ins verheißene Land, im Wohlstand Gott zu vergessen und anderen Göttern zu dienen. Menge übersetzt dort »fürchten«; der NT-Wortlaut folgt einer griechischen Textform. Wer den Teufel anbetet, bricht das erste Gebot."
+    },
+    {
+      "vers_von": 9, "von": 102, "vers_bis": 9, "bis": 122, "typ": "at",
+      "referenz": "Ps 2,7", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm2,7",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholt die Anrede aus V. 3 und 3,22 — keine neue Dimension."
+    },
+    {
+      "vers_von": 10, "von": 27, "vers_bis": 11, "bis": 91, "typ": "at",
+      "referenz": "Ps 91,11-12", "vgl": false,
+      "url": "https://www.bibleserver.com/MENG/Psalm91,11-12",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Der Psalm verspricht Gottes Schutz »auf all deinen Wegen« — gemeint ist der Weg dessen, der Gott vertraut. Der Teufel lässt diese Worte weg und macht aus der Zusage eine Probe: Jesus soll Gottes Schutz durch einen Sprung erzwingen."
+    },
+    { "vers_von": 12, "von": 25, "vers_bis": 12, "bis": -1, "typ": "jesus" },
+    {
+      "vers_von": 12, "von": 41, "vers_bis": 12, "bis": 92, "typ": "at",
+      "referenz": "5. Mo 6,16", "vgl": false,
+      "url": "https://www.bibleserver.com/MENG/5.Mose6,16",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Der Vers geht weiter: »wie ihr ihn in Massa versucht habt«. Dort verlangte Israel in der Wüste Wasser als Beweis: »Ist der HERR in unserer Mitte oder nicht?« (2. Mo 17,7). Gott einen Beweis abzuzwingen heißt, ihm zu misstrauen."
+    },
+    { "vers_von": 18, "von": 0, "vers_bis": 19, "bis": -1, "typ": "jesus" },
+    {
+      "vers_von": 18, "von": 0, "vers_bis": 18, "bis": -1, "typ": "at",
+      "referenz": "Jes 61,1; 58,6", "vgl": false,
+      "urls": [
+        { "label": "Jes 61,1", "url": "https://www.bibleserver.com/MENG/Jesaja61,1" },
+        { "label": "Jes 58,6", "url": "https://www.bibleserver.com/MENG/Jesaja58,6" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "In Jes 61 spricht ein von Gott Gesalbter — hebräisch »Messias«, griechisch »Christus«. Den Satz über die Unterdrückten fügt der Text aus Jes 58,6 ein. »Den Blinden das Augenlicht« steht nur in der griechischen Übersetzung (LXX); im verlinkten Menge-Text fehlt es."
+    },
+    {
+      "vers_von": 19, "von": 0, "vers_bis": 19, "bis": -1, "typ": "at",
+      "referenz": "Jes 61,2; 3. Mo 25,10", "vgl": false,
+      "urls": [
+        { "label": "Jes 61,2", "url": "https://www.bibleserver.com/MENG/Jesaja61,2" },
+        { "label": "3. Mo 25,10", "url": "https://www.bibleserver.com/MENG/3.Mose25,10", "vgl": true }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Das »Gnadenjahr« ruft das Halljahr auf: Alle fünfzig Jahre kam verkauftes Land an seine Familie zurück, und wer sich in Schuldknechtschaft verkauft hatte, wurde frei. Die Lesung bricht mitten im Satz ab — vor »einen Tag der Rache unsers Gottes«."
+    },
+    { "vers_von": 21, "von": 52, "vers_bis": 21, "bis": -1, "typ": "jesus" },
+    {
+      "vers_von": 22, "von": 43, "vers_bis": 22, "bis": 62, "typ": "at",
+      "referenz": "Ps 45,3", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm45,3",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Nur evokativ; gemeint ist der Inhalt der Rede. Die Fußnote ist eine Übersetzungsvariante, kein AT-Verweis."
+    },
+    { "vers_von": 23, "von": 24, "vers_bis": 23, "bis": -1, "typ": "jesus" },
+    { "vers_von": 24, "von": 24, "vers_bis": 27, "bis": -1, "typ": "jesus" },
+    {
+      "vers_von": 24, "von": 49, "vers_bis": 24, "bis": -1, "typ": "at",
+      "referenz": "Jer 11,21", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jeremia11,21",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Jeremias Landsleute aus Anathoth wollten ihn töten — passt zu V. 29, aber kein Wortbezug; das Sprichwort selbst hat keine AT-Vorlage."
+    },
+    {
+      "vers_von": 25, "von": 32, "vers_bis": 26, "bis": -1, "typ": "at",
+      "referenz": "1. Kön 17,1.9", "vgl": true,
+      "urls": [
+        { "label": "1. Kön 17,1", "url": "https://www.bibleserver.com/MENG/1.Koenige17,1" },
+        { "label": "1. Kön 17,9", "url": "https://www.bibleserver.com/MENG/1.Koenige17,9" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Sarepta (im verlinkten Text »Zarpath«) gehörte zu Sidon, also zu heidnischem Land. In der Hungersnot schickte Gott Elia zu einer Ausländerin, nicht zu einer Israelitin. Die dreieinhalb Jahre nennt das AT nicht (1. Kön 18,1: »im dritten Jahr«); sie folgen jüdischer Überlieferung."
+    },
+    {
+      "vers_von": 27, "von": 0, "vers_bis": 27, "bis": 147, "typ": "at",
+      "referenz": "2. Kön 5,1.14", "vgl": true,
+      "urls": [
+        { "label": "2. Kön 5,1", "url": "https://www.bibleserver.com/MENG/2.Koenige5,1" },
+        { "label": "2. Kön 5,14", "url": "https://www.bibleserver.com/MENG/2.Koenige5,14" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Naeman war Feldhauptmann des Königs von Syrien, also Heerführer eines Feindes Israels. Elisa heilte ihn, während Aussätzige in Israel ungeheilt blieben. Beide Beispiele zeigen Gottes Hilfe für Fremde — das erklärt den Zorn der Zuhörer."
+    },
+    {
+      "vers_von": 29, "von": 54, "vers_bis": 29, "bis": -1, "typ": "at",
+      "referenz": "5. Mo 18,20", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/5.Mose18,20",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Lynchjustiz wie gegen einen falschen Propheten ist denkbar, steht aber nicht im Text; das Hinabstoßen vor der Steinigung belegt erst die Mischna."
+    },
+    {
+      "vers_von": 33, "von": 41, "vers_bis": 33, "bis": 75, "typ": "at",
+      "referenz": "Sach 13,2", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Sacharja13,2",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "»Unreiner Geist« ist ein geläufiger Ausdruck. Sach 13,2 ist die einzige AT-Stelle, aber kein gezielter Bezug (wie Apg 5,16)."
+    },
+    {
+      "vers_von": 34, "von": 5, "vers_bis": 34, "bis": 26, "typ": "at",
+      "referenz": "1. Kön 17,18", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Koenige17,18",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Geläufige Abwehrformel (auch Ri 11,12; 2. Sam 16,10). Nach V. 26 klingt die Witwe von Sarepta an (»du Mann Gottes«, »bist gekommen, um …«), das Verständnis hängt aber nicht daran."
+    },
+    {
+      "vers_von": 34, "von": 116, "vers_bis": 34, "bis": 134, "typ": "at",
+      "referenz": "2. Kön 4,9", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/2.Koenige4,9",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Kein fester AT-Titel; Elisa heißt »heiliger Gottesmann«, keine genaue Wortparallele."
+    },
+    {
+      "vers_von": 35, "von": 0, "vers_bis": 35, "bis": 18, "typ": "at",
+      "referenz": "Sach 3,2", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Sacharja3,2",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Bezug nur über das griechische Verb; Menge übersetzt dort »schelten«. Gelehrtenwissen."
+    },
+    { "vers_von": 35, "von": 35, "vers_bis": 35, "bis": 69, "typ": "jesus" },
+    {
+      "vers_von": 39, "von": 46, "vers_bis": 39, "bis": 65, "typ": "at",
+      "referenz": "5. Mo 28,22", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/5.Mose28,22",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Fieber erscheint dort als Fluch, der Text greift das nicht auf — rein thematische Parallele."
+    },
+    {
+      "vers_von": 40, "von": 0, "vers_bis": 40, "bis": 28, "typ": "at",
+      "referenz": "Jer 17,21-22", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jeremia17,21-22",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Es war Sabbat (V. 31). Kranke zu tragen galt als verbotenes Lastentragen. Der Sabbat endete mit Sonnenuntergang — erst dann brachte man die Kranken zu Jesus."
+    },
+    {
+      "vers_von": 41, "von": 79, "vers_bis": 41, "bis": 105, "typ": "at",
+      "referenz": "Ps 2,7", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm2,7",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung — Gottessohn mit Ps 2 schon aktiv annotiert (1,32–33; 3,22)."
+    },
+    {
+      "vers_von": 41, "von": 182, "vers_bis": 41, "bis": 201, "typ": "at",
+      "referenz": "Ps 2,2", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm2,2",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederholung — »Christus« mit Ps 2,2 schon in 2,11 aktiv; die Fußnote »= der Messias« ist eine Worterklärung."
+    },
+    { "vers_von": 43, "von": 24, "vers_bis": 43, "bis": -1, "typ": "jesus" },
+    {
+      "vers_von": 43, "von": 58, "vers_bis": 43, "bis": 94, "typ": "at",
+      "referenz": "Dan 2,44", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Daniel2,44",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Der Ausdruck »Reich Gottes« steht so nicht im AT, wohl aber die Erwartung: Der Gott des Himmels richtet ein Reich auf, das alle Weltreiche ablöst und ewig besteht. Gemeint ist Gottes Königsherrschaft, kein Gebiet."
+    },
+    {
+      "vers_von": 43, "von": 106, "vers_bis": 43, "bis": 131, "typ": "at",
+      "referenz": "Jes 61,1", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja61,1",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Nimmt »er hat mich gesandt« aus V. 18 auf — dort schon annotiert, Redundanz im selben Kapitel."
+    }
+  ]
+}
