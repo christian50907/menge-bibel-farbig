@@ -2,12 +2,28 @@
   "titel": "Die Weisen aus dem Morgenland · Flucht nach Ägypten · Rückkehr nach Nazareth",
   "markierungen": [
     {
+      "vers_von": 1, "von": 90, "vers_bis": 1, "bis": 109, "typ": "at",
+      "referenz": "4 Mo 23,7", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/4.Mose23,7",
+      "autor": "Mensch",
+      "status": "aktiv",
+      "begruendung": "Schon einmal kam ein heidnischer Seher aus dem Osten: Moabs König Balak ließ Bileam »von den Bergen des Ostens« holen, um Israel zu verfluchen (4 Mo 23,7). Bileam segnete stattdessen. Auch hier will ein König Weise aus dem Osten benutzen (V7–8), doch sie huldigen dem Kind."
+    },
+    {
+      "vers_von": 1, "von": 90, "vers_bis": 1, "bis": 109, "typ": "at",
+      "referenz": "Dan 2,48", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Daniel2,48",
+      "autor": "Mensch",
+      "status": "inaktiv",
+      "begruendung": "Daniel stand den Weisen Babylons vor (Dan 2,48). Das macht denkbar, dass Israels Hoffnung im Osten bekannt war. Der Text spielt aber nicht darauf an: Er führt das Wissen der Weisen allein auf den Stern zurück."
+    },
+    {
       "vers_von": 2, "von": 72, "vers_bis": 2, "bis": 96, "typ": "at",
       "referenz": "4 Mo 24,17", "vgl": true,
       "url": "https://www.bibleserver.com/MENG/4.Mose24,17",
-      "autor": "KI",
+      "autor": "Mensch",
       "status": "aktiv",
-      "begruendung": "Bileams Orakel aus 4 Mo 24,17: »Ein Stern geht auf aus Jakob, ein Zepter erhebt sich aus Israel.« Im frühjüdischen Kontext war dieser Vers einer der zentralen messianischen Hinweise — der aufgehende Stern stand für den kommenden König aus Davids Geschlecht. Die Weisen folgen keinem beliebigen Stern, sondern dem angekündigten Messias-Zeichen."
+      "begruendung": "Derselbe Bileam schaut den kommenden Herrscher: »es geht ein Stern aus Jakob auf« (4 Mo 24,17). Im frühen Judentum galt der Vers als messianisch — der Stern stand für den König aus Davids Geschlecht. Die Weisen folgen keinem beliebigen Stern, sondern diesem angekündigten Zeichen."
     },
     {
       "vers_von": 2, "von": 37, "vers_bis": 2, "bis": 52, "typ": "at",
