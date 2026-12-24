@@ -1,0 +1,364 @@
+{
+  "buch": "Lukas",
+  "kapitel": 6,
+  "titel": "Streit um den Sabbat · Wahl der Zwölf · Die Feldpredigt",
+  "abschnitte": [
+    { "id": "aehrenraufen", "vers_von": 1, "vers_bis": 5, "titel": "Das Ährenraufen der Jünger am Sabbat; der erste Streit Jesu mit den Pharisäern über die Sabbatheiligung" },
+    { "id": "gelaehmter-arm", "vers_von": 6, "vers_bis": 11, "titel": "Heilung des Mannes mit dem gelähmten Arm am Sabbat; der zweite Streit über die Sabbatheiligung" },
+    { "id": "zwoelf", "vers_von": 12, "vers_bis": 19, "titel": "Berufung und Namen der zwölf Apostel; Zulauf des Volkes; viele Heilungen" },
+    { "id": "seligpreisungen", "vers_von": 20, "vers_bis": 26, "titel": "Die vier Seligpreisungen und die vier Weherufe" },
+    { "id": "feindesliebe", "vers_von": 27, "vers_bis": 36, "titel": "Gebot der Feindesliebe; Verzicht auf Wiedervergeltung" },
+    { "id": "richten", "vers_von": 37, "vers_bis": 42, "titel": "Warnung vor dem Richten und heuchlerischen Bessernwollen" },
+    { "id": "baum", "vers_von": 43, "vers_bis": 45, "titel": "Der Baum und seine Früchte" },
+    { "id": "hausbau", "vers_von": 46, "vers_bis": 49, "titel": "Hausbau mit festem Grund oder ohne solchen" }
+  ],
+  "markierungen": [
+    {
+      "vers_von": 1, "von": 80, "vers_bis": 1, "bis": 140, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "5. Mo 23,26", "url": "https://www.bibleserver.com/MENG/5.Mose23,26" },
+        { "label": "2. Mo 34,21", "url": "https://www.bibleserver.com/MENG/2.Mose34,21" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Ähren mit der Hand abzupflücken erlaubte das Gesetz ausdrücklich auch auf fremdem Feld – das war kein Diebstahl. Anstößig war allein der Tag: Ernten galt als Arbeit, und am Sabbat sollte man selbst in der Erntezeit ruhen."
+    },
+    { "vers_von": 3, "von": 24, "vers_bis": 4, "bis": -1, "typ": "jesus" },
+    {
+      "vers_von": 3, "von": 61, "vers_bis": 4, "bis": -1, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "1. Sam 21,2-7", "url": "https://www.bibleserver.com/MENG/1.Samuel21,2-7" },
+        { "label": "3. Mo 24,9", "url": "https://www.bibleserver.com/MENG/3.Mose24,9" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "David erhielt auf der Flucht vor Saul vom Priester in Nob die geweihten Schaubrote, obwohl das Gesetz sie allein den Priestern vorbehielt. Das Beispiel stammt aus der Schrift selbst: Dort geht die Not eines Menschen einer kultischen Vorschrift vor."
+    },
+    { "vers_von": 5, "von": 26, "vers_bis": 5, "bis": -1, "typ": "jesus" },
+    {
+      "vers_von": 5, "von": 27, "vers_bis": 5, "bis": 75, "typ": "at",
+      "referenz": "2. Mo 20,10", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/2.Mose20,10",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Nach dem Gebot ist der siebte Tag »ein Feiertag zu Ehren des HERRN, deines Gottes« – der Sabbat gehört Gott. Wer sich »Herr über den Sabbat« nennt, beansprucht damit eine Stellung, die im AT allein Gott zukommt."
+    },
+    {
+      "vers_von": 6, "von": 84, "vers_bis": 6, "bis": 115, "typ": "at",
+      "referenz": "1. Kön 13,4-6", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Koenige13,4-6",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Erstarrter und wiederhergestellter Arm Jerobeams nur evokativ; der Text greift die Szene nicht auf, Verbindung wäre konstruiert."
+    },
+    {
+      "vers_von": 8, "von": 0, "vers_bis": 8, "bis": 33, "typ": "at",
+      "referenz": "1. Kön 8,39", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Koenige8,39",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wie 5,22: Gedankenkenntnis als allgemeine AT-Frömmigkeit, keine bestimmte Stelle."
+    },
+    { "vers_von": 8, "von": 84, "vers_bis": 8, "bis": 123, "typ": "jesus" },
+    { "vers_von": 9, "von": 27, "vers_bis": 9, "bis": -1, "typ": "jesus" },
+    {
+      "vers_von": 9, "von": 44, "vers_bis": 9, "bis": 167, "typ": "at",
+      "referenz": "5. Mo 30,15", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/5.Mose30,15",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Paar Gutes/Böses, Leben/Tod klingt an (Menge: »Leben und Glück … Tod und Unglück«), ist aber allgemeine Formel; die Sabbatfrage ist ohne Dtn 30 verständlich."
+    },
+    { "vers_von": 10, "von": 77, "vers_bis": 10, "bis": 102, "typ": "jesus" },
+    {
+      "vers_von": 10, "von": 121, "vers_bis": 10, "bis": 154, "typ": "at",
+      "referenz": "1. Kön 13,6", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Koenige13,6",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wiederhergestellter Arm Jerobeams nur evokativ (Strafwunder, kein Heilungskontext); wie V6."
+    },
+    {
+      "vers_von": 12, "von": 43, "vers_bis": 12, "bis": 79, "typ": "at",
+      "referenz": "2. Mo 24,12", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/2.Mose24,12",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Gebet auf dem Berg ist geläufiges Motiv; keine erkennbare Anspielung auf Mose am Sinai, Gebet in der Einsamkeit bereits 5,16 inaktiv."
+    },
+    {
+      "vers_von": 13, "von": 63, "vers_bis": 13, "bis": 89, "typ": "at",
+      "referenz": "1. Mo 49,28", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Mose49,28",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Die Zahl ist nicht zufällig: Israel bestand aus den »zwölf Stämmen«, die auf die zwölf Söhne Jakobs zurückgehen. Die Wahl von zwölf Aposteln ist ein Zeichen, dass hier das Gottesvolk als Ganzes neu gesammelt wird."
+    },
+    {
+      "vers_von": 14, "von": 7, "vers_bis": 14, "bis": 32, "typ": "at",
+      "referenz": "Jes 51,1", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja51,1",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Fels-Bild nur evokativ, Lukas deutet den Namen nicht; Jes 51,1-2 bereits 3,8 aktiv."
+    },
+    {
+      "vers_von": 15, "von": 79, "vers_bis": 15, "bis": 92, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "4. Mo 25,11", "url": "https://www.bibleserver.com/MENG/4.Mose25,11" },
+        { "label": "1. Kön 19,10", "url": "https://www.bibleserver.com/MENG/1.Koenige19,10" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "»Eiferer« war ein Ehrenname: Nach dem Vorbild von Pinehas und Elia trat man mit äußerster Entschlossenheit, notfalls mit Gewalt, für Gottes Gesetz und Bund ein. Der Beiname kennzeichnet Simon als Mann dieser Haltung."
+    },
+    {
+      "vers_von": 17, "von": 12, "vers_bis": 17, "bis": 59, "typ": "at",
+      "referenz": "2. Mo 34,29", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/2.Mose34,29",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Abstieg vom Berg erinnert an Mose, aber Sinai-Merkmale (Tafeln, Wolke, Glanz) fehlen — nur evokativ."
+    },
+    { "vers_von": 20, "von": 55, "vers_bis": 26, "bis": -1, "typ": "jesus" },
+    {
+      "vers_von": 20, "von": 56, "vers_bis": 20, "bis": 76, "typ": "at",
+      "referenz": "Jes 61,1", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja61,1",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Frohbotschaft an die Armen nach Jes 61,1 bereits 4,18 annotiert — Wiederholung."
+    },
+    {
+      "vers_von": 20, "von": 83, "vers_bis": 20, "bis": 113, "typ": "at",
+      "referenz": "Dan 7,27", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Daniel7,27",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "»Reich Gottes« bereits 4,43 aktiv (Dan 2,44) — Wiederholung."
+    },
+    {
+      "vers_von": 21, "von": 0, "vers_bis": 21, "bis": 72, "typ": "at",
+      "referenz": "Ps 107,9", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm107,9",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Sättigung der Hungrigen nach Ps 107,9 bereits 1,53 aktiv; die Umkehrung ist bei V25 (Jes 65,13-14) annotiert."
+    },
+    {
+      "vers_von": 21, "von": 73, "vers_bis": 21, "bis": -1, "typ": "at",
+      "referenz": "Ps 126,5", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm126,5",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Umkehrung von Weinen zu Lachen nur allgemein verwandt; Umkehrung Lachen/Weinen bei V25 (Jes 65,13-14) annotiert."
+    },
+    {
+      "vers_von": 22, "von": 16, "vers_bis": 22, "bis": 192, "typ": "at",
+      "referenz": "Jes 66,5", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja66,5",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Schon Jesaja tröstet Gottesfürchtige, deren eigene Brüder sie »hassen, ja … ausstoßen um meines Namens willen«: Die Verfolger »sollen enttäuscht werden«. Die Seligpreisung stellt die Ausgeschlossenen in diese Reihe."
+    },
+    {
+      "vers_von": 22, "von": 64, "vers_bis": 22, "bis": 99, "typ": "at",
+      "referenz": "Esra 10,8", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Esra10,8",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Ausschluss aus der Gemeinschaft hat AT-Vorläufer, ist aber ohne diesen Hintergrund verständlich; keine Anspielung im Wortlaut."
+    },
+    {
+      "vers_von": 23, "von": 50, "vers_bis": 23, "bis": 78, "typ": "at",
+      "referenz": "1. Mo 15,1", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/1.Mose15,1",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "»Großer Lohn« ist Anklang an 1. Mo 15,1, aber geläufige Frömmigkeitssprache; gilt ebenso für V35."
+    },
+    {
+      "vers_von": 23, "von": 80, "vers_bis": 23, "bis": -1, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "2. Chr 36,16", "url": "https://www.bibleserver.com/MENG/2.Chronik36,16" },
+        { "label": "Neh 9,26", "url": "https://www.bibleserver.com/MENG/Nehemia9,26" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Das AT selbst erzählt, wie Israel seine Propheten verspottete, verfolgte und sogar tötete – Elia musste fliehen, Jeremia wurde in eine Zisterne geworfen. Wer um Gottes willen verfolgt wird, steht damit in einer langen, ehrenvollen Reihe."
+    },
+    {
+      "vers_von": 24, "von": 5, "vers_bis": 24, "bis": 22, "typ": "at",
+      "referenz": "Am 6,1.4", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Amos6,1-4",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "»Wehe« ist der Ruf, mit dem die Propheten Gericht ankündigten. Amos rief es den Sorglosen in Zion und Samaria zu, die auf Elfenbeinbetten lagen und schlemmten. Die Weherufe stehen in dieser Form prophetischer Gerichtsrede."
+    },
+    {
+      "vers_von": 25, "von": 0, "vers_bis": 25, "bis": -1, "typ": "at",
+      "referenz": "Jes 65,13-14", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja65,13-14",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Jes 65 kündigt dieselbe doppelte Wende in direkter Anrede an: »meine Knechte werden essen, ihr aber sollt hungern«. Die Knechte jubeln, die anderen sollen »laut wehklagen«. In dieser Form sprechen die Weherufe die an, die jetzt satt sind und lachen."
+    },
+    {
+      "vers_von": 26, "von": 0, "vers_bis": 26, "bis": 121, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "Jer 6,14", "url": "https://www.bibleserver.com/MENG/Jeremia6,14" },
+        { "label": "Jer 5,31", "url": "https://www.bibleserver.com/MENG/Jeremia5,31" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Die falschen Propheten waren beliebt, weil sie sagten, was man hören wollte: »Heil, Heil!«, wo doch kein Heil war – »und mein Volk hat es gern so«. Allgemeiner Beifall ist darum kein gutes Zeichen."
+    },
+    { "vers_von": 27, "von": 0, "vers_bis": 36, "bis": -1, "typ": "jesus" },
+    {
+      "vers_von": 27, "von": 37, "vers_bis": 27, "bis": 55, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "3. Mo 19,18", "url": "https://www.bibleserver.com/MENG/3.Mose19,18" },
+        { "label": "Spr 25,21", "url": "https://www.bibleserver.com/MENG/Sprueche25,21" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Das Gesetz gebot, den Nächsten zu lieben – gemeint war vor allem der Volksgenosse. Güte gegen den Feind kennt schon das Sprüchebuch: Hungert dein Feind, so speise ihn mit Brot. Jesus macht daraus das Gebot, den Feind zu lieben."
+    },
+    {
+      "vers_von": 28, "von": 0, "vers_bis": 28, "bis": 69, "typ": "at",
+      "referenz": "Ps 109,4.28", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm109,4",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Wortpaare fluchen/segnen und anfeinden/beten ähnlich, doch der Psalm wünscht den Feinden Fluch (V6–19) — gegenläufige Aussage."
+    },
+    {
+      "vers_von": 29, "von": 0, "vers_bis": 29, "bis": 61, "typ": "at",
+      "referenz": "Klgl 3,30", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Klagelieder3,30",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Das Bild steht schon in den Klageliedern: Wer auf Gottes Hilfe hofft, »biete ihm, wenn er ihn schlägt, die Wange dar«. Ein Schlag auf die Wange war Demütigung, keine Lebensgefahr – es geht um den Verzicht auf Vergeltung für erlittene Schmach."
+    },
+    {
+      "vers_von": 29, "von": 67, "vers_bis": 29, "bis": 94, "typ": "at",
+      "referenz": "2. Mo 22,25-26", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/2.Mose22,25-26",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Schutz des Mantels als Pfand betrifft das Gericht (vgl. Mt 5,40); bei Lukas geht es um Raub, der Rechtsbezug trägt hier nicht."
+    },
+    {
+      "vers_von": 30, "von": 0, "vers_bis": 30, "bis": 42, "typ": "at",
+      "referenz": "5. Mo 15,8", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/5.Mose15,8",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Freigebigkeit gegenüber Bittenden ist allgemeines Frömmigkeitsgut; die Leihpflicht nach 5. Mo 15 wird bei V35 annotiert."
+    },
+    {
+      "vers_von": 31, "von": 0, "vers_bis": 31, "bis": -1, "typ": "at",
+      "referenz": "3. Mo 19,18", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/3.Mose19,18",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Die Goldene Regel hat keine Formulierung im hebräischen AT (nur apokryph Tob 4,15); 3. Mo 19,18 bereits bei V27 annotiert."
+    },
+    {
+      "vers_von": 35, "von": 40, "vers_bis": 35, "bis": 79, "typ": "at",
+      "referenz": "5. Mo 15,8-9", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/5.Mose15,8-9",
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Das Gesetz verpflichtete, dem armen Volksgenossen bereitwillig zu leihen – selbst kurz vor dem Erlassjahr, das alle Schulden strich und das Geld verloren gab. Jesus weitet das aus: leihen, ohne auf Rückgabe zu rechnen, auch dem Feind."
+    },
+    {
+      "vers_von": 35, "von": 127, "vers_bis": 35, "bis": 145, "typ": "at",
+      "referenz": "Ps 82,6", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Psalm82,6",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Gleicher Wortlaut »Söhne des Höchsten«, aber Ps 82 spricht von ungerechten Richtern — anderer Sinn, keine Anspielung; »der Höchste« bereits 1,32."
+    },
+    {
+      "vers_von": 36, "von": 0, "vers_bis": 36, "bis": 47, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "3. Mo 19,2", "url": "https://www.bibleserver.com/MENG/3.Mose19,2" },
+        { "label": "2. Mo 34,6", "url": "https://www.bibleserver.com/MENG/2.Mose34,6" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Der Satz ist nach dem Grundgebot gebaut: »Ihr sollt heilig sein, denn ich, der HERR euer Gott, bin heilig!« An die Stelle der Heiligkeit tritt die Barmherzigkeit – mit ihr stellte Gott sich Mose vor: »ein barmherziger und gnädiger Gott«."
+    },
+    { "vers_von": 37, "von": 0, "vers_bis": 38, "bis": 223, "typ": "jesus" },
+    {
+      "vers_von": 37, "von": 133, "vers_bis": 37, "bis": 201, "typ": "at",
+      "referenz": "5. Mo 15,1-2", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/5.Mose15,1-2",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "»Schuldner« ist Menges Deutung in Klammern; Erlassjahr bereits 4,19, Leihpflicht bei V35 aktiv."
+    },
+    {
+      "vers_von": 38, "von": 106, "vers_bis": 38, "bis": 141, "typ": "at",
+      "referenz": "Jes 65,7", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Jesaja65,7",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "»In den Schoß messen« ist AT-Redeweise (Jes 65,7), aber geläufig; das Bild des Gewandbausches ist ohne bestimmte Stelle verständlich."
+    },
+    { "vers_von": 39, "von": 44, "vers_bis": 42, "bis": -1, "typ": "jesus" },
+    {
+      "vers_von": 39, "von": 45, "vers_bis": 39, "bis": -1, "typ": "at",
+      "referenz": "5. Mo 27,18", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/5.Mose27,18",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Sprichwort, kein erkennbarer Bezug auf den Fluch über den, der einen Blinden irreführt."
+    },
+    { "vers_von": 43, "von": 0, "vers_bis": 45, "bis": -1, "typ": "jesus" },
+    {
+      "vers_von": 44, "von": 46, "vers_bis": 44, "bis": 140, "typ": "at",
+      "referenz": "Ri 9,8-15", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Richter9,8-15",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Feige, Weinstock und Dornstrauch auch in Jothams Fabel, dort aber über das Königtum — gleiche Bilder, anderer Sinn."
+    },
+    { "vers_von": 46, "von": 0, "vers_bis": 49, "bis": -1, "typ": "jesus" },
+    {
+      "vers_von": 46, "von": 1, "vers_bis": 46, "bis": 78, "typ": "at",
+      "referenz": "Hes 33,31-32", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/Hesekiel33,31-32",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "Lippenbekenntnis ohne Tat ist ohne AT-Hintergrund verständlich; Hes 33,31-32 und Jes 29,13 nur inhaltlich verwandt, Hesekiel bei V48–49 schon aktiv."
+    },
+    {
+      "vers_von": 47, "von": 21, "vers_bis": 47, "bis": 56, "typ": "at",
+      "referenz": "5. Mo 5,27", "vgl": true,
+      "url": "https://www.bibleserver.com/MENG/5.Mose5,27",
+      "autor": "KI",
+      "status": "inaktiv",
+      "begruendung": "»Hören und tun« ist allgemeine Bundesformel, keine bestimmte Stelle."
+    },
+    {
+      "vers_von": 48, "von": 95, "vers_bis": 49, "bis": -1, "typ": "at",
+      "vgl": true,
+      "urls": [
+        { "label": "Spr 10,25", "url": "https://www.bibleserver.com/MENG/Sprueche10,25" },
+        { "label": "Hes 13,11-14", "url": "https://www.bibleserver.com/MENG/Hesekiel13,11-14" }
+      ],
+      "autor": "KI",
+      "status": "aktiv",
+      "begruendung": "Das Bild ist alttestamentlich: In den Sprüchen ist der Gerechte »für die Ewigkeit fest gegründet«, wenn der Sturm den Gottlosen wegfegt. Bei Hesekiel bringen Regen und Sturm die bloß übertünchte Mauer der falschen Propheten zum Einsturz."
+    }
+  ]
+}
